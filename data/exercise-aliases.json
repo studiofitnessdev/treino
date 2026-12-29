@@ -1,0 +1,46 @@
+{
+  "Agachamento Frontal com Barra no Smith": {
+    "exercise_id": null,
+    "note": "No Smith front squat in the catalog. Closest: R9BJ72ZINS 'Agachamento Barra Frontal' or LT20IABERQ 'Agachamento Barra Guiada'. Trainer to decide or add the exercise."
+  },
+  "Agachamento Livre": {
+    "exercise_id": null,
+    "note": "Ambiguous: AK2AHUJ7WS / 3X7DIPJR1U (both 'Agachamento') or 23YOD974JB 'Agachamento Barra Livre'. Only used by a test plan."
+  },
+  "Agachamento Livre Braço Extendido_ gm_optimized": {
+    "exercise_id": "MBEDBXPPYD",
+    "note": "Old app saved the image file name instead of the exercise name."
+  },
+  "Cadeira Extensora": {
+    "exercise_id": null,
+    "note": "Not in the catalog. Closest: WK53BEK1B9 'Extensão de joelhos'. Only used by a test plan."
+  },
+  "Crucifixo Reto com Halteres": {
+    "exercise_id": "RTOPQ5B85C",
+    "note": "-> 'Crucifixo Halter'. Confirm with the trainer."
+  },
+  "Encolhimento de Ombros com Halteres (Trapézio)": {
+    "exercise_id": "14PSKWTI2W",
+    "note": "-> 'Encolhimento com Halteres'."
+  },
+  "Leg Press unilateral": {
+    "exercise_id": "LTI3LLV049",
+    "note": "-> 'Leg Press 45° unilateral'. Confirm with the trainer."
+  },
+  "Supino Declinado com Barra": {
+    "exercise_id": "DIKC0TBSK5",
+    "note": "-> 'Supino barra declinado'."
+  },
+  "Supino com haltere pegada fechada": {
+    "exercise_id": "5FKR4IHMXL",
+    "note": "-> 'Supino Halter pegada Fechada'."
+  },
+  "Supino com halteres com pegada fechada": {
+    "exercise_id": "5FKR4IHMXL",
+    "note": "-> 'Supino Halter pegada Fechada'."
+  },
+  "Voador / Pec Deck": {
+    "exercise_id": "CRK0HBIWY3",
+    "note": "-> 'Peck Deck'."
+  }
+}

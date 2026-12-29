@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Studio Fitness tasks</title>
+<style>
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ef,#121212);--col:light-dark(#e8e4de,#1d1d1f);--card:light-dark(#fff,#2a2a2d);--ink:light-dark(#161616,#f3f3f3);--mut:light-dark(#575757,#b8b8b8);--line:light-dark(#d5d0c8,#3d3d41);--red:#c8221f}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;height:100vh;display:flex;flex-direction:column}
+header{background:#161616;color:#fff;padding:12px 20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+h1{font-size:18px;margin:0 8px 0 0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+nav{display:flex;flex-wrap:wrap;gap:4px}nav button{border:0;background:none;color:#fff;padding:8px 12px;border-radius:8px}nav button[aria-pressed=true]{background:var(--red);font-weight:600}
+header input{padding:8px 12px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#fff;width:180px}header label{display:flex;gap:6px;align-items:center}header label input{width:auto}
+#new{margin-left:auto;background:#fff;color:#161616;border:0;border-radius:8px;padding:8px 14px;font-weight:600}
+main{flex:1;display:grid;grid-template-columns:repeat(4,minmax(250px,1fr));gap:12px;padding:14px;overflow:auto}
+section{background:var(--col);border-radius:12px;padding:10px;display:flex;flex-direction:column;min-height:0}section.over{outline:3px solid var(--red)}
+h2{font-size:15px;margin:2px 6px 10px}h2 span{color:var(--mut);font-weight:400}.list{overflow-y:auto;display:grid;gap:8px;align-content:start;flex:1;padding:2px}
+.card{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;gap:6px}.card b{font-weight:600}
+.card small,.meta{color:var(--mut);font-size:13px}.tag{display:inline-block;border-radius:6px;padding:1px 7px;font-size:12px;border:1px solid var(--line);margin-right:4px}.tag.hot{background:#ffe9a8;color:#3f3200;border-color:#ffe9a8}
+:focus-visible{outline:3px solid #2563eb;outline-offset:1px}
+dialog{border:0;border-radius:14px;background:var(--card);color:var(--ink);width:min(620px,94vw);padding:22px;max-height:88vh}dialog::backdrop{background:#0008}dialog h2{font-size:21px;margin:4px 0 12px}
+dialog p{margin:10px 0}dialog li{list-style:none}dialog ul{padding:0;margin:12px 0}dialog ul label{display:flex;gap:10px;padding:7px 0;align-items:start}dialog ul input{width:18px;height:18px;margin:2px 0;flex:none}
+dialog select,dialog .txt{padding:9px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}dialog button{padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:none}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.go{background:var(--red)!important;color:#fff;border:0!important}
+#err{background:var(--red);color:#fff;padding:8px 20px}
+</style></head><body>
+<header><h1>Studio Fitness tasks</h1><nav id="areas" aria-label="Area"></nav><input id="q" type="search" placeholder="Search" aria-label="Search cards"><label><input id="ready" type="checkbox">Ready to start</label><button id="new">+ New card</button></header>
+<div id="err" role="alert" hidden></div><main id="board"></main><dialog id="dlg"></dialog>
+<script>
+const $=(i)=>document.getElementById(i),esc=(s)=>String(s).replace(/[&<>"']/g,(c)=>'&#'+c.charCodeAt()+';');
+const COLS=[['todo','To do'],['doing','Doing'],['review','To check'],['done','Done']];
+let D={files:[],cards:[]},area=sessionStorage.area||'';
+const by=(id)=>D.cards.find((c)=>c.id===id),waits=(c)=>c.needs.filter((n)=>by(n)?.status!=='done');
+const items=(c)=>c.body.split('\n').filter((l)=>/^- \[[ x]\] /.test(l)).map((l)=>({on:l[3]==='x',text:l.slice(6)}));
+const rich=(s)=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/https?:\/\/[^\s<]+/g,'<a href="$&" target="_blank" rel="noopener">$&</a>');
+const fail=(m)=>{$('err').hidden=!m;$('err').textContent=m||''};
+async function load(){try{D=await(await fetch('/cards')).json();fail('')}catch{fail('The board stopped. Run: node tasks/board.mjs')}draw()}
+async function post(o){try{const r=await fetch('/',{method:'POST',body:JSON.stringify(o)}),j=await r.json();if(!r.ok)throw Error(j.error||'Not saved');await load();return j}catch(e){await load();fail('Not saved: '+e.message)}}
+const tags=(c)=>c.labels.map((l)=>`<span class="tag ${/needs design|decision/.test(l)?'hot':''}">${esc(l)}</span>`).join('');
+function draw(){
+  $('areas').innerHTML=[['','All'],...D.files.map((f)=>[f.file,f.area])].map(([f,n])=>{const cs=D.cards.filter((c)=>!f||c.file===f);return`<button data-area="${esc(f)}" aria-pressed="${f===area}">${esc(n)} ${cs.filter((c)=>c.status==='done').length}/${cs.length}</button>`}).join('');
+  const q=$('q').value.toLowerCase(),shown=D.cards.filter((c)=>(!area||c.file===area)&&(!q||(c.id+c.title+c.body+c.labels).toLowerCase().includes(q))&&(!$('ready').checked||(c.status!=='done'&&!waits(c).length)));
+  const tops=[...document.querySelectorAll('.list')].map((l)=>l.scrollTop);
+  $('board').innerHTML=COLS.map(([k,n])=>{const cs=shown.filter((c)=>c.status===k);return`<section data-col="${k}"><h2>${n} <span>${cs.length}</span></h2><div class="list">${cs.map((c)=>{const it=items(c),w=waits(c);return`<button class="card" draggable="true" data-id="${c.id}"><small>${c.id} · ${esc(c.area)}${c.size?' · '+esc(c.size):''}</small><b>${esc(c.title)}</b>${c.labels.length?`<span>${tags(c)}</span>`:''}<small>${it.length?it.filter((x)=>x.on).length+'/'+it.length+' steps':''}${w.length&&k!=='done'?(it.length?' · ':'')+'waits for '+w.join(', '):''}</small></button>`}).join('')}</div></section>`}).join('');
+  document.querySelectorAll('.list').forEach((l,i)=>l.scrollTop=tops[i]||0);
+}
+function show(id){const c=by(id);let n=-1,html='',list=false;
+  for(const l of c.body.split('\n')){const m=/^- \[([ x])\] (.*)/.exec(l);if(m){n++;html+=(list?'':'<ul>')+`<li><label><input type="checkbox" data-i="${n}" ${m[1]==='x'?'checked':''}><span>${rich(m[2])}</span></label></li>`;list=true}else{if(list)html+='</ul>';list=false;if(l.trim())html+=`<p>${rich(l)}</p>`}}
+  $('dlg').innerHTML=`<div class="meta">${c.id} · ${esc(c.area)}${c.size?' · size '+esc(c.size):''}</div><h2>${esc(c.title)}</h2>${tags(c)}${html}${list?'</ul>':''}${c.needs.length?`<p class="row">Needs: ${c.needs.map((x)=>`<button data-open="${esc(x)}">${by(x)?.status==='done'?'✓ ':''}${esc(x)} ${esc(by(x)?.title||'')}</button>`).join('')}</p>`:''}<div class="row"><label>Status <select id="st">${COLS.map(([k,t])=>`<option value="${k}" ${k===c.status?'selected':''}>${t}</option>`).join('')}</select></label><button data-close>Close</button></div><p class="meta">To edit the text: tasks/cards/${esc(c.file)}</p>`;
+  $('dlg').dataset.id=id;if(!$('dlg').open)$('dlg').showModal()}
+$('areas').onclick=(e)=>{const b=e.target.closest('button');if(b){area=sessionStorage.area=b.dataset.area;draw()}};
+$('q').oninput=$('ready').onchange=draw;
+$('new').onclick=()=>{$('dlg').dataset.id='';$('dlg').innerHTML=`<h2>New card</h2><form id="f" class="row"><input class="txt" id="t" required placeholder="What needs to be done" aria-label="Title" style="flex:1 1 260px"><select id="a" aria-label="Area">${D.files.map((f)=>`<option value="${esc(f.file)}" ${f.file===area?'selected':''}>${esc(f.area)}</option>`).join('')}</select><button class="go">Add</button><button type="button" data-close>Cancel</button></form>`;$('dlg').showModal();$('t').focus()};
+$('board').onclick=(e)=>{const c=e.target.closest('.card');if(c)show(c.dataset.id)};
+$('dlg').onclick=(e)=>{if(e.target===$('dlg')||e.target.closest('[data-close]'))$('dlg').close();const o=e.target.closest('[data-open]');if(o&&by(o.dataset.open))show(o.dataset.open)};
+$('dlg').onchange=(e)=>{const id=$('dlg').dataset.id;if(e.target.id==='st')post({action:'move',id,status:e.target.value});else if(e.target.dataset.i)post({action:'check',id,index:+e.target.dataset.i,on:e.target.checked})};
+$('dlg').onsubmit=async(e)=>{e.preventDefault();const r=await post({action:'add',file:$('a').value,title:$('t').value});if(r)show(r.id)};
+let drag;const B=$('board');B.ondragstart=(e)=>{drag=e.target.closest('.card')?.dataset.id;e.dataTransfer.setData('text/plain',drag)};
+B.ondragover=(e)=>{const s=e.target.closest('section');document.querySelectorAll('.over').forEach((x)=>x!==s&&x.classList.remove('over'));if(s&&drag){e.preventDefault();s.classList.add('over')}};
+B.ondragend=()=>{drag=null;document.querySelectorAll('.over').forEach((x)=>x.classList.remove('over'))};
+B.ondrop=(e)=>{const s=e.target.closest('section');if(s&&drag){e.preventDefault();post({action:'move',id:drag,status:s.dataset.col});drag=null}};
+addEventListener('focus',()=>{if(!$('dlg').open)load()});load();
+</script></body></html>

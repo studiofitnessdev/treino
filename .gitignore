@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+dist/
+.vercel/
+
+# Student data and notes on the old app: only on this computer, never in git
+private/
+*workouts_export*
+workouts.json
+*.bundle

@@ -1,0 +1,4820 @@
+[
+  {
+    "id": "BVG341I4K3",
+    "name": "Abdominal Banco Inclinado",
+    "group": "Abdominal",
+    "media": "media/exercises/BVG341I4K3.webp"
+  },
+  {
+    "id": "2K2PJJ9V85",
+    "name": "Abdominal Borboleta",
+    "group": "Abdominal",
+    "media": "media/exercises/2K2PJJ9V85.webp"
+  },
+  {
+    "id": "0Q4QVMMB06",
+    "name": "Abdominal Busca pé",
+    "group": "Abdominal",
+    "media": "media/exercises/0Q4QVMMB06.webp"
+  },
+  {
+    "id": "PFBK4BSWU6",
+    "name": "Abdominal Com Elástico",
+    "group": "Abdominal",
+    "media": "media/exercises/PFBK4BSWU6.webp"
+  },
+  {
+    "id": "LIMSCPRNE2",
+    "name": "Abdominal Cross",
+    "group": "Abdominal",
+    "media": "media/exercises/LIMSCPRNE2.webp"
+  },
+  {
+    "id": "X5ZOEHLAR1",
+    "name": "Abdominal Crunch",
+    "group": "Abdominal",
+    "media": "media/exercises/X5ZOEHLAR1.webp"
+  },
+  {
+    "id": "KDT682TCHG",
+    "name": "Abdominal Crunch no cabo",
+    "group": "Abdominal",
+    "media": "media/exercises/KDT682TCHG.webp"
+  },
+  {
+    "id": "SO7VDY9Q0D",
+    "name": "Abdominal Crunch no crossover",
+    "group": "Abdominal",
+    "media": "media/exercises/SO7VDY9Q0D.webp"
+  },
+  {
+    "id": "NO3JWEWSZC",
+    "name": "Abdominal Escalador",
+    "group": "Abdominal",
+    "media": "media/exercises/NO3JWEWSZC.webp"
+  },
+  {
+    "id": "A9R2VJRHRE",
+    "name": "Abdominal Inverso",
+    "group": "Abdominal",
+    "media": "media/exercises/A9R2VJRHRE.webp"
+  },
+  {
+    "id": "ARDILAA3LS",
+    "name": "Abdominal Inverso banco reto",
+    "group": "Abdominal",
+    "media": "media/exercises/ARDILAA3LS.webp"
+  },
+  {
+    "id": "P3VRA9XGSP",
+    "name": "Abdominal Inverso Cruzado",
+    "group": "Abdominal",
+    "media": "media/exercises/P3VRA9XGSP.webp"
+  },
+  {
+    "id": "IT9R5IX1QE",
+    "name": "Abdominal Inverso encolhendo a perna",
+    "group": "Abdominal",
+    "media": "media/exercises/IT9R5IX1QE.webp"
+  },
+  {
+    "id": "OU1TPG8CXB",
+    "name": "Abdominal Inverso na Bola",
+    "group": "Abdominal",
+    "media": "media/exercises/OU1TPG8CXB.webp"
+  },
+  {
+    "id": "1CG04WWD5W",
+    "name": "Abdominal Inverso no cabo",
+    "group": "Abdominal",
+    "media": "media/exercises/1CG04WWD5W.webp"
+  },
+  {
+    "id": "LBV9UFE0Y4",
+    "name": "Abdominal Inverso no crossover",
+    "group": "Abdominal",
+    "media": "media/exercises/LBV9UFE0Y4.webp"
+  },
+  {
+    "id": "YFKC5Z760Q",
+    "name": "Abdominal na Polia Alta",
+    "group": "Abdominal",
+    "media": "media/exercises/YFKC5Z760Q.webp"
+  },
+  {
+    "id": "9BFQVKN8I0",
+    "name": "Abdominal Oblíquo",
+    "group": "Abdominal",
+    "media": "media/exercises/9BFQVKN8I0.webp"
+  },
+  {
+    "id": "Q8KBL9VVSS",
+    "name": "Abdominal Oblíquo com Bola",
+    "group": "Abdominal",
+    "media": "media/exercises/Q8KBL9VVSS.webp"
+  },
+  {
+    "id": "EE5GOIUQ19",
+    "name": "Abdominal Oblíquo com giro",
+    "group": "Abdominal",
+    "media": "media/exercises/EE5GOIUQ19.webp"
+  },
+  {
+    "id": "NDEV6SE1Z8",
+    "name": "Abdominal Oblíquo Lateral",
+    "group": "Abdominal",
+    "media": "media/exercises/NDEV6SE1Z8.webp"
+  },
+  {
+    "id": "57VUAP44VH",
+    "name": "Abdominal Oblíquo tocando calcanhar",
+    "group": "Abdominal",
+    "media": "media/exercises/57VUAP44VH.webp"
+  },
+  {
+    "id": "O5E0ECMVDG",
+    "name": "Abdominal Pedal",
+    "group": "Abdominal",
+    "media": "media/exercises/O5E0ECMVDG.webp"
+  },
+  {
+    "id": "EC030ROXS2",
+    "name": "Abdominal Pedal no cabo",
+    "group": "Abdominal",
+    "media": "media/exercises/EC030ROXS2.gif"
+  },
+  {
+    "id": "A8R794KV4N",
+    "name": "Abdominal Pedal no crossover",
+    "group": "Abdominal",
+    "media": "media/exercises/A8R794KV4N.gif"
+  },
+  {
+    "id": "6PDP9EZEKI",
+    "name": "Abdominal Prancha Lateral",
+    "group": "Abdominal",
+    "media": "media/exercises/6PDP9EZEKI.webp"
+  },
+  {
+    "id": "N7FDTDCA70",
+    "name": "Abdominal Remador",
+    "group": "Abdominal",
+    "media": "media/exercises/N7FDTDCA70.webp"
+  },
+  {
+    "id": "DSEI29X6YB",
+    "name": "Abdominal Remador Unilateral",
+    "group": "Abdominal",
+    "media": "media/exercises/DSEI29X6YB.webp"
+  },
+  {
+    "id": "AJUJ09PSPS",
+    "name": "Abdominal Reto Apoiado",
+    "group": "Abdominal",
+    "media": "media/exercises/AJUJ09PSPS.webp"
+  },
+  {
+    "id": "Y4F9UE32RM",
+    "name": "Abdominal reto Básico",
+    "group": "Abdominal",
+    "media": "media/exercises/Y4F9UE32RM.webp"
+  },
+  {
+    "id": "FZFETTPJ79",
+    "name": "Abdominal reto curto",
+    "group": "Abdominal",
+    "media": "media/exercises/FZFETTPJ79.webp"
+  },
+  {
+    "id": "YEO2A7Y1RE",
+    "name": "Abdominal Reto na bola",
+    "group": "Abdominal",
+    "media": "media/exercises/YEO2A7Y1RE.webp"
+  },
+  {
+    "id": "G9VPPRJ4P8",
+    "name": "Abdominal Reto no Banco Declinado",
+    "group": "Abdominal",
+    "media": "media/exercises/G9VPPRJ4P8.webp"
+  },
+  {
+    "id": "OD9P2XV1YC",
+    "name": "Abdominal Reto no cabo",
+    "group": "Abdominal",
+    "media": "media/exercises/OD9P2XV1YC.webp"
+  },
+  {
+    "id": "VRW48ADSVJ",
+    "name": "Abdominal Reverso",
+    "group": "Abdominal",
+    "media": "media/exercises/VRW48ADSVJ.webp"
+  },
+  {
+    "id": "ABOR1FU626",
+    "name": "Abdominal Tesoura",
+    "group": "Abdominal",
+    "media": "media/exercises/ABOR1FU626.webp"
+  },
+  {
+    "id": "HLZ2UTB29R",
+    "name": "Abdução",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/HLZ2UTB29R.webp"
+  },
+  {
+    "id": "1JYR5IDHT1",
+    "name": "Abdução Bola",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/1JYR5IDHT1.gif"
+  },
+  {
+    "id": "1PK1VZFLWT",
+    "name": "Abdução de quadril com cabo",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/1PK1VZFLWT.webp"
+  },
+  {
+    "id": "RM3J56K7MC",
+    "name": "Abdução de Quadril com Faixa",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/RM3J56K7MC.webp"
+  },
+  {
+    "id": "I6G8DQHSM1",
+    "name": "Abdução de Quadril com Ponte",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/I6G8DQHSM1.webp"
+  },
+  {
+    "id": "G1HGZJ2HXK",
+    "name": "Abdução de Quadril em Pé",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/G1HGZJ2HXK.webp"
+  },
+  {
+    "id": "JANORHWGSX",
+    "name": "Abdução de Quadril Lateral",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/JANORHWGSX.webp"
+  },
+  {
+    "id": "QYL3ZY8H00",
+    "name": "Abdução de Quadril Livre Lateral",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/QYL3ZY8H00.webp"
+  },
+  {
+    "id": "Z2FAFG6WOK",
+    "name": "Abdução de quadril no crossover",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/Z2FAFG6WOK.webp"
+  },
+  {
+    "id": "BF5WN9ZUT7",
+    "name": "Abdução de Quadril Sentado com Faixa Elástica",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/BF5WN9ZUT7.webp"
+  },
+  {
+    "id": "678QQTQPPU",
+    "name": "Abdução Inclinado Máquina",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/678QQTQPPU.webp"
+  },
+  {
+    "id": "V94DVYM7SG",
+    "name": "Abdução Lateral do Quadril com Alavanca",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/V94DVYM7SG.webp"
+  },
+  {
+    "id": "BTF1OWQ4CH",
+    "name": "Abdução Máquina",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/BTF1OWQ4CH.webp"
+  },
+  {
+    "id": "YB3ZCFVU25",
+    "name": "Abraços nos Joelhos em Pé",
+    "group": "Alongamento",
+    "media": "media/exercises/YB3ZCFVU25.webp"
+  },
+  {
+    "id": "61DBAXOQ01",
+    "name": "Adominal reto",
+    "group": "Abdominal",
+    "media": "media/exercises/61DBAXOQ01.webp"
+  },
+  {
+    "id": "72SMFITRPV",
+    "name": "Adominal reto Total",
+    "group": "Abdominal",
+    "media": "media/exercises/72SMFITRPV.webp"
+  },
+  {
+    "id": "Q2DHK3A0JO",
+    "name": "Adução",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/Q2DHK3A0JO.webp"
+  },
+  {
+    "id": "3ODNQK0IU9",
+    "name": "Adução bola",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/3ODNQK0IU9.webp"
+  },
+  {
+    "id": "LIO9TCPRIJ",
+    "name": "Adução de quadril deitado de lado",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/LIO9TCPRIJ.webp"
+  },
+  {
+    "id": "D2HGZNMYOH",
+    "name": "Adução do Quadril com Cabo",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/D2HGZNMYOH.webp"
+  },
+  {
+    "id": "UVSDQVC0FI",
+    "name": "Adução do Quadril Crossover",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/UVSDQVC0FI.webp"
+  },
+  {
+    "id": "08SX5QII5A",
+    "name": "Adução Livre(alongamento do adutor maior)",
+    "group": "Alongamento",
+    "media": "media/exercises/08SX5QII5A.webp"
+  },
+  {
+    "id": "8DXIIQSCZK",
+    "name": "Adução Máquina",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/8DXIIQSCZK.webp"
+  },
+  {
+    "id": "PU9BOV8H6P",
+    "name": "Afundo",
+    "group": "Quadríceps",
+    "media": null
+  },
+  {
+    "id": "0V04WQGOY8",
+    "name": "Afundo Alternado com Salto",
+    "group": "Quadríceps",
+    "media": "media/exercises/0V04WQGOY8.webp"
+  },
+  {
+    "id": "C7XKQ40TCA",
+    "name": "Afundo Banco com elevação de joelho Halter",
+    "group": "Quadríceps",
+    "media": "media/exercises/C7XKQ40TCA.webp"
+  },
+  {
+    "id": "6BF5UIBU7K",
+    "name": "Afundo Banco Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/6BF5UIBU7K.webp"
+  },
+  {
+    "id": "WKNL6TEDIJ",
+    "name": "Afundo Barra banco",
+    "group": "Quadríceps",
+    "media": "media/exercises/WKNL6TEDIJ.webp"
+  },
+  {
+    "id": "8YQL4BKF95",
+    "name": "Afundo barra guiada",
+    "group": "Quadríceps",
+    "media": "media/exercises/8YQL4BKF95.webp"
+  },
+  {
+    "id": "DSD47GA0X2",
+    "name": "Afundo com Barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/DSD47GA0X2.webp"
+  },
+  {
+    "id": "UK2IZMDD11",
+    "name": "Afundo com Halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/UK2IZMDD11.webp"
+  },
+  {
+    "id": "Y81U5NCJ8C",
+    "name": "Afundo com landmine",
+    "group": "Quadríceps",
+    "media": "media/exercises/Y81U5NCJ8C.webp"
+  },
+  {
+    "id": "YNDYT5RZYU",
+    "name": "Afundo Elástico",
+    "group": "Quadríceps",
+    "media": "media/exercises/YNDYT5RZYU.webp"
+  },
+  {
+    "id": "S9EUC8KFPA",
+    "name": "Afundo Hack Articulado",
+    "group": "Quadríceps",
+    "media": "media/exercises/S9EUC8KFPA.webp"
+  },
+  {
+    "id": "5PWYFGGAZ4",
+    "name": "Afundo Halter Banco",
+    "group": "Quadríceps",
+    "media": null
+  },
+  {
+    "id": "9RJ7M4VNA3",
+    "name": "Afundo Lateral com Barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/9RJ7M4VNA3.webp"
+  },
+  {
+    "id": "TMXJO7TNHF",
+    "name": "Afundo Lateral Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/TMXJO7TNHF.webp"
+  },
+  {
+    "id": "8JYWD75FWQ",
+    "name": "Afundo Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/8JYWD75FWQ.webp"
+  },
+  {
+    "id": "TDR8WS7J4T",
+    "name": "Afundo no banco com halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/TDR8WS7J4T.webp"
+  },
+  {
+    "id": "VGR2C187Q6",
+    "name": "Afundo no banco Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/VGR2C187Q6.webp"
+  },
+  {
+    "id": "XME20L1HPJ",
+    "name": "Afundo Profundo",
+    "group": "Quadríceps",
+    "media": "media/exercises/XME20L1HPJ.webp"
+  },
+  {
+    "id": "AK2AHUJ7WS",
+    "name": "Agachamento",
+    "group": "Quadríceps",
+    "media": "media/exercises/AK2AHUJ7WS.webp"
+  },
+  {
+    "id": "3X7DIPJR1U",
+    "name": "Agachamento",
+    "group": "Quadríceps",
+    "media": "media/exercises/3X7DIPJR1U.webp"
+  },
+  {
+    "id": "JLTBEM2PT6",
+    "name": "Agachamento afundo elástico",
+    "group": "Quadríceps",
+    "media": "media/exercises/JLTBEM2PT6.webp"
+  },
+  {
+    "id": "K902WBFRAY",
+    "name": "Agachamento Barra Baixa",
+    "group": "Quadríceps",
+    "media": null
+  },
+  {
+    "id": "850GLPXFTN",
+    "name": "Agachamento Barra central",
+    "group": "Quadríceps",
+    "media": "media/exercises/850GLPXFTN.webp"
+  },
+  {
+    "id": "XZD3XWMHO0",
+    "name": "Agachamento Barra Frente",
+    "group": "Quadríceps",
+    "media": null
+  },
+  {
+    "id": "GAVCPLTSN4",
+    "name": "Agachamento Barra Frente com trava",
+    "group": "Quadríceps",
+    "media": "media/exercises/GAVCPLTSN4.webp"
+  },
+  {
+    "id": "OQX5DYOWR0",
+    "name": "Agachamento Barra Frente Sentando no banco",
+    "group": "Quadríceps",
+    "media": "media/exercises/OQX5DYOWR0.webp"
+  },
+  {
+    "id": "R9BJ72ZINS",
+    "name": "Agachamento Barra Frontal",
+    "group": "Quadríceps",
+    "media": "media/exercises/R9BJ72ZINS.webp"
+  },
+  {
+    "id": "LT20IABERQ",
+    "name": "Agachamento Barra Guiada",
+    "group": "Quadríceps",
+    "media": "media/exercises/LT20IABERQ.webp"
+  },
+  {
+    "id": "23YOD974JB",
+    "name": "Agachamento Barra Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/23YOD974JB.webp"
+  },
+  {
+    "id": "MBOFL86HO3",
+    "name": "Agachamento Bola",
+    "group": "Quadríceps",
+    "media": "media/exercises/MBOFL86HO3.webp"
+  },
+  {
+    "id": "9UVPIUJH38",
+    "name": "Agachamento Búlgaro com Barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/9UVPIUJH38.webp"
+  },
+  {
+    "id": "FG1STZUKNX",
+    "name": "Agachamento Búlgaro com Halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/FG1STZUKNX.webp"
+  },
+  {
+    "id": "S1NB8S18JH",
+    "name": "Agachamento búlgaro com salto",
+    "group": "Quadríceps",
+    "media": "media/exercises/S1NB8S18JH.webp"
+  },
+  {
+    "id": "C88MLKYSZ9",
+    "name": "Agachamento Búlgaro Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/C88MLKYSZ9.webp"
+  },
+  {
+    "id": "45NED2H8S9",
+    "name": "Agachamento Camarão",
+    "group": "Quadríceps",
+    "media": "media/exercises/45NED2H8S9.webp"
+  },
+  {
+    "id": "MIZ17FS56W",
+    "name": "Agachamento com barra no chão seguido de levantamento militar",
+    "group": "Quadríceps",
+    "media": "media/exercises/MIZ17FS56W.webp"
+  },
+  {
+    "id": "XQFOAI6B43",
+    "name": "Agachamento com Barra Sobre a Cabeça",
+    "group": "Quadríceps",
+    "media": "media/exercises/XQFOAI6B43.webp"
+  },
+  {
+    "id": "OTF2HY8JAJ",
+    "name": "Agachamento com Chute Lateral e Toque no Calcanhar",
+    "group": "Quadríceps",
+    "media": "media/exercises/OTF2HY8JAJ.webp"
+  },
+  {
+    "id": "MXPOKUD0W3",
+    "name": "Agachamento com Cinto",
+    "group": "Quadríceps",
+    "media": "media/exercises/MXPOKUD0W3.webp"
+  },
+  {
+    "id": "PODRF08OUK",
+    "name": "Agachamento com Faixa Elástica sobre a Cabeça",
+    "group": "Quadríceps",
+    "media": "media/exercises/PODRF08OUK.webp"
+  },
+  {
+    "id": "YZ4Q6U0Q4F",
+    "name": "Agachamento com Halter sentando no banco",
+    "group": "Quadríceps",
+    "media": "media/exercises/YZ4Q6U0Q4F.webp"
+  },
+  {
+    "id": "M67A6LLZKR",
+    "name": "Agachamento com Halteres no Banco",
+    "group": "Quadríceps",
+    "media": null
+  },
+  {
+    "id": "18UGNSS53P",
+    "name": "Agachamento com Joelho Elevado",
+    "group": "Quadríceps",
+    "media": "media/exercises/18UGNSS53P.webp"
+  },
+  {
+    "id": "U376DX5TWP",
+    "name": "Agachamento com kettlebell",
+    "group": "Quadríceps",
+    "media": "media/exercises/U376DX5TWP.webp"
+  },
+  {
+    "id": "IJAXLFS29A",
+    "name": "Agachamento com salto ajoelhado",
+    "group": "Quadríceps",
+    "media": "media/exercises/IJAXLFS29A.webp"
+  },
+  {
+    "id": "WG7S6GMEH9",
+    "name": "Agachamento com Salto e barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/WG7S6GMEH9.webp"
+  },
+  {
+    "id": "VKIKA7KE5L",
+    "name": "Agachamento com salto e halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/VKIKA7KE5L.webp"
+  },
+  {
+    "id": "GDWFOMZ8EV",
+    "name": "Agachamento com Salto Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/GDWFOMZ8EV.webp"
+  },
+  {
+    "id": "1C9GJIPOC7",
+    "name": "Agachamento com Salto usando Barra Hexagonal",
+    "group": "Quadríceps",
+    "media": "media/exercises/1C9GJIPOC7.webp"
+  },
+  {
+    "id": "QBNRADGT5A",
+    "name": "Agachamento com Sustentação e Elevação de Panturrilhas",
+    "group": "Quadríceps",
+    "media": "media/exercises/QBNRADGT5A.webp"
+  },
+  {
+    "id": "8C1N7NSGHH",
+    "name": "Agachamento com Trava",
+    "group": "Quadríceps",
+    "media": "media/exercises/8C1N7NSGHH.webp"
+  },
+  {
+    "id": "JYBJDK2E87",
+    "name": "Agachamento Cossaco",
+    "group": "Quadríceps",
+    "media": "media/exercises/JYBJDK2E87.webp"
+  },
+  {
+    "id": "OY4TCVEMBS",
+    "name": "Agachamento e press com kettlebell",
+    "group": "Quadríceps",
+    "media": "media/exercises/OY4TCVEMBS.webp"
+  },
+  {
+    "id": "6YERTCV8JW",
+    "name": "Agachamento Elástico",
+    "group": "Quadríceps",
+    "media": "media/exercises/6YERTCV8JW.webp"
+  },
+  {
+    "id": "6SFOGH7NWK",
+    "name": "Agachamento Frontal Cabo Triângulo",
+    "group": "Quadríceps",
+    "media": "media/exercises/6SFOGH7NWK.webp"
+  },
+  {
+    "id": "8JND042DME",
+    "name": "Agachamento Frontal com Cabo",
+    "group": "Quadríceps",
+    "media": "media/exercises/8JND042DME.webp"
+  },
+  {
+    "id": "KK5CQJDH9G",
+    "name": "Agachamento Frontal com Kettlebell",
+    "group": "Quadríceps",
+    "media": "media/exercises/KK5CQJDH9G.webp"
+  },
+  {
+    "id": "NHL8TNDQXC",
+    "name": "Agachamento Hack",
+    "group": "Quadríceps",
+    "media": "media/exercises/NHL8TNDQXC.webp"
+  },
+  {
+    "id": "HSD26U9MTO",
+    "name": "Agachamento Hack Articulado",
+    "group": "Quadríceps",
+    "media": "media/exercises/HSD26U9MTO.webp"
+  },
+  {
+    "id": "P0MMV10EDG",
+    "name": "Agachamento Hack Articulado Invertido",
+    "group": "Quadríceps",
+    "media": "media/exercises/P0MMV10EDG.webp"
+  },
+  {
+    "id": "MBEDBXPPYD",
+    "name": "Agachamento Livre Braço Extendido",
+    "group": "Quadríceps",
+    "media": null
+  },
+  {
+    "id": "5Q81386JMP",
+    "name": "Agachamento Livre sentando no banco",
+    "group": "Quadríceps",
+    "media": "media/exercises/5Q81386JMP.webp"
+  },
+  {
+    "id": "CT9YIMPKJN",
+    "name": "Agachamento na Máquina Abdutora",
+    "group": "Quadríceps",
+    "media": "media/exercises/CT9YIMPKJN.webp"
+  },
+  {
+    "id": "EVGA2PGJ2V",
+    "name": "Agachamento no Landmine",
+    "group": "Quadríceps",
+    "media": "media/exercises/EVGA2PGJ2V.webp"
+  },
+  {
+    "id": "ZW3L5ATC39",
+    "name": "Agachamento Perna Cruzada",
+    "group": "Quadríceps",
+    "media": "media/exercises/ZW3L5ATC39.webp"
+  },
+  {
+    "id": "YYGWRUANJ6",
+    "name": "Agachamento Perna Extendida com halter",
+    "group": "Quadríceps",
+    "media": "media/exercises/YYGWRUANJ6.webp"
+  },
+  {
+    "id": "QBMKE9V6W7",
+    "name": "Agachamento Perna Extendida livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/QBMKE9V6W7.webp"
+  },
+  {
+    "id": "24VQ0G5XYT",
+    "name": "Agachamento Perna Extendida no Banco",
+    "group": "Quadríceps",
+    "media": "media/exercises/24VQ0G5XYT.webp"
+  },
+  {
+    "id": "I2FOMX1ZQP",
+    "name": "Agachamento Pistol com TRX",
+    "group": "Quadríceps",
+    "media": "media/exercises/I2FOMX1ZQP.webp"
+  },
+  {
+    "id": "KW8SV747AS",
+    "name": "Agachamento Sissy",
+    "group": "Quadríceps",
+    "media": "media/exercises/KW8SV747AS.webp"
+  },
+  {
+    "id": "VDGON7JZYU",
+    "name": "Agachamento Sissy",
+    "group": "Quadríceps",
+    "media": "media/exercises/VDGON7JZYU.webp"
+  },
+  {
+    "id": "DD7ANVXBMB",
+    "name": "Agachamento Sissy ajoelhado com Peso Corporal",
+    "group": "Quadríceps",
+    "media": "media/exercises/DD7ANVXBMB.webp"
+  },
+  {
+    "id": "DY2K5PSKA7",
+    "name": "Agachamento Sissy Squat",
+    "group": "Quadríceps",
+    "media": "media/exercises/DY2K5PSKA7.webp"
+  },
+  {
+    "id": "YR39Z0J9D0",
+    "name": "Agachamento Sumô Barra Frente",
+    "group": "Quadríceps",
+    "media": "media/exercises/YR39Z0J9D0.webp"
+  },
+  {
+    "id": "OJKZE4CSM9",
+    "name": "Agachamento Sumô com Barra",
+    "group": "Quadríceps",
+    "media": null
+  },
+  {
+    "id": "31HX2WBYOX",
+    "name": "Agachamento Sumô Halter",
+    "group": "Quadríceps",
+    "media": "media/exercises/31HX2WBYOX.webp"
+  },
+  {
+    "id": "Y0QHGL2BOJ",
+    "name": "Agachamento Sumô Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/Y0QHGL2BOJ.webp"
+  },
+  {
+    "id": "WFUX6H4X8J",
+    "name": "Agachamento Taça",
+    "group": "Quadríceps",
+    "media": "media/exercises/WFUX6H4X8J.webp"
+  },
+  {
+    "id": "KA8YI3F863",
+    "name": "Agachamento Taça com Kettlebell e elástico",
+    "group": "Quadríceps",
+    "media": "media/exercises/KA8YI3F863.webp"
+  },
+  {
+    "id": "947BDXZP90",
+    "name": "Agachamento Unilateral com apoio em caixa",
+    "group": "Quadríceps",
+    "media": "media/exercises/947BDXZP90.webp"
+  },
+  {
+    "id": "F7287IVK26",
+    "name": "Agachamento unilateral cruzado com Barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/F7287IVK26.webp"
+  },
+  {
+    "id": "39U2YUS1PO",
+    "name": "Agachamento unilateral cruzado com haltere",
+    "group": "Quadríceps",
+    "media": "media/exercises/39U2YUS1PO.webp"
+  },
+  {
+    "id": "FYR33BWY9L",
+    "name": "Agachamento unilateral cruzado Livre",
+    "group": "Quadríceps",
+    "media": "media/exercises/FYR33BWY9L.webp"
+  },
+  {
+    "id": "PWAIX9M4IH",
+    "name": "Agachamento Unilateral perna extendida Kettlebell",
+    "group": "Quadríceps",
+    "media": "media/exercises/PWAIX9M4IH.webp"
+  },
+  {
+    "id": "31141706Q3",
+    "name": "Agachamento Unilateral Perna Flexionada",
+    "group": "Quadríceps",
+    "media": "media/exercises/31141706Q3.webp"
+  },
+  {
+    "id": "M52PUK1TZT",
+    "name": "Agachamento Unilateral Apoiado",
+    "group": "Quadríceps",
+    "media": null
+  },
+  {
+    "id": "1XU6XQR9K8",
+    "name": "Alongamento da panturrilha agachado",
+    "group": "Alongamento",
+    "media": "media/exercises/1XU6XQR9K8.webp"
+  },
+  {
+    "id": "IOGYHXQ8F3",
+    "name": "Alongamento da panturrilha com descida do calcanhar",
+    "group": "Alongamento",
+    "media": "media/exercises/IOGYHXQ8F3.webp"
+  },
+  {
+    "id": "0QAS4NA5RI",
+    "name": "Alongamento da parte superior das costas",
+    "group": "Alongamento",
+    "media": "media/exercises/0QAS4NA5RI.webp"
+  },
+  {
+    "id": "S164DX57H5",
+    "name": "Alongamento de Adutores com Pernas Afastadas em Pé",
+    "group": "Alongamento",
+    "media": "media/exercises/S164DX57H5.webp"
+  },
+  {
+    "id": "BHMSCVPRLU",
+    "name": "Alongamento de Glúteos Deitado",
+    "group": "Alongamento",
+    "media": "media/exercises/BHMSCVPRLU.webp"
+  },
+  {
+    "id": "J05XUHR80M",
+    "name": "Alongamento de Isquiotibiais deitado",
+    "group": "Alongamento",
+    "media": "media/exercises/J05XUHR80M.webp"
+  },
+  {
+    "id": "CAX01Q9YJD",
+    "name": "Alongamento de Isquiotibiais em Pé",
+    "group": "Alongamento",
+    "media": "media/exercises/CAX01Q9YJD.webp"
+  },
+  {
+    "id": "UFFCBUW9C4",
+    "name": "Alongamento de ombro com o braço cruzado",
+    "group": "Alongamento",
+    "media": "media/exercises/UFFCBUW9C4.webp"
+  },
+  {
+    "id": "MQH96Y13P4",
+    "name": "Alongamento de Panturrilha com Corda",
+    "group": "Alongamento",
+    "media": "media/exercises/MQH96Y13P4.webp"
+  },
+  {
+    "id": "TC1FTHP0TE",
+    "name": "Alongamento de panturrilha com uma perna",
+    "group": "Alongamento",
+    "media": "media/exercises/TC1FTHP0TE.webp"
+  },
+  {
+    "id": "0PMMC231QE",
+    "name": "Alongamento de Pernas Duplo",
+    "group": "Alongamento",
+    "media": "media/exercises/0PMMC231QE.webp"
+  },
+  {
+    "id": "AN3M8N3QW4",
+    "name": "Alongamento de Punho",
+    "group": "Alongamento",
+    "media": "media/exercises/AN3M8N3QW4.webp"
+  },
+  {
+    "id": "BBZ9AMV0JB",
+    "name": "Alongamento de Quadríceps ajoelhado",
+    "group": "Alongamento",
+    "media": "media/exercises/BBZ9AMV0JB.webp"
+  },
+  {
+    "id": "MPINVOE4MP",
+    "name": "Alongamento de Quadríceps em Quatro Apoios",
+    "group": "Alongamento",
+    "media": "media/exercises/MPINVOE4MP.webp"
+  },
+  {
+    "id": "W7VLBFDDLW",
+    "name": "Alongamento Dinâmico do Peitoral",
+    "group": "Alongamento",
+    "media": "media/exercises/W7VLBFDDLW.webp"
+  },
+  {
+    "id": "IHMHI0NGET",
+    "name": "Alongamento do peitoral reverso",
+    "group": "Alongamento",
+    "media": "media/exercises/IHMHI0NGET.webp"
+  },
+  {
+    "id": "SD941IAPLQ",
+    "name": "Alongamento do tibial posterior",
+    "group": "Alongamento",
+    "media": "media/exercises/SD941IAPLQ.webp"
+  },
+  {
+    "id": "6EE3EB3FHJ",
+    "name": "Alongamento dos Adutores com a Perna Estendida ajoelhado",
+    "group": "Alongamento",
+    "media": "media/exercises/6EE3EB3FHJ.webp"
+  },
+  {
+    "id": "JV7RF9CUUD",
+    "name": "Alongamento dos flexores do quadril em posição de joelho",
+    "group": "Alongamento",
+    "media": "media/exercises/JV7RF9CUUD.webp"
+  },
+  {
+    "id": "86HXDKRQG9",
+    "name": "Alongamento Inclinado Lateral em Pé",
+    "group": "Alongamento",
+    "media": "media/exercises/86HXDKRQG9.webp"
+  },
+  {
+    "id": "8GUQLGPE3B",
+    "name": "Alongamento Sentado para a Panturrilha com Perna Esticada",
+    "group": "Alongamento",
+    "media": "media/exercises/8GUQLGPE3B.webp"
+  },
+  {
+    "id": "36UYU7DQ44",
+    "name": "Anilha Press",
+    "group": "Peito",
+    "media": "media/exercises/36UYU7DQ44.webp"
+  },
+  {
+    "id": "78QWSXRBW2",
+    "name": "Antebraço pegada Neutra Sentado com Halteres",
+    "group": "Antebraço",
+    "media": "media/exercises/78QWSXRBW2.webp"
+  },
+  {
+    "id": "USD32PVAL1",
+    "name": "Antebraço Pronado",
+    "group": "Antebraço",
+    "media": "media/exercises/USD32PVAL1.webp"
+  },
+  {
+    "id": "AGND78Y2CD",
+    "name": "Antebraço Pronado na barra",
+    "group": "Antebraço",
+    "media": "media/exercises/AGND78Y2CD.webp"
+  },
+  {
+    "id": "AQTC67206Z",
+    "name": "Antebraço Pronado na barra apoiado no joelho",
+    "group": "Antebraço",
+    "media": "media/exercises/AQTC67206Z.webp"
+  },
+  {
+    "id": "BYLWR2Q6DB",
+    "name": "Antebraço supinado",
+    "group": "Antebraço",
+    "media": "media/exercises/BYLWR2Q6DB.webp"
+  },
+  {
+    "id": "7T7ZER26YP",
+    "name": "Antebraço supinado na barra",
+    "group": "Antebraço",
+    "media": null
+  },
+  {
+    "id": "XTCQNKHDK1",
+    "name": "Antebraço supinado Unilateral Halter",
+    "group": "Antebraço",
+    "media": "media/exercises/XTCQNKHDK1.webp"
+  },
+  {
+    "id": "O8NLI8UGEE",
+    "name": "Antibraço unilateral no cabo",
+    "group": "Antebraço",
+    "media": "media/exercises/O8NLI8UGEE.webp"
+  },
+  {
+    "id": "GHGDSQV9R9",
+    "name": "Arranco com Barra",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/GHGDSQV9R9.webp"
+  },
+  {
+    "id": "YIH4DQKAOU",
+    "name": "Arranco com kettlebell de um braço",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/YIH4DQKAOU.webp"
+  },
+  {
+    "id": "3UVXAQW73X",
+    "name": "Arranco com kettlebell em afundo",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/3UVXAQW73X.webp"
+  },
+  {
+    "id": "CJVYCR37AZ",
+    "name": "Arranco de Potência",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/CJVYCR37AZ.webp"
+  },
+  {
+    "id": "TUEAPDCJU9",
+    "name": "Arremesso com Barra",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/TUEAPDCJU9.webp"
+  },
+  {
+    "id": "GFVSP6U2UN",
+    "name": "Arremesso com haltere de um braço",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/GFVSP6U2UN.webp"
+  },
+  {
+    "id": "PP0NXA4B2L",
+    "name": "Arremesso e Pressão com Barra",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/PP0NXA4B2L.webp"
+  },
+  {
+    "id": "PBEVV5UC58",
+    "name": "Avanço com Barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/PBEVV5UC58.webp"
+  },
+  {
+    "id": "1UBDPXF4G5",
+    "name": "Avanço com Cabo",
+    "group": "Quadríceps",
+    "media": "media/exercises/1UBDPXF4G5.webp"
+  },
+  {
+    "id": "RDOKA6HTCG",
+    "name": "Avanço com Halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/RDOKA6HTCG.webp"
+  },
+  {
+    "id": "TJFR19GSOZ",
+    "name": "Avanço com Halteres para Trás",
+    "group": "Quadríceps",
+    "media": "media/exercises/TJFR19GSOZ.webp"
+  },
+  {
+    "id": "HU1KVUVFXD",
+    "name": "Avanço Invertido cabo",
+    "group": "Quadríceps",
+    "media": "media/exercises/HU1KVUVFXD.webp"
+  },
+  {
+    "id": "DBMWRV1EC9",
+    "name": "Avanço Invertido com Halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/DBMWRV1EC9.webp"
+  },
+  {
+    "id": "QEMGZISMYM",
+    "name": "Balanço com gymstick",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/QEMGZISMYM.webp"
+  },
+  {
+    "id": "X554MFQH0K",
+    "name": "Balanços com Kettlebell",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/X554MFQH0K.webp"
+  },
+  {
+    "id": "3VO8NUMDTO",
+    "name": "Barbell Hang Clean",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/3VO8NUMDTO.webp"
+  },
+  {
+    "id": "GUJ6M1UGOU",
+    "name": "Barra fixa",
+    "group": "Costas",
+    "media": "media/exercises/GUJ6M1UGOU.webp"
+  },
+  {
+    "id": "3Q6ZP0R02Q",
+    "name": "Barra fixa baixa Pronada",
+    "group": "Costas",
+    "media": "media/exercises/3Q6ZP0R02Q.webp"
+  },
+  {
+    "id": "J578NKJ55P",
+    "name": "Barra fixa com Arco",
+    "group": "Costas",
+    "media": "media/exercises/J578NKJ55P.webp"
+  },
+  {
+    "id": "9CUAR0F1PT",
+    "name": "Barra fixa com braços alternados",
+    "group": "Costas",
+    "media": "media/exercises/9CUAR0F1PT.webp"
+  },
+  {
+    "id": "DPRWMQV9MX",
+    "name": "Barra fixa com Elástica",
+    "group": "Costas",
+    "media": null
+  },
+  {
+    "id": "N0752SMXJR",
+    "name": "Barra Fixa com Giro",
+    "group": "Costas",
+    "media": "media/exercises/N0752SMXJR.webp"
+  },
+  {
+    "id": "IPHQP5RX4C",
+    "name": "Barra Fixa com Pegada Fechada supinada",
+    "group": "Costas",
+    "media": "media/exercises/IPHQP5RX4C.webp"
+  },
+  {
+    "id": "DAMAPXIHMW",
+    "name": "Barra fixa com pegada invertida assistido",
+    "group": "Costas",
+    "media": "media/exercises/DAMAPXIHMW.webp"
+  },
+  {
+    "id": "XBP9A03DJL",
+    "name": "Barra fixa com pegada neutra",
+    "group": "Costas",
+    "media": "media/exercises/XBP9A03DJL.webp"
+  },
+  {
+    "id": "YX3SHM2WD4",
+    "name": "Barra Fixa com Pegada por Trás do Pescoço",
+    "group": "Costas",
+    "media": "media/exercises/YX3SHM2WD4.webp"
+  },
+  {
+    "id": "J3EUO7MDNI",
+    "name": "Barra Fixa com Pegada Supinada",
+    "group": "Costas",
+    "media": "media/exercises/J3EUO7MDNI.webp"
+  },
+  {
+    "id": "NZB2JBEAQB",
+    "name": "Barra fixa com peso",
+    "group": "Costas",
+    "media": "media/exercises/NZB2JBEAQB.webp"
+  },
+  {
+    "id": "AS41P1DVZE",
+    "name": "Barra fixa com Salto",
+    "group": "Costas",
+    "media": "media/exercises/AS41P1DVZE.webp"
+  },
+  {
+    "id": "PV448O5HRH",
+    "name": "Barra Fixa Fechada",
+    "group": "Costas",
+    "media": "media/exercises/PV448O5HRH.webp"
+  },
+  {
+    "id": "5GKUJ59QQS",
+    "name": "Barra Fixa para o Braquial",
+    "group": "Costas",
+    "media": "media/exercises/5GKUJ59QQS.webp"
+  },
+  {
+    "id": "7D2GZBKICM",
+    "name": "Barra fixa pegada supinada",
+    "group": "Costas",
+    "media": "media/exercises/7D2GZBKICM.webp"
+  },
+  {
+    "id": "CJ1SUR8CFR",
+    "name": "Barra fixa Total",
+    "group": "Costas",
+    "media": "media/exercises/CJ1SUR8CFR.webp"
+  },
+  {
+    "id": "Q987NMFU1O",
+    "name": "Barra Fixa Unilateral Com Peso",
+    "group": "Costas",
+    "media": "media/exercises/Q987NMFU1O.webp"
+  },
+  {
+    "id": "JZA2UQSONZ",
+    "name": "Bicicleta (Cardio)",
+    "group": "Cardio",
+    "media": null
+  },
+  {
+    "id": "PAM3K00M8B",
+    "name": "Bike",
+    "group": "Cardio",
+    "media": "media/exercises/PAM3K00M8B.webp"
+  },
+  {
+    "id": "Q81QZA1C5Y",
+    "name": "Bom Dia barra guiada",
+    "group": "Posteriores",
+    "media": "media/exercises/Q81QZA1C5Y.webp"
+  },
+  {
+    "id": "TGS35DM6SF",
+    "name": "Bom dia barra livre",
+    "group": "Posteriores",
+    "media": "media/exercises/TGS35DM6SF.webp"
+  },
+  {
+    "id": "VNI9PVO8TJ",
+    "name": "Bom Dia Elástico",
+    "group": "Posteriores",
+    "media": "media/exercises/VNI9PVO8TJ.webp"
+  },
+  {
+    "id": "AQX2F2HZYI",
+    "name": "Burpee Jack",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/AQX2F2HZYI.webp"
+  },
+  {
+    "id": "8AX0I5QTSJ",
+    "name": "Burpees",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/8AX0I5QTSJ.webp"
+  },
+  {
+    "id": "7XH46J2KS9",
+    "name": "Cadeira flexora",
+    "group": "Posteriores",
+    "media": "media/exercises/7XH46J2KS9.webp"
+  },
+  {
+    "id": "M4A7ABSW75",
+    "name": "Caminhada Lateral Elástico",
+    "group": "Quadríceps",
+    "media": "media/exercises/M4A7ABSW75.webp"
+  },
+  {
+    "id": "07XYM7OXAK",
+    "name": "Canivete bola",
+    "group": "Abdominal",
+    "media": "media/exercises/07XYM7OXAK.webp"
+  },
+  {
+    "id": "G9L4AQV9TN",
+    "name": "Carregamento Zercher",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/G9L4AQV9TN.webp"
+  },
+  {
+    "id": "NHSYYI0YN0",
+    "name": "Catavento corporal",
+    "group": "Alongamento",
+    "media": "media/exercises/NHSYYI0YN0.webp"
+  },
+  {
+    "id": "BXITBD0BS7",
+    "name": "Chutes Alternados de Glúteos no Banco",
+    "group": "Glúteos",
+    "media": "media/exercises/BXITBD0BS7.webp"
+  },
+  {
+    "id": "19PO9DOPJX",
+    "name": "Chutes até o Glúteo",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/19PO9DOPJX.webp"
+  },
+  {
+    "id": "YFVD44L059",
+    "name": "Coice com Perna Flexionada",
+    "group": "Glúteos",
+    "media": "media/exercises/YFVD44L059.webp"
+  },
+  {
+    "id": "FTS00498C0",
+    "name": "Coice de Burro",
+    "group": "Glúteos",
+    "media": "media/exercises/FTS00498C0.webp"
+  },
+  {
+    "id": "GAYHBE35SV",
+    "name": "Corrida - Esteira (Cardio)",
+    "group": "Cardio",
+    "media": null
+  },
+  {
+    "id": "TOBJ652CG1",
+    "name": "Crucifixo banco Inclinado Cross",
+    "group": "Peito",
+    "media": "media/exercises/TOBJ652CG1.webp"
+  },
+  {
+    "id": "3ZDPL7TVMB",
+    "name": "Crucifixo com Cabo Declinado",
+    "group": "Peito",
+    "media": "media/exercises/3ZDPL7TVMB.webp"
+  },
+  {
+    "id": "ORZKOZDHV3",
+    "name": "Crucifixo com Halteres Declinado",
+    "group": "Peito",
+    "media": "media/exercises/ORZKOZDHV3.webp"
+  },
+  {
+    "id": "F1YQW6TKYG",
+    "name": "Crucifixo com Halteres Inclinado",
+    "group": "Peito",
+    "media": "media/exercises/F1YQW6TKYG.webp"
+  },
+  {
+    "id": "ZEO9O5AKXZ",
+    "name": "Crucifixo com TRX",
+    "group": "Peito",
+    "media": "media/exercises/ZEO9O5AKXZ.webp"
+  },
+  {
+    "id": "BKGWTH9WQE",
+    "name": "Crucifixo Crossover polia Alta",
+    "group": "Peito",
+    "media": "media/exercises/BKGWTH9WQE.webp"
+  },
+  {
+    "id": "IKZFBS1QMX",
+    "name": "Crucifixo Crossover polia baixa",
+    "group": "Peito",
+    "media": "media/exercises/IKZFBS1QMX.webp"
+  },
+  {
+    "id": "P403OQAK33",
+    "name": "Crucifixo Crossover superior cabo",
+    "group": "Peito",
+    "media": "media/exercises/P403OQAK33.webp"
+  },
+  {
+    "id": "VLK4KHIUG1",
+    "name": "Crucifixo Crossover Unilateral",
+    "group": "Peito",
+    "media": "media/exercises/VLK4KHIUG1.webp"
+  },
+  {
+    "id": "RTOPQ5B85C",
+    "name": "Crucifixo Halter",
+    "group": "Peito",
+    "media": "media/exercises/RTOPQ5B85C.gif"
+  },
+  {
+    "id": "9W7E0ASCJQ",
+    "name": "Crucifixo Invertido elástico",
+    "group": "Ombro",
+    "media": "media/exercises/9W7E0ASCJQ.webp"
+  },
+  {
+    "id": "H4706NKQZ5",
+    "name": "Crucifixo invertido elástico (2)",
+    "group": "Ombro",
+    "media": null
+  },
+  {
+    "id": "FFSTZXCXVB",
+    "name": "Crucifixo Invertido Elástico (3)",
+    "group": "Ombro",
+    "media": null
+  },
+  {
+    "id": "7PK1JEFJU4",
+    "name": "Crucifixo invertido halter inclinado",
+    "group": "Ombro",
+    "media": "media/exercises/7PK1JEFJU4.webp"
+  },
+  {
+    "id": "SKLWXSKEK8",
+    "name": "Crucifixo invertido inclinado Cabo",
+    "group": "Ombro",
+    "media": "media/exercises/SKLWXSKEK8.webp"
+  },
+  {
+    "id": "RFKXALLNL8",
+    "name": "Crucifixo Invertido máquina",
+    "group": "Ombro",
+    "media": "media/exercises/RFKXALLNL8.webp"
+  },
+  {
+    "id": "5YLLYRMUQB",
+    "name": "Crucifixo Invertido no banco inclinado",
+    "group": "Ombro",
+    "media": "media/exercises/5YLLYRMUQB.webp"
+  },
+  {
+    "id": "TKW92D3L1B",
+    "name": "Crucifixo Invertido Peck Deck",
+    "group": "Ombro",
+    "media": "media/exercises/TKW92D3L1B.webp"
+  },
+  {
+    "id": "V25PDBHBHO",
+    "name": "Crucifixo invertido unilateral com cabo",
+    "group": "Ombro",
+    "media": "media/exercises/V25PDBHBHO.webp"
+  },
+  {
+    "id": "GZ01HCBZ7C",
+    "name": "Crucifixo Peck Deck",
+    "group": "Peito",
+    "media": "media/exercises/GZ01HCBZ7C.webp"
+  },
+  {
+    "id": "I57WXM9HQS",
+    "name": "Crucifixo unilateral Elástico",
+    "group": "Ombro",
+    "media": "media/exercises/I57WXM9HQS.webp"
+  },
+  {
+    "id": "99OXZH4UI5",
+    "name": "Crucifixo Unilateral em Declinado com Cabo",
+    "group": "Peito",
+    "media": "media/exercises/99OXZH4UI5.webp"
+  },
+  {
+    "id": "VELCBT839G",
+    "name": "Cruxifixo invertido deitado no cabo",
+    "group": "Costas",
+    "media": "media/exercises/VELCBT839G.webp"
+  },
+  {
+    "id": "A8LJ8KT9HI",
+    "name": "Cruz de ferro com halteres",
+    "group": "Ombro",
+    "media": "media/exercises/A8LJ8KT9HI.webp"
+  },
+  {
+    "id": "T62SDWNHPV",
+    "name": "Desenvolvimento Alternada em Pé com Halteres",
+    "group": "Ombro",
+    "media": null
+  },
+  {
+    "id": "G08OPPVVR4",
+    "name": "Desenvolvimento Arnold",
+    "group": "Ombro",
+    "media": "media/exercises/G08OPPVVR4.webp"
+  },
+  {
+    "id": "S7D239RX48",
+    "name": "Desenvolvimento Arnold (metade)",
+    "group": "Ombro",
+    "media": "media/exercises/S7D239RX48.webp"
+  },
+  {
+    "id": "1MYIB4YVTG",
+    "name": "Desenvolvimento Arnold com kettlebell",
+    "group": "Ombro",
+    "media": "media/exercises/1MYIB4YVTG.webp"
+  },
+  {
+    "id": "DJV97LRBSQ",
+    "name": "Desenvolvimento arnold unilateral",
+    "group": "Ombro",
+    "media": "media/exercises/DJV97LRBSQ.webp"
+  },
+  {
+    "id": "0O8HS9TI9R",
+    "name": "Desenvolvimento barra atrás sentado",
+    "group": "Ombro",
+    "media": "media/exercises/0O8HS9TI9R.webp"
+  },
+  {
+    "id": "Z7AKRMFWWF",
+    "name": "Desenvolvimento barra frente",
+    "group": "Ombro",
+    "media": "media/exercises/Z7AKRMFWWF.webp"
+  },
+  {
+    "id": "JU4C39M0X0",
+    "name": "Desenvolvimento Barra frente em pé",
+    "group": "Ombro",
+    "media": "media/exercises/JU4C39M0X0.webp"
+  },
+  {
+    "id": "3XYUBRQE0N",
+    "name": "Desenvolvimento barra frente Sentado",
+    "group": "Ombro",
+    "media": "media/exercises/3XYUBRQE0N.webp"
+  },
+  {
+    "id": "2ISB3YXUS0",
+    "name": "Desenvolvimento Barra Guiada atrás",
+    "group": "Ombro",
+    "media": "media/exercises/2ISB3YXUS0.webp"
+  },
+  {
+    "id": "LF9B5DGE7C",
+    "name": "Desenvolvimento barra guiada frente",
+    "group": "Ombro",
+    "media": "media/exercises/LF9B5DGE7C.webp"
+  },
+  {
+    "id": "5QBTYC7593",
+    "name": "Desenvolvimento Cabo Atrás",
+    "group": "Ombro",
+    "media": "media/exercises/5QBTYC7593.webp"
+  },
+  {
+    "id": "Z0IL2IJ1P7",
+    "name": "Desenvolvimento Cabo Triângulo Frente",
+    "group": "Ombro",
+    "media": "media/exercises/Z0IL2IJ1P7.webp"
+  },
+  {
+    "id": "9NZBIPZCP4",
+    "name": "Desenvolvimento com halteres em Z",
+    "group": "Ombro",
+    "media": "media/exercises/9NZBIPZCP4.webp"
+  },
+  {
+    "id": "FHYJGPET1I",
+    "name": "Desenvolvimento com kettlebell",
+    "group": "Ombro",
+    "media": "media/exercises/FHYJGPET1I.webp"
+  },
+  {
+    "id": "OR6OAL1JRU",
+    "name": "Desenvolvimento Cubano",
+    "group": "Ombro",
+    "media": "media/exercises/OR6OAL1JRU.webp"
+  },
+  {
+    "id": "ARXGFFX4QI",
+    "name": "Desenvolvimento cubano sentado com halteres",
+    "group": "Ombro",
+    "media": "media/exercises/ARXGFFX4QI.webp"
+  },
+  {
+    "id": "930GIGVRFT",
+    "name": "Desenvolvimento de ombro unilateral com halter",
+    "group": "Ombro",
+    "media": "media/exercises/930GIGVRFT.webp"
+  },
+  {
+    "id": "GY5QAVRWCH",
+    "name": "Desenvolvimento de ombro unilateral elástico",
+    "group": "Ombro",
+    "media": "media/exercises/GY5QAVRWCH.webp"
+  },
+  {
+    "id": "TI4DFQ56DR",
+    "name": "Desenvolvimento de ombros com halteres em pé com pegada neutra",
+    "group": "Ombro",
+    "media": "media/exercises/TI4DFQ56DR.webp"
+  },
+  {
+    "id": "P5G40D0M3U",
+    "name": "Desenvolvimento de Ombros com Rotação Alternada com Halteres",
+    "group": "Ombro",
+    "media": "media/exercises/P5G40D0M3U.webp"
+  },
+  {
+    "id": "CQIZLDC7U3",
+    "name": "Desenvolvimento de ombros na máquina",
+    "group": "Ombro",
+    "media": "media/exercises/CQIZLDC7U3.webp"
+  },
+  {
+    "id": "YSAIQIS7OP",
+    "name": "Desenvolvimento de ombros na máquina Smith",
+    "group": "Ombro",
+    "media": "media/exercises/YSAIQIS7OP.webp"
+  },
+  {
+    "id": "ML0FCZEMMY",
+    "name": "Desenvolvimento deitado",
+    "group": "Ombro",
+    "media": "media/exercises/ML0FCZEMMY.webp"
+  },
+  {
+    "id": "V8FK9BLDVQ",
+    "name": "Desenvolvimento fechado supinado barra W",
+    "group": "Ombro",
+    "media": "media/exercises/V8FK9BLDVQ.webp"
+  },
+  {
+    "id": "MGF93U6XJS",
+    "name": "Desenvolvimento halter em pé pegada neutra",
+    "group": "Ombro",
+    "media": "media/exercises/MGF93U6XJS.webp"
+  },
+  {
+    "id": "EYE4800W2U",
+    "name": "Desenvolvimento Halter sentado",
+    "group": "Ombro",
+    "media": "media/exercises/EYE4800W2U.webp"
+  },
+  {
+    "id": "K63HOT572C",
+    "name": "Desenvolvimento lateral com elástico",
+    "group": "Ombro",
+    "media": "media/exercises/K63HOT572C.webp"
+  },
+  {
+    "id": "1YRY4E6O5M",
+    "name": "Desenvolvimento máquina aberta",
+    "group": "Ombro",
+    "media": "media/exercises/1YRY4E6O5M.webp"
+  },
+  {
+    "id": "IY78MCWO7M",
+    "name": "Desenvolvimento máquina aberto",
+    "group": "Ombro",
+    "media": "media/exercises/IY78MCWO7M.webp"
+  },
+  {
+    "id": "WFQ1F74DPF",
+    "name": "Desenvolvimento máquina aberto Inclinado",
+    "group": "Ombro",
+    "media": "media/exercises/WFQ1F74DPF.webp"
+  },
+  {
+    "id": "NPYA8E0VD9",
+    "name": "Desenvolvimento máquina fechado",
+    "group": "Ombro",
+    "media": "media/exercises/NPYA8E0VD9.webp"
+  },
+  {
+    "id": "KQ0CN1GAXE",
+    "name": "Desenvolvimento militar atrás da cabeça com gymstick",
+    "group": "Ombro",
+    "media": "media/exercises/KQ0CN1GAXE.webp"
+  },
+  {
+    "id": "0YJEARKW2R",
+    "name": "Desenvolvimento militar barra guiada",
+    "group": "Ombro",
+    "media": "media/exercises/0YJEARKW2R.webp"
+  },
+  {
+    "id": "J85YZP5BSS",
+    "name": "Desenvolvimento militar com barra",
+    "group": "Ombro",
+    "media": "media/exercises/J85YZP5BSS.webp"
+  },
+  {
+    "id": "V1BO1G4F2Q",
+    "name": "Desenvolvimento sentado com elástico",
+    "group": "Ombro",
+    "media": "media/exercises/V1BO1G4F2Q.webp"
+  },
+  {
+    "id": "HEA4TU2RN7",
+    "name": "Desenvolvimento unilateral com halter",
+    "group": "Ombro",
+    "media": "media/exercises/HEA4TU2RN7.webp"
+  },
+  {
+    "id": "17KUA4M7LC",
+    "name": "Dips de escápula",
+    "group": "Ombro",
+    "media": "media/exercises/17KUA4M7LC.webp"
+  },
+  {
+    "id": "C3P5QU8VX7",
+    "name": "Dips na cadeira",
+    "group": "Peito",
+    "media": "media/exercises/C3P5QU8VX7.webp"
+  },
+  {
+    "id": "G92X8GPPGR",
+    "name": "Dumbbell Devil Press",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/G92X8GPPGR.webp"
+  },
+  {
+    "id": "SS2RICHLUR",
+    "name": "Dumbbell Power Clean",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/SS2RICHLUR.webp"
+  },
+  {
+    "id": "6GUL4968GH",
+    "name": "Dumbbell-Raise",
+    "group": "Ombro",
+    "media": "media/exercises/6GUL4968GH.webp"
+  },
+  {
+    "id": "ZPQ4ZYZEBB",
+    "name": "Elevação com Giro do Cotovelo Oposto para o Joelho",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/ZPQ4ZYZEBB.webp"
+  },
+  {
+    "id": "2X7ENSZUR7",
+    "name": "Elevação da Perna em Pé Elástico",
+    "group": "Quadríceps",
+    "media": "media/exercises/2X7ENSZUR7.webp"
+  },
+  {
+    "id": "JX2X2PCPRU",
+    "name": "Elevação de 3 maneiras",
+    "group": "Ombro",
+    "media": "media/exercises/JX2X2PCPRU.webp"
+  },
+  {
+    "id": "RNST4FTH0D",
+    "name": "Elevação de Pernas deitado de Lado",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/RNST4FTH0D.webp"
+  },
+  {
+    "id": "XR73OIH7C2",
+    "name": "Elevação de Quadril com Banda de Resistência de Joelhos",
+    "group": "Glúteos",
+    "media": "media/exercises/XR73OIH7C2.webp"
+  },
+  {
+    "id": "7YY2QO3ESZ",
+    "name": "Elevação de Quadril com Peso Corporal",
+    "group": "Glúteos",
+    "media": "media/exercises/7YY2QO3ESZ.webp"
+  },
+  {
+    "id": "RWZEWCYRCM",
+    "name": "Elevação Frontal Alternada Halter",
+    "group": "Ombro",
+    "media": "media/exercises/RWZEWCYRCM.webp"
+  },
+  {
+    "id": "MIED0DPRA2",
+    "name": "Elevação Frontal Alternado Halter pegada neutra",
+    "group": "Ombro",
+    "media": "media/exercises/MIED0DPRA2.webp"
+  },
+  {
+    "id": "JHQ576132E",
+    "name": "Elevação Frontal banco inclinado",
+    "group": "Ombro",
+    "media": "media/exercises/JHQ576132E.webp"
+  },
+  {
+    "id": "75N3MODFYL",
+    "name": "Elevação frontal banco inclinado barra",
+    "group": "Ombro",
+    "media": "media/exercises/75N3MODFYL.webp"
+  },
+  {
+    "id": "NW27UVHHMY",
+    "name": "Elevação frontal barra cabo (2)",
+    "group": "Ombro",
+    "media": null
+  },
+  {
+    "id": "MM5SLHUH8G",
+    "name": "Elevação Frontal Cabo",
+    "group": "Ombro",
+    "media": "media/exercises/MM5SLHUH8G.webp"
+  },
+  {
+    "id": "CIC1ODE5XX",
+    "name": "Elevação frontal com anilha",
+    "group": "Ombro",
+    "media": "media/exercises/CIC1ODE5XX.webp"
+  },
+  {
+    "id": "M2XCJ5H9XT",
+    "name": "Elevação frontal com barra",
+    "group": "Ombro",
+    "media": "media/exercises/M2XCJ5H9XT.webp"
+  },
+  {
+    "id": "U1XQOGULQU",
+    "name": "Elevação frontal com barra girando",
+    "group": "Ombro",
+    "media": "media/exercises/U1XQOGULQU.webp"
+  },
+  {
+    "id": "PM3KWYTJKF",
+    "name": "Elevação frontal com halteres sentado",
+    "group": "Ombro",
+    "media": "media/exercises/PM3KWYTJKF.webp"
+  },
+  {
+    "id": "G5MSSXC324",
+    "name": "Elevação frontal com halteres sentado",
+    "group": "Ombro",
+    "media": "media/exercises/G5MSSXC324.webp"
+  },
+  {
+    "id": "QKLOQHI7ZP",
+    "name": "Elevação frontal Halter",
+    "group": "Ombro",
+    "media": "media/exercises/QKLOQHI7ZP.webp"
+  },
+  {
+    "id": "9NZ1CAXVPW",
+    "name": "Elevação frontal halter supinado",
+    "group": "Ombro",
+    "media": "media/exercises/9NZ1CAXVPW.webp"
+  },
+  {
+    "id": "GS773R4APN",
+    "name": "Elevação frontal inclinado halter pegada neutra",
+    "group": "Ombro",
+    "media": "media/exercises/GS773R4APN.webp"
+  },
+  {
+    "id": "HPUE5QLRY4",
+    "name": "Elevação frontal lateral com elástico",
+    "group": "Ombro",
+    "media": "media/exercises/HPUE5QLRY4.webp"
+  },
+  {
+    "id": "DY10PERBRO",
+    "name": "Elevação frontal um halter",
+    "group": "Ombro",
+    "media": "media/exercises/DY10PERBRO.webp"
+  },
+  {
+    "id": "DHVJNSR5YP",
+    "name": "Elevação frontal unilateral com cabo",
+    "group": "Ombro",
+    "media": "media/exercises/DHVJNSR5YP.webp"
+  },
+  {
+    "id": "NDFTVB6H3P",
+    "name": "Elevação halter de 4 maneiras",
+    "group": "Ombro",
+    "media": null
+  },
+  {
+    "id": "43TNZ2G50D",
+    "name": "Elevação lateral alternada com halteres",
+    "group": "Ombro",
+    "media": "media/exercises/43TNZ2G50D.webp"
+  },
+  {
+    "id": "OEIYKV6QX9",
+    "name": "Elevação Lateral banco inclinado",
+    "group": "Ombro",
+    "media": "media/exercises/OEIYKV6QX9.webp"
+  },
+  {
+    "id": "0P3XM5DW7K",
+    "name": "Elevação Lateral Banco Inclinado pegada Neutra",
+    "group": "Ombro",
+    "media": "media/exercises/0P3XM5DW7K.webp"
+  },
+  {
+    "id": "GG5I2ZCYJW",
+    "name": "Elevação lateral braço 90°",
+    "group": "Ombro",
+    "media": "media/exercises/GG5I2ZCYJW.webp"
+  },
+  {
+    "id": "Z32V8S0PWE",
+    "name": "Elevação lateral com braço flexionado",
+    "group": "Ombro",
+    "media": "media/exercises/Z32V8S0PWE.webp"
+  },
+  {
+    "id": "SG7LJ0WBDB",
+    "name": "Elevação lateral com halteres com apoio no peito",
+    "group": "Ombro",
+    "media": "media/exercises/SG7LJ0WBDB.webp"
+  },
+  {
+    "id": "QPY3BEF3KS",
+    "name": "Elevação lateral com halteres sentado",
+    "group": "Ombro",
+    "media": "media/exercises/QPY3BEF3KS.webp"
+  },
+  {
+    "id": "RACEDPSMB0",
+    "name": "Elevação lateral com kettlebell",
+    "group": "Ombro",
+    "media": "media/exercises/RACEDPSMB0.webp"
+  },
+  {
+    "id": "IIUPW9F8FF",
+    "name": "Elevação Lateral de Perna com Faixa Elástica",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/IIUPW9F8FF.webp"
+  },
+  {
+    "id": "W29J0Y6ELA",
+    "name": "Elevação Lateral de Perna com Faixa Elástica Deitado de Lado",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/W29J0Y6ELA.webp"
+  },
+  {
+    "id": "NMAPV379NE",
+    "name": "Elevação Lateral Decúbito Frontal",
+    "group": "Ombro",
+    "media": "media/exercises/NMAPV379NE.webp"
+  },
+  {
+    "id": "E0W4JJW5UH",
+    "name": "Elevação Lateral Halter em pé",
+    "group": "Ombro",
+    "media": "media/exercises/E0W4JJW5UH.webp"
+  },
+  {
+    "id": "7UF8TRFFTQ",
+    "name": "Elevação lateral inclinado cabo",
+    "group": "Ombro",
+    "media": "media/exercises/7UF8TRFFTQ.webp"
+  },
+  {
+    "id": "XSRGQWUGUG",
+    "name": "Elevação lateral inclinado halter",
+    "group": "Ombro",
+    "media": "media/exercises/XSRGQWUGUG.webp"
+  },
+  {
+    "id": "0AK1URRFFF",
+    "name": "Elevação Lateral pegada Neutra",
+    "group": "Ombro",
+    "media": "media/exercises/0AK1URRFFF.webp"
+  },
+  {
+    "id": "TKFR0MTCO2",
+    "name": "Elevação Lateral sentado",
+    "group": "Ombro",
+    "media": "media/exercises/TKFR0MTCO2.webp"
+  },
+  {
+    "id": "K7VRQL4E7J",
+    "name": "Elevação lateral unilateral halteres",
+    "group": "Ombro",
+    "media": "media/exercises/K7VRQL4E7J.webp"
+  },
+  {
+    "id": "KMJBVQ1PE3",
+    "name": "Elevação Pélvica Barra",
+    "group": "Glúteos",
+    "media": "media/exercises/KMJBVQ1PE3.webp"
+  },
+  {
+    "id": "JWEL9S0032",
+    "name": "Elevação Pélvica com abertura de pernas",
+    "group": "Glúteos",
+    "media": "media/exercises/JWEL9S0032.webp"
+  },
+  {
+    "id": "IG7IJHXQQT",
+    "name": "Elevação Pélvica com Banda de Resistência",
+    "group": "Glúteos",
+    "media": "media/exercises/IG7IJHXQQT.webp"
+  },
+  {
+    "id": "HLTAHOQZYJ",
+    "name": "Elevação Pélvica com Barra",
+    "group": "Glúteos",
+    "media": "media/exercises/HLTAHOQZYJ.webp"
+  },
+  {
+    "id": "BUTXVZY53E",
+    "name": "Elevação Pélvica Com Barra Declinado",
+    "group": "Glúteos",
+    "media": "media/exercises/BUTXVZY53E.webp"
+  },
+  {
+    "id": "TZI7U7EY2E",
+    "name": "Elevação Pélvica com Faixa Elástica",
+    "group": "Glúteos",
+    "media": "media/exercises/TZI7U7EY2E.webp"
+  },
+  {
+    "id": "2BL8FX1IYG",
+    "name": "Elevação pélvica com halter",
+    "group": "Glúteos",
+    "media": "media/exercises/2BL8FX1IYG.webp"
+  },
+  {
+    "id": "639GXQU9FB",
+    "name": "Elevação Pélvica Declinado",
+    "group": "Glúteos",
+    "media": "media/exercises/639GXQU9FB.webp"
+  },
+  {
+    "id": "BAN6H79FLX",
+    "name": "Elevação pélvica livre",
+    "group": "Glúteos",
+    "media": "media/exercises/BAN6H79FLX.webp"
+  },
+  {
+    "id": "XBI7EAWFI0",
+    "name": "Elevação Pélvica Máquina",
+    "group": "Glúteos",
+    "media": "media/exercises/XBI7EAWFI0.webp"
+  },
+  {
+    "id": "4AX40UWDHD",
+    "name": "Elevação Pélvica na Barra Guiada",
+    "group": "Glúteos",
+    "media": "media/exercises/4AX40UWDHD.webp"
+  },
+  {
+    "id": "99EZSB0397",
+    "name": "Elevação Pélvica na Máquina Smith",
+    "group": "Glúteos",
+    "media": "media/exercises/99EZSB0397.webp"
+  },
+  {
+    "id": "BJMSUQNO5O",
+    "name": "Elevação pélvica unilateral",
+    "group": "Glúteos",
+    "media": "media/exercises/BJMSUQNO5O.webp"
+  },
+  {
+    "id": "0CSPNEQOB4",
+    "name": "Elevação pélvica unilateral banco",
+    "group": "Glúteos",
+    "media": "media/exercises/0CSPNEQOB4.webp"
+  },
+  {
+    "id": "B6RZX8E35M",
+    "name": "Elevação Pélvica Unilateral Com Barra",
+    "group": "Glúteos",
+    "media": "media/exercises/B6RZX8E35M.webp"
+  },
+  {
+    "id": "XYMU5VEB90",
+    "name": "Elevação pélvica unilateral perna extendida",
+    "group": "Glúteos",
+    "media": "media/exercises/XYMU5VEB90.webp"
+  },
+  {
+    "id": "48AKTO6JX2",
+    "name": "Encolhimento Acima da Cabeça",
+    "group": "Ombro",
+    "media": "media/exercises/48AKTO6JX2.webp"
+  },
+  {
+    "id": "QV8QBISF2J",
+    "name": "Encolhimento com Cabo",
+    "group": "Ombro",
+    "media": "media/exercises/QV8QBISF2J.webp"
+  },
+  {
+    "id": "14PSKWTI2W",
+    "name": "Encolhimento com Halteres",
+    "group": "Ombro",
+    "media": "media/exercises/14PSKWTI2W.webp"
+  },
+  {
+    "id": "E99Q65Z5EC",
+    "name": "Encolhimento de Barra Atrás",
+    "group": "Ombro",
+    "media": "media/exercises/E99Q65Z5EC.webp"
+  },
+  {
+    "id": "U3JAMIRIOW",
+    "name": "Encolhimento de Barra frente",
+    "group": "Ombro",
+    "media": "media/exercises/U3JAMIRIOW.webp"
+  },
+  {
+    "id": "UO3Z2C0OV1",
+    "name": "Encolhimento de ombros por trás com barra",
+    "group": "Ombro",
+    "media": "media/exercises/UO3Z2C0OV1.webp"
+  },
+  {
+    "id": "KBV3AITSNH",
+    "name": "Encolhimento Frente barra guiada",
+    "group": "Ombro",
+    "media": "media/exercises/KBV3AITSNH.webp"
+  },
+  {
+    "id": "UO1TVDHBA0",
+    "name": "Encolhimento Halter banco inclinado",
+    "group": "Ombro",
+    "media": "media/exercises/UO1TVDHBA0.webp"
+  },
+  {
+    "id": "HBUK1VR44K",
+    "name": "Encolhimento Inclinado sentado",
+    "group": "Ombro",
+    "media": "media/exercises/HBUK1VR44K.webp"
+  },
+  {
+    "id": "8NSIA3U1FW",
+    "name": "Encolhimento Sentado Halter Unilateral",
+    "group": "Ombro",
+    "media": "media/exercises/8NSIA3U1FW.webp"
+  },
+  {
+    "id": "DHETQV670S",
+    "name": "Esquiador Elástico",
+    "group": "Ombro",
+    "media": "media/exercises/DHETQV670S.webp"
+  },
+  {
+    "id": "XFF9KS9G5U",
+    "name": "Esteira com Inclinação",
+    "group": "Cardio",
+    "media": "media/exercises/XFF9KS9G5U.webp"
+  },
+  {
+    "id": "64CYOSB0QE",
+    "name": "Esteira Ergométrica",
+    "group": "Cardio",
+    "media": "media/exercises/64CYOSB0QE.webp"
+  },
+  {
+    "id": "4VET5QIZ30",
+    "name": "Extensão De Glúteo Em Pé",
+    "group": "Glúteos",
+    "media": "media/exercises/4VET5QIZ30.webp"
+  },
+  {
+    "id": "WK53BEK1B9",
+    "name": "Extensão de joelhos",
+    "group": "Quadríceps",
+    "media": "media/exercises/WK53BEK1B9.webp"
+  },
+  {
+    "id": "ARLXRKJUGB",
+    "name": "Extensão de Perna em Pé no cabo",
+    "group": "Quadríceps",
+    "media": "media/exercises/ARLXRKJUGB.webp"
+  },
+  {
+    "id": "CC23H5DONL",
+    "name": "Extensão de Perna na Máquina Smith Reversa",
+    "group": "Glúteos",
+    "media": "media/exercises/CC23H5DONL.webp"
+  },
+  {
+    "id": "ZQVWL8TEQC",
+    "name": "Extensão de Perna Unilateral",
+    "group": "Quadríceps",
+    "media": "media/exercises/ZQVWL8TEQC.webp"
+  },
+  {
+    "id": "1FVU3N5WGG",
+    "name": "Extensão de Pernas com Elástico Sentado Unilateral",
+    "group": "Quadríceps",
+    "media": "media/exercises/1FVU3N5WGG.webp"
+  },
+  {
+    "id": "IB83QO3XXN",
+    "name": "Extensão de Pernas Sentado com Faixa de Resistência",
+    "group": "Quadríceps",
+    "media": "media/exercises/IB83QO3XXN.webp"
+  },
+  {
+    "id": "K8Q0AMFQVS",
+    "name": "Extensão Lombar com Peso",
+    "group": "Costas",
+    "media": "media/exercises/K8Q0AMFQVS.webp"
+  },
+  {
+    "id": "DBORUMLSI7",
+    "name": "Extensão lombar sentada",
+    "group": "Costas",
+    "media": "media/exercises/DBORUMLSI7.webp"
+  },
+  {
+    "id": "L4E2ITESSN",
+    "name": "Face Pull",
+    "group": "Costas",
+    "media": "media/exercises/L4E2ITESSN.webp"
+  },
+  {
+    "id": "8TLT59UR3P",
+    "name": "Face Pull Ajoelhado",
+    "group": "Costas",
+    "media": "media/exercises/8TLT59UR3P.webp"
+  },
+  {
+    "id": "0DO5CEKD6G",
+    "name": "Face pull com cabo cruzado",
+    "group": "Costas",
+    "media": "media/exercises/0DO5CEKD6G.webp"
+  },
+  {
+    "id": "2918Q9YACB",
+    "name": "Flexão",
+    "group": "Peito",
+    "media": "media/exercises/2918Q9YACB.webp"
+  },
+  {
+    "id": "U5A08F6X7R",
+    "name": "Flexão Bola",
+    "group": "Posteriores",
+    "media": "media/exercises/U5A08F6X7R.webp"
+  },
+  {
+    "id": "WU077EJXNN",
+    "name": "Flexão cobra",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/WU077EJXNN.webp"
+  },
+  {
+    "id": "WPS49TPFXS",
+    "name": "Flexão com barras de apoio",
+    "group": "Peito",
+    "media": "media/exercises/WPS49TPFXS.webp"
+  },
+  {
+    "id": "ZRFTFF41Z6",
+    "name": "Flexão com Cruzamento dos Braços",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/ZRFTFF41Z6.webp"
+  },
+  {
+    "id": "I8F84CJSU4",
+    "name": "Flexão com kettlebell profunda",
+    "group": "Peito",
+    "media": "media/exercises/I8F84CJSU4.webp"
+  },
+  {
+    "id": "WBJ92P3PGS",
+    "name": "Flexão com parada de mãos",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/WBJ92P3PGS.webp"
+  },
+  {
+    "id": "RKP0NN6R7H",
+    "name": "Flexão com peso",
+    "group": "Peito",
+    "media": "media/exercises/RKP0NN6R7H.webp"
+  },
+  {
+    "id": "XLZD4DLJYE",
+    "name": "Flexão com Rotação",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/XLZD4DLJYE.webp"
+  },
+  {
+    "id": "JKNU20JX6M",
+    "name": "Flexão com Toque no Peito",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/JKNU20JX6M.webp"
+  },
+  {
+    "id": "Z1WVDJZBP2",
+    "name": "Flexão com Toque nos Dedos dos Pés",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/Z1WVDJZBP2.webp"
+  },
+  {
+    "id": "DGAVC0FLZ1",
+    "name": "Flexão com um braço",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/DGAVC0FLZ1.webp"
+  },
+  {
+    "id": "C7PNS9U2LI",
+    "name": "Flexão de Braço com Arqueamento",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/C7PNS9U2LI.webp"
+  },
+  {
+    "id": "TBHUQ15ICU",
+    "name": "Flexão de Braço com Bola Medicinal com Apoio em Um Braço",
+    "group": "Peito",
+    "media": "media/exercises/TBHUQ15ICU.webp"
+  },
+  {
+    "id": "RXSGSR2FKR",
+    "name": "Flexão de Braço com bola no pé",
+    "group": "Peito",
+    "media": "media/exercises/RXSGSR2FKR.webp"
+  },
+  {
+    "id": "FND7AHR852",
+    "name": "Flexão de Braço com Uma Perna",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/FND7AHR852.webp"
+  },
+  {
+    "id": "92FU7CSE3H",
+    "name": "Flexão de braço fechado",
+    "group": "Tríceps",
+    "media": "media/exercises/92FU7CSE3H.webp"
+  },
+  {
+    "id": "45HFT7RJVQ",
+    "name": "Flexão de Braços com Toque no Ombro",
+    "group": "Peito",
+    "media": "media/exercises/45HFT7RJVQ.webp"
+  },
+  {
+    "id": "10XC0ZSMWN",
+    "name": "Flexão de Cotovelos na Barra",
+    "group": "Ombro",
+    "media": "media/exercises/10XC0ZSMWN.webp"
+  },
+  {
+    "id": "NWQ5QBSFN9",
+    "name": "Flexão de Peito com TRX",
+    "group": "Peito",
+    "media": "media/exercises/NWQ5QBSFN9.webp"
+  },
+  {
+    "id": "NS9JA3223D",
+    "name": "Flexão de Perna com Halteres em Decúbito Dorsal",
+    "group": "Posteriores",
+    "media": "media/exercises/NS9JA3223D.webp"
+  },
+  {
+    "id": "8LPRKLI28S",
+    "name": "Flexão de Pernas com Faixa Elástica",
+    "group": "Posteriores",
+    "media": "media/exercises/8LPRKLI28S.webp"
+  },
+  {
+    "id": "JU9R10LJUG",
+    "name": "Flexão de Pernas com Halteres Declinado",
+    "group": "Posteriores",
+    "media": "media/exercises/JU9R10LJUG.webp"
+  },
+  {
+    "id": "J48QTB800Z",
+    "name": "Flexão de Pernas deitado cabo",
+    "group": "Posteriores",
+    "media": "media/exercises/J48QTB800Z.webp"
+  },
+  {
+    "id": "C69PH9PJQZ",
+    "name": "Flexão de Punho Fechado",
+    "group": "Peito",
+    "media": "media/exercises/C69PH9PJQZ.webp"
+  },
+  {
+    "id": "9ILZDLXZC6",
+    "name": "Flexão de Queda",
+    "group": "Peito",
+    "media": "media/exercises/9ILZDLXZC6.webp"
+  },
+  {
+    "id": "J52HJ33C9I",
+    "name": "Flexão Declinada",
+    "group": "Peito",
+    "media": "media/exercises/J52HJ33C9I.webp"
+  },
+  {
+    "id": "7G5EWBT65P",
+    "name": "Flexão Fechada com bola medicinal",
+    "group": "Tríceps",
+    "media": "media/exercises/7G5EWBT65P.webp"
+  },
+  {
+    "id": "35SRX6MLJU",
+    "name": "Flexão inclinada",
+    "group": "Peito",
+    "media": "media/exercises/35SRX6MLJU.webp"
+  },
+  {
+    "id": "KUHVURC9WR",
+    "name": "Flexão Invertida",
+    "group": "Peito",
+    "media": "media/exercises/KUHVURC9WR.webp"
+  },
+  {
+    "id": "6Q2D5XA86Q",
+    "name": "Flexão Nórdica",
+    "group": "Posteriores",
+    "media": "media/exercises/6Q2D5XA86Q.webp"
+  },
+  {
+    "id": "YFMLO2VDD0",
+    "name": "Glúteo Coice",
+    "group": "Glúteos",
+    "media": "media/exercises/YFMLO2VDD0.webp"
+  },
+  {
+    "id": "WCN48A201X",
+    "name": "Glúteo Coice com Elástico",
+    "group": "Glúteos",
+    "media": "media/exercises/WCN48A201X.webp"
+  },
+  {
+    "id": "ESV0E854JF",
+    "name": "Glúteo Coice com Perna Flexionada",
+    "group": "Glúteos",
+    "media": "media/exercises/ESV0E854JF.webp"
+  },
+  {
+    "id": "D48IRBY6LR",
+    "name": "Glúteo Coice com Pernas Flexionada com Faixa",
+    "group": "Glúteos",
+    "media": "media/exercises/D48IRBY6LR.webp"
+  },
+  {
+    "id": "M77F5JWUY3",
+    "name": "Glúteo Coice em Pé com Elástico",
+    "group": "Glúteos",
+    "media": "media/exercises/M77F5JWUY3.webp"
+  },
+  {
+    "id": "0N1PUI1M53",
+    "name": "Glúteo Coice Na barra guiada",
+    "group": "Glúteos",
+    "media": "media/exercises/0N1PUI1M53.webp"
+  },
+  {
+    "id": "Q2PN2JJAD9",
+    "name": "Glúteo Coice Na Máquina",
+    "group": "Glúteos",
+    "media": "media/exercises/Q2PN2JJAD9.webp"
+  },
+  {
+    "id": "JONZ7K9EFV",
+    "name": "Glúteo Coice No Smith",
+    "group": "Glúteos",
+    "media": "media/exercises/JONZ7K9EFV.webp"
+  },
+  {
+    "id": "8VL311UKQB",
+    "name": "Glúteo com Elevação de braço e perna alternada",
+    "group": "Glúteos",
+    "media": "media/exercises/8VL311UKQB.webp"
+  },
+  {
+    "id": "0FK953OS2D",
+    "name": "Glúteo Hiperextensão com elástico",
+    "group": "Glúteos",
+    "media": "media/exercises/0FK953OS2D.webp"
+  },
+  {
+    "id": "NYDL9L01PR",
+    "name": "Glúteo máquina unilateral",
+    "group": "Glúteos",
+    "media": "media/exercises/NYDL9L01PR.webp"
+  },
+  {
+    "id": "161JDAE804",
+    "name": "Glúteo perna dobrada banco",
+    "group": "Glúteos",
+    "media": "media/exercises/161JDAE804.webp"
+  },
+  {
+    "id": "IOXLY1PQDX",
+    "name": "Glúteo perna reta no cabo",
+    "group": "Glúteos",
+    "media": "media/exercises/IOXLY1PQDX.webp"
+  },
+  {
+    "id": "2YVWOYQV91",
+    "name": "Glúteo Quatro apoios",
+    "group": "Glúteos",
+    "media": "media/exercises/2YVWOYQV91.webp"
+  },
+  {
+    "id": "DSHZ30N4V3",
+    "name": "Glúteo quatro apoios livre",
+    "group": "Glúteos",
+    "media": "media/exercises/DSHZ30N4V3.webp"
+  },
+  {
+    "id": "QAJ4DH2HIL",
+    "name": "Gluteos Coice cabo perna dobrada",
+    "group": "Glúteos",
+    "media": "media/exercises/QAJ4DH2HIL.webp"
+  },
+  {
+    "id": "TC8ZZ76341",
+    "name": "Glúteos Coice com Faixa Elástica",
+    "group": "Glúteos",
+    "media": "media/exercises/TC8ZZ76341.webp"
+  },
+  {
+    "id": "A7VVM02HH7",
+    "name": "Gúteo Chutes Alternados de Glúteos no Banco",
+    "group": "Glúteos",
+    "media": "media/exercises/A7VVM02HH7.webp"
+  },
+  {
+    "id": "V3E6O1DJZZ",
+    "name": "Gúteo Hiperextensão Invertida",
+    "group": "Glúteos",
+    "media": "media/exercises/V3E6O1DJZZ.webp"
+  },
+  {
+    "id": "UPD4LYOPIB",
+    "name": "Hack Horizontal",
+    "group": "Quadríceps",
+    "media": "media/exercises/UPD4LYOPIB.webp"
+  },
+  {
+    "id": "ZGKO8JPNGF",
+    "name": "Hiperextensão",
+    "group": "Posteriores",
+    "media": "media/exercises/ZGKO8JPNGF.webp"
+  },
+  {
+    "id": "JME4UIRE3Y",
+    "name": "Hiperextensão com Torção",
+    "group": "Posteriores",
+    "media": "media/exercises/JME4UIRE3Y.webp"
+  },
+  {
+    "id": "NVAX5KUTH8",
+    "name": "Hiperextensão Invertida de Sapo",
+    "group": "Glúteos",
+    "media": "media/exercises/NVAX5KUTH8.webp"
+  },
+  {
+    "id": "K1CR2C48H9",
+    "name": "Hiperextensão Reversa com elástico",
+    "group": "Glúteos",
+    "media": "media/exercises/K1CR2C48H9.webp"
+  },
+  {
+    "id": "6R3HSHV0DN",
+    "name": "Impulso com barra",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/6R3HSHV0DN.webp"
+  },
+  {
+    "id": "5JG9721S5J",
+    "name": "Inclinação Lateral",
+    "group": "Abdominal",
+    "media": "media/exercises/5JG9721S5J.webp"
+  },
+  {
+    "id": "X2OQ9A9AQD",
+    "name": "Inclinação Lateral em Pé",
+    "group": "Abdominal",
+    "media": "media/exercises/X2OQ9A9AQD.webp"
+  },
+  {
+    "id": "4MKM6L7JD5",
+    "name": "Inclinação Lateral em Pé",
+    "group": "Alongamento",
+    "media": "media/exercises/4MKM6L7JD5.webp"
+  },
+  {
+    "id": "DHWTQWCW1X",
+    "name": "Inverso Pararela",
+    "group": "Abdominal",
+    "media": "media/exercises/DHWTQWCW1X.webp"
+  },
+  {
+    "id": "URCV5WIGQC",
+    "name": "Joelho Alternado no Peito",
+    "group": "Posteriores",
+    "media": "media/exercises/URCV5WIGQC.webp"
+  },
+  {
+    "id": "PGTHACCM21",
+    "name": "Kettlebell em Forma de Oito",
+    "group": "Abdominal",
+    "media": "media/exercises/PGTHACCM21.webp"
+  },
+  {
+    "id": "DN62W7OTHH",
+    "name": "Kettlebell Hang Clean",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/DN62W7OTHH.webp"
+  },
+  {
+    "id": "3XRRUJM9ZK",
+    "name": "Leg Press 30°",
+    "group": "Quadríceps",
+    "media": "media/exercises/3XRRUJM9ZK.webp"
+  },
+  {
+    "id": "TTSPBM2M7O",
+    "name": "Leg Press 45°",
+    "group": "Quadríceps",
+    "media": "media/exercises/TTSPBM2M7O.webp"
+  },
+  {
+    "id": "LTI3LLV049",
+    "name": "Leg Press 45° unilateral",
+    "group": "Quadríceps",
+    "media": "media/exercises/LTI3LLV049.webp"
+  },
+  {
+    "id": "SLQDKOYOCG",
+    "name": "Leg press 90° Barra Guiada",
+    "group": "Quadríceps",
+    "media": "media/exercises/SLQDKOYOCG.webp"
+  },
+  {
+    "id": "4HM401T439",
+    "name": "Leg Press Alternado Deitado com Elástico",
+    "group": "Quadríceps",
+    "media": "media/exercises/4HM401T439.webp"
+  },
+  {
+    "id": "QJZ47ZVZG0",
+    "name": "Leg Press Horizontal",
+    "group": "Quadríceps",
+    "media": "media/exercises/QJZ47ZVZG0.webp"
+  },
+  {
+    "id": "P3U5UX62WY",
+    "name": "Levantamento Lateral de Perna em Quatro Apoios",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/P3U5UX62WY.webp"
+  },
+  {
+    "id": "X8PF8OG1L3",
+    "name": "Levantamento Terra Barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/X8PF8OG1L3.webp"
+  },
+  {
+    "id": "H3XLH2K67P",
+    "name": "Levantamento Terra com Halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/H3XLH2K67P.webp"
+  },
+  {
+    "id": "RYWT714R9Q",
+    "name": "Levantamento Terra com Kettlebell",
+    "group": "Quadríceps",
+    "media": "media/exercises/RYWT714R9Q.webp"
+  },
+  {
+    "id": "2ICMJWC0Y6",
+    "name": "Levantamento Terra máquina",
+    "group": "Quadríceps",
+    "media": "media/exercises/2ICMJWC0Y6.webp"
+  },
+  {
+    "id": "YOCBPG6JXQ",
+    "name": "Levantamento Terra Romeno Barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/YOCBPG6JXQ.webp"
+  },
+  {
+    "id": "9B5AT92T85",
+    "name": "Levantamento terra romeno com halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/9B5AT92T85.webp"
+  },
+  {
+    "id": "L7V1TFX6BF",
+    "name": "Levantamento Terra Sumô Barra",
+    "group": "Quadríceps",
+    "media": "media/exercises/L7V1TFX6BF.webp"
+  },
+  {
+    "id": "HD3TYW5VKB",
+    "name": "Levantamento terra sumô com halter",
+    "group": "Posteriores",
+    "media": "media/exercises/HD3TYW5VKB.webp"
+  },
+  {
+    "id": "4UMLSWVCUB",
+    "name": "Levantamento Terra Sumô com Halteres",
+    "group": "Quadríceps",
+    "media": "media/exercises/4UMLSWVCUB.webp"
+  },
+  {
+    "id": "CENIN3PL5U",
+    "name": "Levantamento Terra Zercher",
+    "group": "Posteriores",
+    "media": "media/exercises/CENIN3PL5U.webp"
+  },
+  {
+    "id": "AQP4IMOW0D",
+    "name": "Levantamento Turco",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/AQP4IMOW0D.webp"
+  },
+  {
+    "id": "KPN2F1HQ4H",
+    "name": "Manguito",
+    "group": "Ombro",
+    "media": "media/exercises/KPN2F1HQ4H.webp"
+  },
+  {
+    "id": "T3I203S6ST",
+    "name": "Manguito cabo Rotação interna",
+    "group": "Ombro",
+    "media": "media/exercises/T3I203S6ST.webp"
+  },
+  {
+    "id": "DITHNHRYT0",
+    "name": "Manguito externo livre",
+    "group": "Ombro",
+    "media": "media/exercises/DITHNHRYT0.webp"
+  },
+  {
+    "id": "UWQ2CDME9Z",
+    "name": "Manguito Rotação Externa de Ombro com Cabo",
+    "group": "Ombro",
+    "media": "media/exercises/UWQ2CDME9Z.webp"
+  },
+  {
+    "id": "FFV89IT8TI",
+    "name": "Manguito Rotação interna do ombro sentada com cabo",
+    "group": "Ombro",
+    "media": "media/exercises/FFV89IT8TI.webp"
+  },
+  {
+    "id": "I5O1YPQ20M",
+    "name": "Máquina de remo",
+    "group": "Costas",
+    "media": "media/exercises/I5O1YPQ20M.webp"
+  },
+  {
+    "id": "OGFIYXRW73",
+    "name": "Mergulho reverso",
+    "group": "Costas",
+    "media": "media/exercises/OGFIYXRW73.webp"
+  },
+  {
+    "id": "8V8AJYOCK9",
+    "name": "Mesa flexora",
+    "group": "Posteriores",
+    "media": "media/exercises/8V8AJYOCK9.webp"
+  },
+  {
+    "id": "WFF2LRMHQZ",
+    "name": "Mesa Flexora Unilateral",
+    "group": "Posteriores",
+    "media": null
+  },
+  {
+    "id": "W3HN276UZC",
+    "name": "Minhoca",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/W3HN276UZC.webp"
+  },
+  {
+    "id": "RS91ZC7MEG",
+    "name": "Muscle Snatch",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/RS91ZC7MEG.webp"
+  },
+  {
+    "id": "JY9TOOZH9C",
+    "name": "Nave Seal Burpee",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/JY9TOOZH9C.gif"
+  },
+  {
+    "id": "7J48JFPTGZ",
+    "name": "Panturilha Leg Press 30°",
+    "group": "Panturilha",
+    "media": null
+  },
+  {
+    "id": "Z66LK9OZ00",
+    "name": "Panturilha Leg Press Horizontal",
+    "group": "Panturilha",
+    "media": "media/exercises/Z66LK9OZ00.webp"
+  },
+  {
+    "id": "OOGUJH2ZIA",
+    "name": "Panturrilha Barra Guiada",
+    "group": "Panturilha",
+    "media": "media/exercises/OOGUJH2ZIA.webp"
+  },
+  {
+    "id": "WYJRKLFR9F",
+    "name": "Panturrilha chão Barra Guiada",
+    "group": "Panturilha",
+    "media": "media/exercises/WYJRKLFR9F.webp"
+  },
+  {
+    "id": "6903DDX8QX",
+    "name": "Panturrilha Elástico",
+    "group": "Panturilha",
+    "media": "media/exercises/6903DDX8QX.webp"
+  },
+  {
+    "id": "1FZSROUEEF",
+    "name": "Panturrilha Hack",
+    "group": "Panturilha",
+    "media": "media/exercises/1FZSROUEEF.webp"
+  },
+  {
+    "id": "ZN5MMUXZDU",
+    "name": "Panturrilha Hack Unilateral",
+    "group": "Panturilha",
+    "media": "media/exercises/ZN5MMUXZDU.webp"
+  },
+  {
+    "id": "G3TJ3IJ9MZ",
+    "name": "Panturrilha Leg Press 45°",
+    "group": "Panturilha",
+    "media": "media/exercises/G3TJ3IJ9MZ.webp"
+  },
+  {
+    "id": "TKEO4HK49V",
+    "name": "Panturrilha Livre",
+    "group": "Panturilha",
+    "media": "media/exercises/TKEO4HK49V.webp"
+  },
+  {
+    "id": "2E0HJ1FLVI",
+    "name": "Panturrilha Livre com Halter",
+    "group": "Panturilha",
+    "media": "media/exercises/2E0HJ1FLVI.webp"
+  },
+  {
+    "id": "LCWZM57C3O",
+    "name": "Panturrilha Livre inclinada no banco",
+    "group": "Panturilha",
+    "media": "media/exercises/LCWZM57C3O.webp"
+  },
+  {
+    "id": "BNSTJ7E40X",
+    "name": "Panturrilha Livre Unilateral Inclinada no banco",
+    "group": "Panturilha",
+    "media": "media/exercises/BNSTJ7E40X.webp"
+  },
+  {
+    "id": "ZIHQ4EGAT1",
+    "name": "Panturrilha Máquina",
+    "group": "Panturilha",
+    "media": "media/exercises/ZIHQ4EGAT1.webp"
+  },
+  {
+    "id": "SO4JZBGK1N",
+    "name": "Panturrilha Máquina",
+    "group": "Panturilha",
+    "media": "media/exercises/SO4JZBGK1N.webp"
+  },
+  {
+    "id": "KRA0PCA1EY",
+    "name": "Panturrilha Sentado com barra",
+    "group": "Panturilha",
+    "media": "media/exercises/KRA0PCA1EY.webp"
+  },
+  {
+    "id": "J7LKGL0UBG",
+    "name": "Panturrilha Step Barra Livre",
+    "group": "Panturilha",
+    "media": "media/exercises/J7LKGL0UBG.webp"
+  },
+  {
+    "id": "XL7AA7AAXJ",
+    "name": "Panturrilha Unilateral Leg Press 45°",
+    "group": "Panturilha",
+    "media": "media/exercises/XL7AA7AAXJ.webp"
+  },
+  {
+    "id": "LNA1VQ4MAZ",
+    "name": "Panturrilha Unilateral Livre",
+    "group": "Panturilha",
+    "media": "media/exercises/LNA1VQ4MAZ.webp"
+  },
+  {
+    "id": "EWEC61Q5FO",
+    "name": "Panturrilhas em Pé",
+    "group": "Panturilha",
+    "media": "media/exercises/EWEC61Q5FO.webp"
+  },
+  {
+    "id": "29JR2XTYO2",
+    "name": "Paralelas",
+    "group": "Peito",
+    "media": "media/exercises/29JR2XTYO2.webp"
+  },
+  {
+    "id": "ZHHOPH8TRK",
+    "name": "Pararela",
+    "group": "Abdominal",
+    "media": "media/exercises/ZHHOPH8TRK.webp"
+  },
+  {
+    "id": "P6Y901ERNT",
+    "name": "Passo de Esqui",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/P6Y901ERNT.webp"
+  },
+  {
+    "id": "V40LRW0NKX",
+    "name": "Passo Invertido com Elevação do Joelho",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/V40LRW0NKX.webp"
+  },
+  {
+    "id": "CRK0HBIWY3",
+    "name": "Peck Deck",
+    "group": "Peito",
+    "media": "media/exercises/CRK0HBIWY3.webp"
+  },
+  {
+    "id": "QSX9AAZTYB",
+    "name": "Polichinelo Frontal",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/QSX9AAZTYB.webp"
+  },
+  {
+    "id": "TM048VH0JO",
+    "name": "Polichinelos",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/TM048VH0JO.webp"
+  },
+  {
+    "id": "QGKXLAUVAB",
+    "name": "Ponte com Faixa Elástica",
+    "group": "Glúteos",
+    "media": "media/exercises/QGKXLAUVAB.webp"
+  },
+  {
+    "id": "QE29K7RCI1",
+    "name": "Posterior cabo corda dupla",
+    "group": "Ombro",
+    "media": "media/exercises/QE29K7RCI1.webp"
+  },
+  {
+    "id": "RVRJKGKFUY",
+    "name": "Posterior de ombro elástico",
+    "group": "Ombro",
+    "media": "media/exercises/RVRJKGKFUY.webp"
+  },
+  {
+    "id": "3T4W20YHWF",
+    "name": "Postura de meio sapo",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/3T4W20YHWF.webp"
+  },
+  {
+    "id": "QYZ1VTZJAO",
+    "name": "Postura do Arco Oscilante",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/QYZ1VTZJAO.webp"
+  },
+  {
+    "id": "66JSS97W9L",
+    "name": "Postura do Bebê Feliz",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/66JSS97W9L.webp"
+  },
+  {
+    "id": "HV7IO8EDO6",
+    "name": "Postura do sapo",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/HV7IO8EDO6.webp"
+  },
+  {
+    "id": "NW21LNT2EB",
+    "name": "Prancha",
+    "group": "Abdominal",
+    "media": "media/exercises/NW21LNT2EB.webp"
+  },
+  {
+    "id": "YYAS05IZ7W",
+    "name": "Prancha Bola",
+    "group": "Abdominal",
+    "media": "media/exercises/YYAS05IZ7W.webp"
+  },
+  {
+    "id": "RL6RJGO770",
+    "name": "Prancha Lateral com Elevação",
+    "group": "Abdominal",
+    "media": "media/exercises/RL6RJGO770.webp"
+  },
+  {
+    "id": "WU3X3OHNKE",
+    "name": "Pular Corda",
+    "group": "Cardio",
+    "media": "media/exercises/WU3X3OHNKE.webp"
+  },
+  {
+    "id": "D9YKE7Z8FO",
+    "name": "Pull Up",
+    "group": "Costas",
+    "media": "media/exercises/D9YKE7Z8FO.webp"
+  },
+  {
+    "id": "QARF1C5E2U",
+    "name": "Pulldown com corda",
+    "group": "Costas",
+    "media": "media/exercises/QARF1C5E2U.webp"
+  },
+  {
+    "id": "BXP1603LGZ",
+    "name": "Pulldown inclinado com corda",
+    "group": "Costas",
+    "media": "media/exercises/BXP1603LGZ.webp"
+  },
+  {
+    "id": "KZJ12JB5CR",
+    "name": "Pulldown Unilateral no Cabo",
+    "group": "Costas",
+    "media": "media/exercises/KZJ12JB5CR.webp"
+  },
+  {
+    "id": "PM6RCA40F5",
+    "name": "Pullover com Barra",
+    "group": "Peito",
+    "media": "media/exercises/PM6RCA40F5.webp"
+  },
+  {
+    "id": "L6ZRTNAT9Y",
+    "name": "Pullover com Barra W Pegada invertida",
+    "group": "Peito",
+    "media": "media/exercises/L6ZRTNAT9Y.webp"
+  },
+  {
+    "id": "I3I8IZDJ1H",
+    "name": "Pullover com Cabo",
+    "group": "Peito",
+    "media": "media/exercises/I3I8IZDJ1H.webp"
+  },
+  {
+    "id": "1O65Z9KQUE",
+    "name": "Pullover com Cabo corda",
+    "group": "Peito",
+    "media": "media/exercises/1O65Z9KQUE.webp"
+  },
+  {
+    "id": "D75XNENJHI",
+    "name": "Pullover com cabo sentado",
+    "group": "Peito",
+    "media": "media/exercises/D75XNENJHI.webp"
+  },
+  {
+    "id": "3LWNGQ5PSD",
+    "name": "Pullover com halter (joelhos a 90 graus)",
+    "group": "Peito",
+    "media": "media/exercises/3LWNGQ5PSD.webp"
+  },
+  {
+    "id": "40YYG4I1CR",
+    "name": "Pullover com haltere",
+    "group": "Peito",
+    "media": "media/exercises/40YYG4I1CR.webp"
+  },
+  {
+    "id": "552M4QKTJ1",
+    "name": "Pullover com Halteres na Bola de Estabilidade",
+    "group": "Peito",
+    "media": "media/exercises/552M4QKTJ1.webp"
+  },
+  {
+    "id": "HOMAFHSH98",
+    "name": "Pulos com Abertura de Pernas",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/HOMAFHSH98.webp"
+  },
+  {
+    "id": "L9SDU1NJF3",
+    "name": "Pulos de Joelho Elevado",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/L9SDU1NJF3.webp"
+  },
+  {
+    "id": "AJQYN2GMLW",
+    "name": "Puxada ajoelhada com elástica",
+    "group": "Costas",
+    "media": "media/exercises/AJQYN2GMLW.webp"
+  },
+  {
+    "id": "H8UBS7V7D1",
+    "name": "Puxada Alta",
+    "group": "Costas",
+    "media": "media/exercises/H8UBS7V7D1.webp"
+  },
+  {
+    "id": "YZT3XA56QD",
+    "name": "Puxada alta unilateral alta ajoelhada",
+    "group": "Costas",
+    "media": "media/exercises/YZT3XA56QD.webp"
+  },
+  {
+    "id": "H0OTQKACKC",
+    "name": "Puxada com Faixa Elástica",
+    "group": "Costas",
+    "media": "media/exercises/H0OTQKACKC.webp"
+  },
+  {
+    "id": "KEYXWXZ368",
+    "name": "Puxada com Um Braço com Cabo",
+    "group": "Costas",
+    "media": null
+  },
+  {
+    "id": "RDC29PXW7M",
+    "name": "Puxada com Um Braço com Peso Adicional",
+    "group": "Costas",
+    "media": "media/exercises/RDC29PXW7M.webp"
+  },
+  {
+    "id": "QBO9G0LBW0",
+    "name": "Puxada Costa",
+    "group": "Costas",
+    "media": "media/exercises/QBO9G0LBW0.webp"
+  },
+  {
+    "id": "PK230VQEPD",
+    "name": "Puxada De Cabo Ajoelhada",
+    "group": "Posteriores",
+    "media": "media/exercises/PK230VQEPD.webp"
+  },
+  {
+    "id": "M0VCR8GD1L",
+    "name": "Puxada de face com cabo cruzado",
+    "group": "Costas",
+    "media": "media/exercises/M0VCR8GD1L.webp"
+  },
+  {
+    "id": "N58UWAOUNS",
+    "name": "Puxada em Pé com Torção no Cabo",
+    "group": "Costas",
+    "media": "media/exercises/N58UWAOUNS.webp"
+  },
+  {
+    "id": "8V0J7GA32D",
+    "name": "Puxada escapular na barra fixa",
+    "group": "Costas",
+    "media": "media/exercises/8V0J7GA32D.webp"
+  },
+  {
+    "id": "X7JVUBASNV",
+    "name": "Puxada Frente",
+    "group": "Costas",
+    "media": "media/exercises/X7JVUBASNV.webp"
+  },
+  {
+    "id": "UNDNFMAHA0",
+    "name": "Puxada frente Cabo bilateral",
+    "group": "Costas",
+    "media": "media/exercises/UNDNFMAHA0.webp"
+  },
+  {
+    "id": "3IES9B11NN",
+    "name": "Puxada Frente Cabo Cruzado",
+    "group": "Costas",
+    "media": "media/exercises/3IES9B11NN.webp"
+  },
+  {
+    "id": "D740UOSNYV",
+    "name": "Puxada frente com Triângulo",
+    "group": "Costas",
+    "media": "media/exercises/D740UOSNYV.webp"
+  },
+  {
+    "id": "EKPPONJ5RS",
+    "name": "Puxada frente Cross bilateral",
+    "group": "Costas",
+    "media": "media/exercises/EKPPONJ5RS.webp"
+  },
+  {
+    "id": "TBT9TCPMZ4",
+    "name": "Puxada Frente Fechada",
+    "group": "Costas",
+    "media": "media/exercises/TBT9TCPMZ4.webp"
+  },
+  {
+    "id": "30PN4SH5YG",
+    "name": "Puxada Frente Máquina",
+    "group": "Costas",
+    "media": "media/exercises/30PN4SH5YG.webp"
+  },
+  {
+    "id": "8MHIROF8JB",
+    "name": "Puxada Frente supinada aberta",
+    "group": "Costas",
+    "media": "media/exercises/8MHIROF8JB.webp"
+  },
+  {
+    "id": "GUMFQF72CR",
+    "name": "Puxada Frente Triângulo Cabo",
+    "group": "Costas",
+    "media": "media/exercises/GUMFQF72CR.webp"
+  },
+  {
+    "id": "SDA6ZIS6MC",
+    "name": "Puxada Frente Unilateral",
+    "group": "Costas",
+    "media": "media/exercises/SDA6ZIS6MC.webp"
+  },
+  {
+    "id": "IOXN2W9N1Y",
+    "name": "Puxada frente unilateral cabo",
+    "group": "Costas",
+    "media": "media/exercises/IOXN2W9N1Y.webp"
+  },
+  {
+    "id": "6KZUQ5Z97X",
+    "name": "Puxada Frente Unilateral Cabo Ajoelhado",
+    "group": "Costas",
+    "media": "media/exercises/6KZUQ5Z97X.webp"
+  },
+  {
+    "id": "A63Q6B2JUJ",
+    "name": "Puxada frente unilateral cross",
+    "group": "Costas",
+    "media": "media/exercises/A63Q6B2JUJ.webp"
+  },
+  {
+    "id": "ZWZEYEQEIM",
+    "name": "Remada afastada elástico",
+    "group": "Costas",
+    "media": "media/exercises/ZWZEYEQEIM.webp"
+  },
+  {
+    "id": "YERW9U56P0",
+    "name": "Remada Alta barra",
+    "group": "Ombro",
+    "media": "media/exercises/YERW9U56P0.webp"
+  },
+  {
+    "id": "I18CMTR9RR",
+    "name": "Remada Alta Barra W",
+    "group": "Ombro",
+    "media": "media/exercises/I18CMTR9RR.webp"
+  },
+  {
+    "id": "6S8OPOH4R7",
+    "name": "Remada Alta Cabo",
+    "group": "Ombro",
+    "media": "media/exercises/6S8OPOH4R7.webp"
+  },
+  {
+    "id": "NHQJGTIPFS",
+    "name": "Remada Alta Halter",
+    "group": "Ombro",
+    "media": "media/exercises/NHQJGTIPFS.webp"
+  },
+  {
+    "id": "RG2SIGUH0Q",
+    "name": "Remada alta halter unilateral",
+    "group": "Ombro",
+    "media": "media/exercises/RG2SIGUH0Q.webp"
+  },
+  {
+    "id": "2G14XGIAPN",
+    "name": "Remada alta unilateral com elástico",
+    "group": "Ombro",
+    "media": "media/exercises/2G14XGIAPN.webp"
+  },
+  {
+    "id": "3GWJQBOCIW",
+    "name": "Remada Banco Inclinado Halter pegada Neutra",
+    "group": "Costas",
+    "media": "media/exercises/3GWJQBOCIW.webp"
+  },
+  {
+    "id": "03G790TNIR",
+    "name": "Remada Banco Inclinado Halter Pronado",
+    "group": "Costas",
+    "media": "media/exercises/03G790TNIR.webp"
+  },
+  {
+    "id": "IM337EKHN2",
+    "name": "Remada banco Inclinado Halter Supinado",
+    "group": "Costas",
+    "media": "media/exercises/IM337EKHN2.webp"
+  },
+  {
+    "id": "07UQCT1XUU",
+    "name": "Remada Cabo Corda",
+    "group": "Costas",
+    "media": "media/exercises/07UQCT1XUU.webp"
+  },
+  {
+    "id": "DCQR67NV6L",
+    "name": "Remada com barra curvada para trás",
+    "group": "Ombro",
+    "media": "media/exercises/DCQR67NV6L.webp"
+  },
+  {
+    "id": "T7ABY5W9NQ",
+    "name": "Remada com Halteres em Posição Prancha",
+    "group": "Costas",
+    "media": "media/exercises/T7ABY5W9NQ.webp"
+  },
+  {
+    "id": "PLIL5KD8MS",
+    "name": "Remada cruzada no cross",
+    "group": "Costas",
+    "media": "media/exercises/PLIL5KD8MS.webp"
+  },
+  {
+    "id": "LZAWMCPIP7",
+    "name": "Remada Curvada Banco Inclinado Barra",
+    "group": "Costas",
+    "media": "media/exercises/LZAWMCPIP7.webp"
+  },
+  {
+    "id": "V1OS224ZND",
+    "name": "Remada Curvada cabo",
+    "group": "Costas",
+    "media": "media/exercises/V1OS224ZND.webp"
+  },
+  {
+    "id": "MGQ5E0IS87",
+    "name": "Remada curvada com barra de pegada alternada ampla com adução de escapula",
+    "group": "Costas",
+    "media": "media/exercises/MGQ5E0IS87.webp"
+  },
+  {
+    "id": "NUVV9H7SAB",
+    "name": "Remada Curvada com Barra Pronada",
+    "group": "Costas",
+    "media": "media/exercises/NUVV9H7SAB.webp"
+  },
+  {
+    "id": "EV15BK7MBK",
+    "name": "Remada Curvada com barra supinada",
+    "group": "Costas",
+    "media": "media/exercises/EV15BK7MBK.webp"
+  },
+  {
+    "id": "4Y6J3UIX52",
+    "name": "Remada curvada com halteres pegada neutra",
+    "group": "Costas",
+    "media": "media/exercises/4Y6J3UIX52.webp"
+  },
+  {
+    "id": "2UW7P80T3Z",
+    "name": "Remada curvada com halteres Supinada",
+    "group": "Costas",
+    "media": "media/exercises/2UW7P80T3Z.webp"
+  },
+  {
+    "id": "4O0B9JQ5D7",
+    "name": "Remada curvada com kettlebell",
+    "group": "Costas",
+    "media": "media/exercises/4O0B9JQ5D7.webp"
+  },
+  {
+    "id": "ZF9ENLKBNY",
+    "name": "Remada Curvada Inclinada com Barra",
+    "group": "Costas",
+    "media": "media/exercises/ZF9ENLKBNY.webp"
+  },
+  {
+    "id": "SE98EMI2G2",
+    "name": "Remada Curvada no Bara Guiada",
+    "group": "Costas",
+    "media": "media/exercises/SE98EMI2G2.webp"
+  },
+  {
+    "id": "LAMMXUP9AS",
+    "name": "Remada Curvada no Smith",
+    "group": "Costas",
+    "media": null
+  },
+  {
+    "id": "9ZEBLO370H",
+    "name": "Remada Curvada T",
+    "group": "Costas",
+    "media": "media/exercises/9ZEBLO370H.webp"
+  },
+  {
+    "id": "9TT3ZMTYPX",
+    "name": "Remada Curvado suporte aberto",
+    "group": "Costas",
+    "media": "media/exercises/9TT3ZMTYPX.webp"
+  },
+  {
+    "id": "CBNH7NC2MS",
+    "name": "Remada em Y com cabo",
+    "group": "Costas",
+    "media": "media/exercises/CBNH7NC2MS.webp"
+  },
+  {
+    "id": "V6S9VLSNCS",
+    "name": "Remada Inclinada a 45°",
+    "group": "Costas",
+    "media": "media/exercises/V6S9VLSNCS.webp"
+  },
+  {
+    "id": "B5S8Q2UHN4",
+    "name": "Remada Inclinada banco",
+    "group": "Costas",
+    "media": "media/exercises/B5S8Q2UHN4.webp"
+  },
+  {
+    "id": "KUXMLKNABC",
+    "name": "Remada Inclinada Halter Neutra",
+    "group": "Costas",
+    "media": "media/exercises/KUXMLKNABC.webp"
+  },
+  {
+    "id": "LUQXVAMDE8",
+    "name": "Remada Inclinada Halter Supinado",
+    "group": "Costas",
+    "media": "media/exercises/LUQXVAMDE8.webp"
+  },
+  {
+    "id": "G3QCWMOSG4",
+    "name": "Remada Inclinada no banco com Cabo",
+    "group": "Costas",
+    "media": "media/exercises/G3QCWMOSG4.webp"
+  },
+  {
+    "id": "0YQD3QCJP2",
+    "name": "Remada Inclinado sentado no banco",
+    "group": "Costas",
+    "media": "media/exercises/0YQD3QCJP2.webp"
+  },
+  {
+    "id": "I9DNJ5YRKW",
+    "name": "Remada Invertida Com Argolas",
+    "group": "Costas",
+    "media": "media/exercises/I9DNJ5YRKW.webp"
+  },
+  {
+    "id": "DUX2IZ3R61",
+    "name": "Remada Máquina Pegada Neutra",
+    "group": "Costas",
+    "media": "media/exercises/DUX2IZ3R61.webp"
+  },
+  {
+    "id": "FNQ15LRZ5L",
+    "name": "Remada Sentada com Corda",
+    "group": "Costas",
+    "media": "media/exercises/FNQ15LRZ5L.webp"
+  },
+  {
+    "id": "LL2EXFL352",
+    "name": "Remada sentada elástico",
+    "group": "Costas",
+    "media": "media/exercises/LL2EXFL352.webp"
+  },
+  {
+    "id": "69DM1GUNQY",
+    "name": "Remada Sentada na Máquina Aberta",
+    "group": "Costas",
+    "media": "media/exercises/69DM1GUNQY.webp"
+  },
+  {
+    "id": "UI8GTWGFUC",
+    "name": "Remada Sentada na Máquina fechada",
+    "group": "Costas",
+    "media": null
+  },
+  {
+    "id": "TX3YLLNLYX",
+    "name": "Remada Sentado Barra Grande",
+    "group": "Costas",
+    "media": "media/exercises/TX3YLLNLYX.webp"
+  },
+  {
+    "id": "8WKBWWZJ53",
+    "name": "Remada Sentado Cabo Unilateral",
+    "group": "Costas",
+    "media": "media/exercises/8WKBWWZJ53.webp"
+  },
+  {
+    "id": "ROG95KL1M1",
+    "name": "Remada sentado triângulo",
+    "group": "Costas",
+    "media": "media/exercises/ROG95KL1M1.webp"
+  },
+  {
+    "id": "S5QIPSRXGW",
+    "name": "Remada Serrote apoiado com Halteres",
+    "group": "Costas",
+    "media": "media/exercises/S5QIPSRXGW.webp"
+  },
+  {
+    "id": "E4VS8VRKRZ",
+    "name": "Remada serrote unilateral com giro",
+    "group": "Costas",
+    "media": "media/exercises/E4VS8VRKRZ.webp"
+  },
+  {
+    "id": "IRGVWNGNP7",
+    "name": "Remada T com Landmine",
+    "group": "Costas",
+    "media": "media/exercises/IRGVWNGNP7.webp"
+  },
+  {
+    "id": "0GKM9BXNUA",
+    "name": "Remada Unilateral com Barra",
+    "group": "Costas",
+    "media": "media/exercises/0GKM9BXNUA.webp"
+  },
+  {
+    "id": "1J357RG7F2",
+    "name": "Remada unilateral com barra landmine",
+    "group": "Costas",
+    "media": "media/exercises/1J357RG7F2.webp"
+  },
+  {
+    "id": "G0QBKR2GZ9",
+    "name": "Remada unilateral serrote",
+    "group": "Costas",
+    "media": "media/exercises/G0QBKR2GZ9.webp"
+  },
+  {
+    "id": "PI8FESZZWV",
+    "name": "Rolagem de espuma para isquiotibiais",
+    "group": "Posteriores",
+    "media": "media/exercises/PI8FESZZWV.webp"
+  },
+  {
+    "id": "8K451M5K4S",
+    "name": "Rolamento de espuma nas costas",
+    "group": "Costas",
+    "media": "media/exercises/8K451M5K4S.webp"
+  },
+  {
+    "id": "5QRBH86DYX",
+    "name": "Rolamento de espuma nos quadríceps",
+    "group": "Quadríceps",
+    "media": "media/exercises/5QRBH86DYX.webp"
+  },
+  {
+    "id": "F6AZ4TY8L4",
+    "name": "Rolamento de espuma nos romboides",
+    "group": "Costas",
+    "media": "media/exercises/F6AZ4TY8L4.webp"
+  },
+  {
+    "id": "ND6HIOMWSK",
+    "name": "Rolamento de Espuma para Panturrilhas",
+    "group": "Panturilha",
+    "media": "media/exercises/ND6HIOMWSK.webp"
+  },
+  {
+    "id": "7HVH3PBAS6",
+    "name": "Rolinho de antebraço",
+    "group": "Antebraço",
+    "media": "media/exercises/7HVH3PBAS6.webp"
+  },
+  {
+    "id": "ML88DKIVTE",
+    "name": "Rolo de espuma para fascite plantar",
+    "group": "Panturilha",
+    "media": "media/exercises/ML88DKIVTE.webp"
+  },
+  {
+    "id": "RIVV062KTW",
+    "name": "Rolo de espuma para ombro e peito frontal",
+    "group": "Ombro",
+    "media": "media/exercises/RIVV062KTW.webp"
+  },
+  {
+    "id": "ZVAA0IDE9U",
+    "name": "Rolo de Espuma para os Glúteos",
+    "group": "Glúteos",
+    "media": "media/exercises/ZVAA0IDE9U.webp"
+  },
+  {
+    "id": "7APQCRQUAI",
+    "name": "Rosca alta com halteres",
+    "group": "Bíceps",
+    "media": "media/exercises/7APQCRQUAI.webp"
+  },
+  {
+    "id": "95NJ5Q7MNZ",
+    "name": "Rosca alternada com barra",
+    "group": "Bíceps",
+    "media": "media/exercises/95NJ5Q7MNZ.webp"
+  },
+  {
+    "id": "3M60FRIX5V",
+    "name": "Rosca alternada com halteres sentado",
+    "group": "Bíceps",
+    "media": "media/exercises/3M60FRIX5V.webp"
+  },
+  {
+    "id": "91D3YKPZL0",
+    "name": "Rosca Banco Inclinado com cabos",
+    "group": "Bíceps",
+    "media": "media/exercises/91D3YKPZL0.webp"
+  },
+  {
+    "id": "AGVIG7QKRY",
+    "name": "Rosca Banco Inclinado com giro",
+    "group": "Bíceps",
+    "media": "media/exercises/AGVIG7QKRY.webp"
+  },
+  {
+    "id": "YOF157XIDC",
+    "name": "Rosca barra W",
+    "group": "Bíceps",
+    "media": "media/exercises/YOF157XIDC.webp"
+  },
+  {
+    "id": "Y81FGMMG2G",
+    "name": "Rosca bíceps unilateral",
+    "group": "Bíceps",
+    "media": "media/exercises/Y81FGMMG2G.webp"
+  },
+  {
+    "id": "LMJR5S2Y4F",
+    "name": "Rosca bíceps unilateral com pegada invertida em cabo",
+    "group": "Antebraço",
+    "media": "media/exercises/LMJR5S2Y4F.webp"
+  },
+  {
+    "id": "I8WOAV5H84",
+    "name": "Rosca Bilateral com Cabo em Banco Inclinado",
+    "group": "Bíceps",
+    "media": "media/exercises/I8WOAV5H84.webp"
+  },
+  {
+    "id": "XZVTRJMH68",
+    "name": "Rosca Cabo",
+    "group": "Bíceps",
+    "media": "media/exercises/XZVTRJMH68.webp"
+  },
+  {
+    "id": "9D67DQ4VTO",
+    "name": "Rosca Cabo Banco Inclinado",
+    "group": "Bíceps",
+    "media": "media/exercises/9D67DQ4VTO.webp"
+  },
+  {
+    "id": "5C5NV543EN",
+    "name": "Rosca com faixa elástica",
+    "group": "Bíceps",
+    "media": "media/exercises/5C5NV543EN.webp"
+  },
+  {
+    "id": "282CZQR3MW",
+    "name": "Rosca com halteres no colete scott",
+    "group": "Bíceps",
+    "media": "media/exercises/282CZQR3MW.webp"
+  },
+  {
+    "id": "3FK7AJAES5",
+    "name": "Rosca concentrada com cabo",
+    "group": "Bíceps",
+    "media": "media/exercises/3FK7AJAES5.webp"
+  },
+  {
+    "id": "S7C921IKWH",
+    "name": "Rosca Concentrada com Pegada Fechada Sentado",
+    "group": "Bíceps",
+    "media": "media/exercises/S7C921IKWH.webp"
+  },
+  {
+    "id": "RH0TYGYQLH",
+    "name": "Rosca concentrada com perna",
+    "group": "Bíceps",
+    "media": "media/exercises/RH0TYGYQLH.webp"
+  },
+  {
+    "id": "LIL4HI7Z2L",
+    "name": "Rosca concentrada halter",
+    "group": "Bíceps",
+    "media": "media/exercises/LIL4HI7Z2L.webp"
+  },
+  {
+    "id": "WQFH3D0VYN",
+    "name": "Rosca concentrada unilateral com cabo Scott",
+    "group": "Bíceps",
+    "media": "media/exercises/WQFH3D0VYN.webp"
+  },
+  {
+    "id": "T5TEQE2GWL",
+    "name": "Rosca Cross polia alta",
+    "group": "Bíceps",
+    "media": "media/exercises/T5TEQE2GWL.webp"
+  },
+  {
+    "id": "MB4QPG4LKW",
+    "name": "Rosca de bíceps máquina alternada",
+    "group": "Bíceps",
+    "media": "media/exercises/MB4QPG4LKW.webp"
+  },
+  {
+    "id": "KOTBMY5MO2",
+    "name": "Rosca de dedo com barra",
+    "group": "Antebraço",
+    "media": "media/exercises/KOTBMY5MO2.webp"
+  },
+  {
+    "id": "KXXEG5DNGD",
+    "name": "Rosca de Dedos com Halteres",
+    "group": "Antebraço",
+    "media": "media/exercises/KXXEG5DNGD.webp"
+  },
+  {
+    "id": "NXO6EPWDQF",
+    "name": "Rosca de Punho com Barra Atrás das Costas",
+    "group": "Antebraço",
+    "media": "media/exercises/NXO6EPWDQF.webp"
+  },
+  {
+    "id": "ONTCKQ7VX1",
+    "name": "Rosca de Punho Pegada Neutra com Anilhas",
+    "group": "Antebraço",
+    "media": "media/exercises/ONTCKQ7VX1.webp"
+  },
+  {
+    "id": "CANOXZ7RDQ",
+    "name": "Rosca Direta barra",
+    "group": "Bíceps",
+    "media": "media/exercises/CANOXZ7RDQ.webp"
+  },
+  {
+    "id": "US0ECV8HG7",
+    "name": "Rosca Direta Barra banco",
+    "group": "Bíceps",
+    "media": "media/exercises/US0ECV8HG7.webp"
+  },
+  {
+    "id": "3VDYK000HN",
+    "name": "Rosca Direta Barra Cotovelo em posterior",
+    "group": "Bíceps",
+    "media": "media/exercises/3VDYK000HN.webp"
+  },
+  {
+    "id": "6UMXZ0CYO9",
+    "name": "Rosca Direta Barra em Pegada Fechada",
+    "group": "Bíceps",
+    "media": null
+  },
+  {
+    "id": "KV7O4Y5UMI",
+    "name": "Rosca Direta Barra no colete scott",
+    "group": "Bíceps",
+    "media": "media/exercises/KV7O4Y5UMI.webp"
+  },
+  {
+    "id": "LSJHV1O3OO",
+    "name": "Rosca direta barra w",
+    "group": "Bíceps",
+    "media": "media/exercises/LSJHV1O3OO.webp"
+  },
+  {
+    "id": "I43CPAB5OD",
+    "name": "Rosca Direta com Cabo deitado",
+    "group": "Bíceps",
+    "media": "media/exercises/I43CPAB5OD.webp"
+  },
+  {
+    "id": "BHCTPFV4Y6",
+    "name": "Rosca Halter",
+    "group": "Bíceps",
+    "media": "media/exercises/BHCTPFV4Y6.webp"
+  },
+  {
+    "id": "LCG1LE7BZZ",
+    "name": "Rosca Halter com giro",
+    "group": "Bíceps",
+    "media": "media/exercises/LCG1LE7BZZ.webp"
+  },
+  {
+    "id": "CJD89GLAL1",
+    "name": "Rosca Halter unilateral",
+    "group": "Bíceps",
+    "media": "media/exercises/CJD89GLAL1.webp"
+  },
+  {
+    "id": "Z98AGMC760",
+    "name": "Rosca halteres giro alternado",
+    "group": "Bíceps",
+    "media": "media/exercises/Z98AGMC760.webp"
+  },
+  {
+    "id": "P2KT565SC5",
+    "name": "Rosca inclinada alternada giro",
+    "group": "Bíceps",
+    "media": null
+  },
+  {
+    "id": "IZ7K1SK6H3",
+    "name": "Rosca inclinada com cabos",
+    "group": "Bíceps",
+    "media": "media/exercises/IZ7K1SK6H3.webp"
+  },
+  {
+    "id": "DOPNKS0ZJM",
+    "name": "Rosca Inversa Cabo",
+    "group": "Antebraço",
+    "media": "media/exercises/DOPNKS0ZJM.webp"
+  },
+  {
+    "id": "KBVTA3B5QH",
+    "name": "Rosca Inversa com Barra",
+    "group": "Antebraço",
+    "media": "media/exercises/KBVTA3B5QH.webp"
+  },
+  {
+    "id": "Q4JTZI04GG",
+    "name": "Rosca inversa com barra W",
+    "group": "Antebraço",
+    "media": "media/exercises/Q4JTZI04GG.webp"
+  },
+  {
+    "id": "FHJT9ZCXIM",
+    "name": "Rosca Inversa com Halteres",
+    "group": "Antebraço",
+    "media": "media/exercises/FHJT9ZCXIM.webp"
+  },
+  {
+    "id": "M3GCKFG0PV",
+    "name": "Rosca Inversa unilateral cabo",
+    "group": "Antebraço",
+    "media": "media/exercises/M3GCKFG0PV.webp"
+  },
+  {
+    "id": "DSIFTN852Z",
+    "name": "Rosca máquina alternada",
+    "group": "Bíceps",
+    "media": "media/exercises/DSIFTN852Z.webp"
+  },
+  {
+    "id": "H89TOM74ZE",
+    "name": "Rosca martelo com faixa de resistência",
+    "group": "Bíceps",
+    "media": "media/exercises/H89TOM74ZE.webp"
+  },
+  {
+    "id": "JCM0HRCD9A",
+    "name": "Rosca martelo com halter no colete scott",
+    "group": "Bíceps",
+    "media": "media/exercises/JCM0HRCD9A.webp"
+  },
+  {
+    "id": "LJ20529EW0",
+    "name": "Rosca martelo corda",
+    "group": "Bíceps",
+    "media": "media/exercises/LJ20529EW0.webp"
+  },
+  {
+    "id": "GEYIEZYQ48",
+    "name": "Rosca Martelo Halter",
+    "group": "Bíceps",
+    "media": "media/exercises/GEYIEZYQ48.gif"
+  },
+  {
+    "id": "8UKZUWKF2P",
+    "name": "Rosca martelo halter alternado",
+    "group": "Bíceps",
+    "media": "media/exercises/8UKZUWKF2P.webp"
+  },
+  {
+    "id": "XSQ03MC0HY",
+    "name": "Rosca Martelo Halter Banco Inclinado",
+    "group": "Bíceps",
+    "media": "media/exercises/XSQ03MC0HY.webp"
+  },
+  {
+    "id": "CYUQPC6XGX",
+    "name": "Rosca martelo sentada alternado",
+    "group": "Bíceps",
+    "media": "media/exercises/CYUQPC6XGX.webp"
+  },
+  {
+    "id": "86KOYB7JXJ",
+    "name": "Rosca no banco inclinado Barra",
+    "group": "Bíceps",
+    "media": "media/exercises/86KOYB7JXJ.webp"
+  },
+  {
+    "id": "MA1KZ51RXD",
+    "name": "Rosca Polia Alta",
+    "group": "Bíceps",
+    "media": "media/exercises/MA1KZ51RXD.webp"
+  },
+  {
+    "id": "46AM9VYFLW",
+    "name": "Rosca pronada no banco inclinado",
+    "group": "Bíceps",
+    "media": "media/exercises/46AM9VYFLW.webp"
+  },
+  {
+    "id": "WNRH4ISL7B",
+    "name": "Rosca scott alternados com halteres",
+    "group": "Bíceps",
+    "media": "media/exercises/WNRH4ISL7B.webp"
+  },
+  {
+    "id": "WXDTB54DFB",
+    "name": "Rosca Scott Barra W",
+    "group": "Bíceps",
+    "media": "media/exercises/WXDTB54DFB.webp"
+  },
+  {
+    "id": "5CE99HSPCF",
+    "name": "Rosca Scott cabo",
+    "group": "Bíceps",
+    "media": "media/exercises/5CE99HSPCF.webp"
+  },
+  {
+    "id": "LUG3AIVZOJ",
+    "name": "Rosca Scott com Halteres Martelo no Banco",
+    "group": "Bíceps",
+    "media": "media/exercises/LUG3AIVZOJ.webp"
+  },
+  {
+    "id": "T3854I0V29",
+    "name": "Rosca Scott Halter unilateral",
+    "group": "Bíceps",
+    "media": "media/exercises/T3854I0V29.webp"
+  },
+  {
+    "id": "ELDS6D8J8D",
+    "name": "Rosca scott halteres",
+    "group": "Bíceps",
+    "media": "media/exercises/ELDS6D8J8D.webp"
+  },
+  {
+    "id": "7A46WU5KTB",
+    "name": "Rosca Scott máquina",
+    "group": "Bíceps",
+    "media": "media/exercises/7A46WU5KTB.webp"
+  },
+  {
+    "id": "GN919OWDC7",
+    "name": "Rosca Scott Martelo Halter",
+    "group": "Bíceps",
+    "media": "media/exercises/GN919OWDC7.webp"
+  },
+  {
+    "id": "H3KK0QVHTM",
+    "name": "Rosca sentado Halter com giro",
+    "group": "Bíceps",
+    "media": "media/exercises/H3KK0QVHTM.webp"
+  },
+  {
+    "id": "XIRZ7KLP75",
+    "name": "Rosca spider com único haltere",
+    "group": "Bíceps",
+    "media": "media/exercises/XIRZ7KLP75.webp"
+  },
+  {
+    "id": "T1RBEU91AR",
+    "name": "Rosca spider unilateral",
+    "group": "Bíceps",
+    "media": "media/exercises/T1RBEU91AR.webp"
+  },
+  {
+    "id": "2JWRXDA0ZR",
+    "name": "Rosca Unilateral cabo atrás",
+    "group": "Bíceps",
+    "media": "media/exercises/2JWRXDA0ZR.webp"
+  },
+  {
+    "id": "GXJN1DN1IZ",
+    "name": "Rosca Unilateral Estribo",
+    "group": "Bíceps",
+    "media": "media/exercises/GXJN1DN1IZ.webp"
+  },
+  {
+    "id": "PWK484IP1G",
+    "name": "Rosca unilateral no cabo alto",
+    "group": "Bíceps",
+    "media": "media/exercises/PWK484IP1G.webp"
+  },
+  {
+    "id": "YYMD1NZRF0",
+    "name": "Rosca Zottman",
+    "group": "Bíceps",
+    "media": "media/exercises/YYMD1NZRF0.webp"
+  },
+  {
+    "id": "3BAFYM5YLQ",
+    "name": "Rotação da coluna torácica de joelhos",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/3BAFYM5YLQ.webp"
+  },
+  {
+    "id": "H9IDN2QSGR",
+    "name": "Rotação de Pé e Tornozelo",
+    "group": "Panturilha",
+    "media": "media/exercises/H9IDN2QSGR.webp"
+  },
+  {
+    "id": "WPO0JAN49X",
+    "name": "Rotação do corpo superior deitado",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/WPO0JAN49X.webp"
+  },
+  {
+    "id": "87Z65LP1I1",
+    "name": "Rotação espinhal deitado",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/87Z65LP1I1.webp"
+  },
+  {
+    "id": "PM59VLMTSP",
+    "name": "Rotação externa com cabo a 90 graus",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/PM59VLMTSP.webp"
+  },
+  {
+    "id": "KO71GBKR7C",
+    "name": "Rotação externa com cabo em posição de joelhos",
+    "group": "Ombro",
+    "media": "media/exercises/KO71GBKR7C.webp"
+  },
+  {
+    "id": "7Q6E4X9BBO",
+    "name": "Rotação externa de halteres apoiada no banco",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/7Q6E4X9BBO.webp"
+  },
+  {
+    "id": "X2UEUTRXDP",
+    "name": "Rotação Externa de Ombro com Cabo",
+    "group": "Ombro",
+    "media": "media/exercises/X2UEUTRXDP.webp"
+  },
+  {
+    "id": "73RP2YVE88",
+    "name": "Rotação externa de ombro com faixa elástica",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/73RP2YVE88.webp"
+  },
+  {
+    "id": "G4MFYHEHPQ",
+    "name": "Rotação externa do ombro deitado com haltere",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/G4MFYHEHPQ.webp"
+  },
+  {
+    "id": "YZSSPCOMFS",
+    "name": "Rotação Externa do Pé com Faixa Elástica",
+    "group": "Panturilha",
+    "media": "media/exercises/YZSSPCOMFS.webp"
+  },
+  {
+    "id": "W0RKZ55XD2",
+    "name": "Rotação interna de cabo a 90 graus",
+    "group": "Ombro",
+    "media": "media/exercises/W0RKZ55XD2.webp"
+  },
+  {
+    "id": "BNV632B5BS",
+    "name": "Rotação interna do ombro",
+    "group": "Ombro",
+    "media": "media/exercises/BNV632B5BS.webp"
+  },
+  {
+    "id": "5HXAYPSSYR",
+    "name": "Rotação interna do ombro sentada com cabo",
+    "group": "Ombro",
+    "media": "media/exercises/5HXAYPSSYR.webp"
+  },
+  {
+    "id": "D4BCFWTF3W",
+    "name": "Rotação Interna do Quadril Sentado com Faixa Elástica",
+    "group": "Abdutores e Adutores",
+    "media": "media/exercises/D4BCFWTF3W.webp"
+  },
+  {
+    "id": "6IKZV8NPVY",
+    "name": "Rotação para trás de joelhos",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/6IKZV8NPVY.webp"
+  },
+  {
+    "id": "81ITGOCJC7",
+    "name": "Salto com halteres dividido",
+    "group": "Quadríceps",
+    "media": "media/exercises/81ITGOCJC7.webp"
+  },
+  {
+    "id": "HOS514M3CT",
+    "name": "Salto em Caixa com uma Perna",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/HOS514M3CT.webp"
+  },
+  {
+    "id": "XHHC6R6TW2",
+    "name": "Salto em Uma Perna para a Frente",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/XHHC6R6TW2.webp"
+  },
+  {
+    "id": "NQ5D5E9RKP",
+    "name": "Saltos de afastamento",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/NQ5D5E9RKP.webp"
+  },
+  {
+    "id": "YPPZZT2TSO",
+    "name": "Saltos Potentes",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/YPPZZT2TSO.webp"
+  },
+  {
+    "id": "NRAR8XU0YR",
+    "name": "Serrote com halter",
+    "group": "Costas",
+    "media": "media/exercises/NRAR8XU0YR.webp"
+  },
+  {
+    "id": "M7LFZXXNZF",
+    "name": "Snap Jumps",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/M7LFZXXNZF.webp"
+  },
+  {
+    "id": "8W5CMSE3WK",
+    "name": "Squeeze Press",
+    "group": "Peito",
+    "media": "media/exercises/8W5CMSE3WK.webp"
+  },
+  {
+    "id": "RW58PIFJ59",
+    "name": "Step com elástico",
+    "group": "Quadríceps",
+    "media": "media/exercises/RW58PIFJ59.webp"
+  },
+  {
+    "id": "4ZSK8ZJTXU",
+    "name": "Stiff Barra",
+    "group": "Posteriores",
+    "media": "media/exercises/4ZSK8ZJTXU.webp"
+  },
+  {
+    "id": "X9S6ONW81M",
+    "name": "Stiff com Barra",
+    "group": "Posteriores",
+    "media": "media/exercises/X9S6ONW81M.webp"
+  },
+  {
+    "id": "NJSRCL8VZJ",
+    "name": "Stiff com Elástico",
+    "group": "Posteriores",
+    "media": "media/exercises/NJSRCL8VZJ.webp"
+  },
+  {
+    "id": "NDK3OFSUQ1",
+    "name": "Stiff com Halter",
+    "group": "Posteriores",
+    "media": "media/exercises/NDK3OFSUQ1.webp"
+  },
+  {
+    "id": "UYO2UGZPJG",
+    "name": "Stiff invertido no cabo",
+    "group": "Posteriores",
+    "media": "media/exercises/UYO2UGZPJG.webp"
+  },
+  {
+    "id": "BP6UIPFN2S",
+    "name": "Stiff Unilateral com Barra",
+    "group": "Posteriores",
+    "media": "media/exercises/BP6UIPFN2S.webp"
+  },
+  {
+    "id": "GVY4U1YPAH",
+    "name": "Stiff Unilateral com Halteres",
+    "group": "Posteriores",
+    "media": "media/exercises/GVY4U1YPAH.webp"
+  },
+  {
+    "id": "ELCAAIHZB4",
+    "name": "Stiff Unilateral livre",
+    "group": "Posteriores",
+    "media": "media/exercises/ELCAAIHZB4.webp"
+  },
+  {
+    "id": "J19Y946QY0",
+    "name": "Subida na Corda sem Pernas",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/J19Y946QY0.webp"
+  },
+  {
+    "id": "QR6VT54989",
+    "name": "Supino Articulado Aberto",
+    "group": "Peito",
+    "media": "media/exercises/QR6VT54989.webp"
+  },
+  {
+    "id": "CPNU2A025S",
+    "name": "Supino Articulado Aberto Inclinado",
+    "group": "Peito",
+    "media": "media/exercises/CPNU2A025S.webp"
+  },
+  {
+    "id": "VI9IJ8RZH4",
+    "name": "Supino Articulado Inclinado",
+    "group": "Peito",
+    "media": "media/exercises/VI9IJ8RZH4.webp"
+  },
+  {
+    "id": "DIKC0TBSK5",
+    "name": "Supino barra declinado",
+    "group": "Peito",
+    "media": "media/exercises/DIKC0TBSK5.webp"
+  },
+  {
+    "id": "ZHVDQEYDOP",
+    "name": "Supino Cabo pegada fechada",
+    "group": "Peito",
+    "media": "media/exercises/ZHVDQEYDOP.webp"
+  },
+  {
+    "id": "SR3SSAUZO7",
+    "name": "Supino com barra no chão",
+    "group": "Peito",
+    "media": "media/exercises/SR3SSAUZO7.webp"
+  },
+  {
+    "id": "7URG30KAK2",
+    "name": "Supino com cabo sentado",
+    "group": "Peito",
+    "media": "media/exercises/7URG30KAK2.webp"
+  },
+  {
+    "id": "XR1WTVN9SU",
+    "name": "Supino com Halteres",
+    "group": "Peito",
+    "media": "media/exercises/XR1WTVN9SU.webp"
+  },
+  {
+    "id": "WE0AWYDPFR",
+    "name": "Supino com Halteres Pegada Invertida",
+    "group": "Peito",
+    "media": "media/exercises/WE0AWYDPFR.webp"
+  },
+  {
+    "id": "WRYHGNJIZX",
+    "name": "Supino com kettlebell no chão",
+    "group": "Peito",
+    "media": "media/exercises/WRYHGNJIZX.webp"
+  },
+  {
+    "id": "ZU4UFTS1WD",
+    "name": "Supino com kettlebell unilateral",
+    "group": "Peito",
+    "media": "media/exercises/ZU4UFTS1WD.webp"
+  },
+  {
+    "id": "30XUZSOZBG",
+    "name": "Supino com pegada fechada",
+    "group": "Peito",
+    "media": "media/exercises/30XUZSOZBG.webp"
+  },
+  {
+    "id": "CJXBXSYCYN",
+    "name": "Supino declinado Barra guiada",
+    "group": "Peito",
+    "media": "media/exercises/CJXBXSYCYN.webp"
+  },
+  {
+    "id": "6L2YEIVNEY",
+    "name": "Supino Declinado com Halteres",
+    "group": "Peito",
+    "media": "media/exercises/6L2YEIVNEY.webp"
+  },
+  {
+    "id": "ENL1R2PIAN",
+    "name": "Supino declinado pegada neutra",
+    "group": "Peito",
+    "media": "media/exercises/ENL1R2PIAN.webp"
+  },
+  {
+    "id": "RYWG0JGKB0",
+    "name": "Supino Declinado Unilateral Pegada neutra",
+    "group": "Peito",
+    "media": "media/exercises/RYWG0JGKB0.webp"
+  },
+  {
+    "id": "D3RZLIO2BJ",
+    "name": "Supino em Pé com Faixa Elástica",
+    "group": "Peito",
+    "media": "media/exercises/D3RZLIO2BJ.webp"
+  },
+  {
+    "id": "5FKR4IHMXL",
+    "name": "Supino Halter pegada Fechada",
+    "group": "Peito",
+    "media": "media/exercises/5FKR4IHMXL.webp"
+  },
+  {
+    "id": "XH7QT0M3TK",
+    "name": "Supino inclinado barra guiada",
+    "group": "Peito",
+    "media": "media/exercises/XH7QT0M3TK.webp"
+  },
+  {
+    "id": "3E6R2CO81J",
+    "name": "Supino inclinado com barra",
+    "group": "Peito",
+    "media": "media/exercises/3E6R2CO81J.webp"
+  },
+  {
+    "id": "IK3KRF1OHD",
+    "name": "Supino Inclinado com Halteres",
+    "group": "Peito",
+    "media": "media/exercises/IK3KRF1OHD.webp"
+  },
+  {
+    "id": "43Q0YWMRDQ",
+    "name": "Supino Inclinado com Halteres e Pegada Invertida",
+    "group": "Peito",
+    "media": "media/exercises/43Q0YWMRDQ.webp"
+  },
+  {
+    "id": "BQIOPDL2ZG",
+    "name": "Supino Inclinado com Halteres pegada neutra",
+    "group": "Peito",
+    "media": "media/exercises/BQIOPDL2ZG.webp"
+  },
+  {
+    "id": "4JCA7YR72E",
+    "name": "Supino Inclinado máquina",
+    "group": "Peito",
+    "media": "media/exercises/4JCA7YR72E.webp"
+  },
+  {
+    "id": "NZ3BNAQAWO",
+    "name": "Supino Inclinado na Máquina com Pegada neutra",
+    "group": "Peito",
+    "media": "media/exercises/NZ3BNAQAWO.webp"
+  },
+  {
+    "id": "J1GVOSHSH6",
+    "name": "Supino invertido com pegada aberta",
+    "group": "Peito",
+    "media": "media/exercises/J1GVOSHSH6.webp"
+  },
+  {
+    "id": "MUOYCU8SIK",
+    "name": "Supino Invertido com Pegada Fechada",
+    "group": "Peito",
+    "media": "media/exercises/MUOYCU8SIK.webp"
+  },
+  {
+    "id": "T2UJ64GJWV",
+    "name": "Supino no banco inclinado 30 graus com pegada invertida",
+    "group": "Peito",
+    "media": "media/exercises/T2UJ64GJWV.webp"
+  },
+  {
+    "id": "9TOVBUZKHS",
+    "name": "Supino no smith com o triângulo",
+    "group": "Peito",
+    "media": "media/exercises/9TOVBUZKHS.webp"
+  },
+  {
+    "id": "7MU8C08RHZ",
+    "name": "Supino pegada martelo",
+    "group": "Peito",
+    "media": "media/exercises/7MU8C08RHZ.webp"
+  },
+  {
+    "id": "HM93K00CLV",
+    "name": "Supino Reto Articulado deitado aberto",
+    "group": "Peito",
+    "media": "media/exercises/HM93K00CLV.webp"
+  },
+  {
+    "id": "CWAG3MNEBO",
+    "name": "Supino reto barra",
+    "group": "Peito",
+    "media": "media/exercises/CWAG3MNEBO.webp"
+  },
+  {
+    "id": "5B8AZOAADQ",
+    "name": "Supino reto barra guiada",
+    "group": "Peito",
+    "media": "media/exercises/5B8AZOAADQ.webp"
+  },
+  {
+    "id": "18R7HD25JN",
+    "name": "Supino reto em pé no cross over",
+    "group": "Peito",
+    "media": "media/exercises/18R7HD25JN.webp"
+  },
+  {
+    "id": "NY78BATVA9",
+    "name": "Supino unilateral Articulado aberto",
+    "group": "Peito",
+    "media": "media/exercises/NY78BATVA9.webp"
+  },
+  {
+    "id": "3LXJC2RZ5H",
+    "name": "Supino Unilateral com Halteres com Pegada Reversa",
+    "group": "Peito",
+    "media": "media/exercises/3LXJC2RZ5H.webp"
+  },
+  {
+    "id": "XZ71NF0AOF",
+    "name": "Supino Unilateral no Cabo",
+    "group": "Peito",
+    "media": "media/exercises/XZ71NF0AOF.webp"
+  },
+  {
+    "id": "WVDJG2IQHQ",
+    "name": "Suspensão Passiva",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/WVDJG2IQHQ.webp"
+  },
+  {
+    "id": "3QPNUI5QGQ",
+    "name": "Swimming",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/3QPNUI5QGQ.webp"
+  },
+  {
+    "id": "FJ237I6NKT",
+    "name": "Swing 360",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/FJ237I6NKT.webp"
+  },
+  {
+    "id": "0XB9N4EBKG",
+    "name": "Swing de kettlebell",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/0XB9N4EBKG.webp"
+  },
+  {
+    "id": "7PHSJU622R",
+    "name": "Swing de kettlebell de um braço",
+    "group": "Posteriores",
+    "media": "media/exercises/7PHSJU622R.webp"
+  },
+  {
+    "id": "WE7D9NYRLY",
+    "name": "Tesoura de Braços",
+    "group": "Alongamento",
+    "media": "media/exercises/WE7D9NYRLY.webp"
+  },
+  {
+    "id": "80ZC1OP3KX",
+    "name": "Toque Lateral dos Dedos dos Pés em Pé",
+    "group": "Alongamento",
+    "media": "media/exercises/80ZC1OP3KX.webp"
+  },
+  {
+    "id": "IJSHG7VL3D",
+    "name": "Toque nos Dedos dos Pés em Pé",
+    "group": "Alongamento",
+    "media": "media/exercises/IJSHG7VL3D.webp"
+  },
+  {
+    "id": "KVQ1SHM0XI",
+    "name": "Toque nos Dedos dos Pés Sentado",
+    "group": "Alongamento",
+    "media": "media/exercises/KVQ1SHM0XI.webp"
+  },
+  {
+    "id": "67LN0YQ3NJ",
+    "name": "Toques de Dedos em Pé",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/67LN0YQ3NJ.webp"
+  },
+  {
+    "id": "U53WZ887QW",
+    "name": "Torção Oblíqua Sentada",
+    "group": "Corpo Inteiro",
+    "media": "media/exercises/U53WZ887QW.webp"
+  },
+  {
+    "id": "VPV90IZOQW",
+    "name": "Tríceps cabo barra",
+    "group": "Tríceps",
+    "media": "media/exercises/VPV90IZOQW.webp"
+  },
+  {
+    "id": "J1WT893J0O",
+    "name": "Tríceps cabo barra V",
+    "group": "Tríceps",
+    "media": "media/exercises/J1WT893J0O.webp"
+  },
+  {
+    "id": "TNWBAPUHZ2",
+    "name": "Tríceps cabo corda",
+    "group": "Tríceps",
+    "media": "media/exercises/TNWBAPUHZ2.webp"
+  },
+  {
+    "id": "WQ3C3UDIRH",
+    "name": "Tríceps Cabo Cruzado",
+    "group": "Tríceps",
+    "media": "media/exercises/WQ3C3UDIRH.webp"
+  },
+  {
+    "id": "076J17FQN0",
+    "name": "Tríceps Cabo Invertido",
+    "group": "Tríceps",
+    "media": "media/exercises/076J17FQN0.webp"
+  },
+  {
+    "id": "QZGY7FW68R",
+    "name": "Tríceps Cabo Unilateral Horizontal",
+    "group": "Tríceps",
+    "media": "media/exercises/QZGY7FW68R.webp"
+  },
+  {
+    "id": "0RDK1ALGF4",
+    "name": "Tríceps Coice com Cabo",
+    "group": "Tríceps",
+    "media": "media/exercises/0RDK1ALGF4.webp"
+  },
+  {
+    "id": "H7LHKOQI5Z",
+    "name": "Tríceps Coice com Halteres",
+    "group": "Tríceps",
+    "media": "media/exercises/H7LHKOQI5Z.webp"
+  },
+  {
+    "id": "KQBF8SZ4CL",
+    "name": "Tríceps Elástico",
+    "group": "Tríceps",
+    "media": "media/exercises/KQBF8SZ4CL.webp"
+  },
+  {
+    "id": "X3J4FSTCIC",
+    "name": "Tríceps Elástico Horizontal",
+    "group": "Tríceps",
+    "media": "media/exercises/X3J4FSTCIC.webp"
+  },
+  {
+    "id": "Y8VALB3965",
+    "name": "Tríceps Estribo Inverso Unilateral Horizontal",
+    "group": "Tríceps",
+    "media": "media/exercises/Y8VALB3965.webp"
+  },
+  {
+    "id": "2MG7ZXBXWQ",
+    "name": "Tríceps Estribo Unilateral Inverso",
+    "group": "Tríceps",
+    "media": "media/exercises/2MG7ZXBXWQ.webp"
+  },
+  {
+    "id": "QTRLI0F7SG",
+    "name": "Tríceps Estribo Unilateral Por trás",
+    "group": "Tríceps",
+    "media": "media/exercises/QTRLI0F7SG.webp"
+  },
+  {
+    "id": "XCWZH50CDX",
+    "name": "Tríceps Francês Alternada com Halteres no Banco Inclinado",
+    "group": "Tríceps",
+    "media": "media/exercises/XCWZH50CDX.webp"
+  },
+  {
+    "id": "1SFW8AWY0L",
+    "name": "Tríceps Francês Apoio de Cotovelo Banco",
+    "group": "Tríceps",
+    "media": "media/exercises/1SFW8AWY0L.webp"
+  },
+  {
+    "id": "SO7LO40YFS",
+    "name": "Tríceps Francês Barra",
+    "group": "Tríceps",
+    "media": "media/exercises/SO7LO40YFS.webp"
+  },
+  {
+    "id": "7BRG0JPEVN",
+    "name": "Tríceps Francês Cabo Ajoelhado",
+    "group": "Tríceps",
+    "media": "media/exercises/7BRG0JPEVN.webp"
+  },
+  {
+    "id": "5PJECQ1EUQ",
+    "name": "Tríceps Francês Cabo Banco Inclinado",
+    "group": "Tríceps",
+    "media": "media/exercises/5PJECQ1EUQ.webp"
+  },
+  {
+    "id": "KSQ59MQLXM",
+    "name": "Tríceps francês cabo corda",
+    "group": "Tríceps",
+    "media": "media/exercises/KSQ59MQLXM.webp"
+  },
+  {
+    "id": "W0D2LE3D4A",
+    "name": "Tríceps francês com barra W acima da cabeça sentado",
+    "group": "Tríceps",
+    "media": "media/exercises/W0D2LE3D4A.webp"
+  },
+  {
+    "id": "HBELSCH5GV",
+    "name": "Tríceps Francês com Faixa Elástica Acima da Cabeça",
+    "group": "Tríceps",
+    "media": "media/exercises/HBELSCH5GV.webp"
+  },
+  {
+    "id": "VT6RNCRTBV",
+    "name": "Tríceps Francês com Halter Bilateral sentado",
+    "group": "Tríceps",
+    "media": "media/exercises/VT6RNCRTBV.webp"
+  },
+  {
+    "id": "QB2Y9ZA1FL",
+    "name": "Tríceps Francês com Haltere bilateral",
+    "group": "Tríceps",
+    "media": "media/exercises/QB2Y9ZA1FL.webp"
+  },
+  {
+    "id": "4YA3Z5EUHU",
+    "name": "Tríceps Francês Elástico",
+    "group": "Tríceps",
+    "media": "media/exercises/4YA3Z5EUHU.webp"
+  },
+  {
+    "id": "RQ04SVT94U",
+    "name": "Tríceps Francês Halter Unilateral Sentado",
+    "group": "Tríceps",
+    "media": "media/exercises/RQ04SVT94U.webp"
+  },
+  {
+    "id": "WKP7HV9KRK",
+    "name": "Tríceps francês no banco inclinado com halter",
+    "group": "Tríceps",
+    "media": "media/exercises/WKP7HV9KRK.webp"
+  },
+  {
+    "id": "VHCKJ1F5HS",
+    "name": "Tríceps francês unilateral no cabo",
+    "group": "Tríceps",
+    "media": "media/exercises/VHCKJ1F5HS.webp"
+  },
+  {
+    "id": "342SJ9WZ63",
+    "name": "Tríceps Invertido Ajoelhado",
+    "group": "Tríceps",
+    "media": "media/exercises/342SJ9WZ63.webp"
+  },
+  {
+    "id": "KSQ8SWWL7J",
+    "name": "Tríceps Máquina",
+    "group": "Tríceps",
+    "media": "media/exercises/KSQ8SWWL7J.webp"
+  },
+  {
+    "id": "M0C7ITQIWF",
+    "name": "Tríceps na Paralela",
+    "group": "Tríceps",
+    "media": "media/exercises/M0C7ITQIWF.webp"
+  },
+  {
+    "id": "GIF2RRTGO1",
+    "name": "Tríceps no Banco",
+    "group": "Tríceps",
+    "media": "media/exercises/GIF2RRTGO1.webp"
+  },
+  {
+    "id": "B1R6E208Y4",
+    "name": "Tríceps no Banco pé suspenso",
+    "group": "Tríceps",
+    "media": "media/exercises/B1R6E208Y4.webp"
+  },
+  {
+    "id": "VDN7KT1TPM",
+    "name": "Tríceps Testa Alternada com Halteres no Banco Inclinado",
+    "group": "Tríceps",
+    "media": "media/exercises/VDN7KT1TPM.webp"
+  },
+  {
+    "id": "VKAVXT8MRU",
+    "name": "Tríceps Testa Barra banco Inclinado",
+    "group": "Tríceps",
+    "media": "media/exercises/VKAVXT8MRU.webp"
+  },
+  {
+    "id": "E7479L8XTG",
+    "name": "Tríceps Testa Barra Declinado",
+    "group": "Tríceps",
+    "media": "media/exercises/E7479L8XTG.webp"
+  },
+  {
+    "id": "4RJ2MHK8QY",
+    "name": "Tríceps Testa Barra H",
+    "group": "Tríceps",
+    "media": "media/exercises/4RJ2MHK8QY.webp"
+  },
+  {
+    "id": "S94OZ91Z8P",
+    "name": "Tríceps Testa Barra Reta",
+    "group": "Tríceps",
+    "media": "media/exercises/S94OZ91Z8P.webp"
+  },
+  {
+    "id": "TYCTJ2XH2P",
+    "name": "Tríceps Testa Barra W",
+    "group": "Tríceps",
+    "media": "media/exercises/TYCTJ2XH2P.webp"
+  },
+  {
+    "id": "JPK0NR6HYP",
+    "name": "Tríceps Testa Cabo Corda",
+    "group": "Tríceps",
+    "media": "media/exercises/JPK0NR6HYP.webp"
+  },
+  {
+    "id": "ZYKG39839K",
+    "name": "Tríceps Testa Cabo Corda Deitado",
+    "group": "Tríceps",
+    "media": "media/exercises/ZYKG39839K.webp"
+  },
+  {
+    "id": "3ZYHA0S4F9",
+    "name": "Tríceps Testa Cabo Deitado",
+    "group": "Tríceps",
+    "media": "media/exercises/3ZYHA0S4F9.webp"
+  },
+  {
+    "id": "38RP0ZP56X",
+    "name": "Tríceps Testa com Banco Declinado com Halteres",
+    "group": "Tríceps",
+    "media": "media/exercises/38RP0ZP56X.webp"
+  },
+  {
+    "id": "K9SBMTZOSP",
+    "name": "Tríceps testa com barra",
+    "group": "Tríceps",
+    "media": "media/exercises/K9SBMTZOSP.webp"
+  },
+  {
+    "id": "642XLMGC9X",
+    "name": "Tríceps Testa com Barra Pegada Invertida",
+    "group": "Tríceps",
+    "media": "media/exercises/642XLMGC9X.webp"
+  },
+  {
+    "id": "TNQFU05LT0",
+    "name": "Tríceps Testa com Elástico",
+    "group": "Tríceps",
+    "media": "media/exercises/TNQFU05LT0.webp"
+  },
+  {
+    "id": "CDIPNKJ2QE",
+    "name": "Tríceps Testa Halter Unilateral Cruzado",
+    "group": "Tríceps",
+    "media": null
+  },
+  {
+    "id": "1NS0IA3KI1",
+    "name": "Tríceps testa pegada neutra com halteres",
+    "group": "Tríceps",
+    "media": "media/exercises/1NS0IA3KI1.webp"
+  },
+  {
+    "id": "DAJGOXSFCV",
+    "name": "Tríceps Testa Unilateral Estribo",
+    "group": "Tríceps",
+    "media": "media/exercises/DAJGOXSFCV.webp"
+  },
+  {
+    "id": "HZETWWVRSP",
+    "name": "Tríceps Unilateral Estribo",
+    "group": "Tríceps",
+    "media": "media/exercises/HZETWWVRSP.webp"
+  },
+  {
+    "id": "KP1ZY94N9Z",
+    "name": "Voador unilateral no Solo com Barra",
+    "group": "Peito",
+    "media": "media/exercises/KP1ZY94N9Z.webp"
+  },
+  {
+    "id": "PUXALTAUNI1",
+    "name": "Puxada alta Unilateral",
+    "group": "Costas",
+    "media": "media/exercises/PUXALTAUNI1.webp"
+  },
+  {
+    "id": "PANTLEG30GZ",
+    "name": "Panturrilha Leg Press 30°",
+    "group": "Panturilha",
+    "media": null
+  },
+  {
+    "id": "NAVYSEALBUR",
+    "name": "Navy Seal Burpee",
+    "group": "Corpo Inteiro",
+    "media": null
+  }
+]
