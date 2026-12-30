@@ -10,13 +10,16 @@ size: S
 - [ ] The keyboard's "Ir" key logs in
 - [ ] "Continuar conectado neste celular"
 - [ ] Clear messages for wrong password and no internet
+- [ ] Deactivated student: kind "acesso pausado" message with a WhatsApp button, only after the right password
+- [ ] Same message for a deactivated student who was still logged in
+- [ ] The database also refuses a deactivated student's data, not just the screen
 
 ## S-02 · "Esqueci minha senha"
 status: todo
 needs: S-01, F-16
 size: S
 
-- [ ] Opens WhatsApp with the front desk and a ready message
+- [ ] Opens WhatsApp with the gym's number and a ready message
 
 ## S-03 · Change my password
 status: todo
@@ -220,7 +223,7 @@ status: todo
 needs: S-05, F-16
 size: S
 
-- [ ] "Dúvida? Fale com o professor" opens WhatsApp
+- [ ] "Dúvida? Fale com o professor" opens WhatsApp with the gym's number
 
 ## S-23 · Log out
 status: todo

@@ -87,7 +87,8 @@ Where this differs from an older entry, this one wins.
 - **Teacher: a new password shows once**, with a button to send it by WhatsApp.
 - **No workout goal.** "18 de 60 treinos" is gone from both apps, to start simple.
 - **Teacher: "Exercícios"** edits the catalog. Hiding an exercise keeps it in the plans that use it.
-- **Owner only: "Academia"** has the teachers and the WhatsApp numbers of the student app.
+- **When a membership ends,** a teacher deactivates the student by hand. The login is then blocked with a kind message and a WhatsApp button. Nothing is deleted.
+- **Owner only: "Academia"** has the teachers and the gym's WhatsApp number, the same one for questions and passwords.
 
 > **This repo is public.** Student data stays only on the gym's computer, in `private/`, which git ignores. Never commit student names, workouts, logins or secret keys, not even in an example or a screenshot.
 

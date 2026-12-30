@@ -42,7 +42,7 @@ size: M
 - [x] Designed, as the "Dados" part of the student
 - [ ] Change sex, goal, health note and other details
 - [ ] Reset the password
-- [ ] Deactivate and reactivate, keeping the history; "Desativados" filter in the list
+- [ ] Deactivate by hand when the membership ends, and reactivate, keeping the history; "Desativados" filter in the list
 
 ## T-05 · Open a student's plan
 status: todo
@@ -207,7 +207,7 @@ needs: T-21
 size: S
 
 - [x] Designed: "Academia" and "Minha conta"
-- [ ] Owner changes the WhatsApp numbers the student app uses
+- [ ] Owner changes the WhatsApp number the student app uses; accepts landlines and numbers pasted with +55
 - [ ] Teachers change their own password
 
 ## T-23 · Phone, tablet and keyboard

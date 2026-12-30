@@ -74,7 +74,7 @@ Start from `docs/proposal/schema.sql`. The draft is behind the prototypes.
 - [ ] Teacher drafts that haven't been sent
 - [ ] Templates, including the default one
 - [ ] Weight history keeps working when a plan is replaced
-- [ ] Gym settings: WhatsApp numbers for the front desk and teachers
+- [ ] Gym settings: one WhatsApp number
 - [ ] Remove the dropped nutrition table
 - [ ] Changes kept as numbered migrations
 
@@ -191,13 +191,13 @@ size: L
 - [ ] Trial run first, checked by a teacher
 
 ## F-16 · Answer the open questions with the gym
-status: todo
+status: done
 labels: decision, owner
 size: S
 
 - [x] Where does the "60" in "18 de 60 treinos" come from? Dropped: no workout goal for now
-- [ ] What happens in the app when a student's membership ends?
-- [ ] Which WhatsApp number answers students, and which one resets passwords?
+- [x] What happens in the app when a student's membership ends? A teacher deactivates the student, and the login is blocked with a kind message
+- [x] Which WhatsApp number answers students, and which one resets passwords? The same one for both
 - [x] Who creates new students? Any teacher
 
 ## F-17 · Privacy
