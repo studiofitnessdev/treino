@@ -69,7 +69,7 @@ size: L
 Start from `docs/proposal/schema.sql`. The draft is behind the prototypes.
 
 - [ ] Structured reps: kind (reps, falha, tempo), min, max, seconds. The draft still has free text
-- [ ] Student details: birth date, goal, health note, WhatsApp
+- [ ] Student details: sex, birth date, goal, health note, WhatsApp
 - [ ] "Como foi o treino?" (Leve, Bom, Pesado) on the session
 - [ ] Teacher drafts that haven't been sent
 - [ ] Templates, including the default one
@@ -186,7 +186,7 @@ size: L
 135 plans for 90 names, with shortened names and no dates. They are in `private/`, so the import runs on the gym's computer and never on GitHub. 40 students have more than one plan.
 
 - [ ] Gym decides: import plans, or start everyone with a new one
-- [ ] Staff match each plan to a real student and pick the current one
+- [ ] Staff match each plan to a real student and pick the current one, and fill in the student's sex
 - [ ] Day names that aren't letters are kept
 - [ ] Trial run first, checked by a teacher
 

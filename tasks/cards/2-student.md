@@ -20,13 +20,15 @@ size: S
 
 ## S-03 · Change my password
 status: todo
-labels: needs design
 needs: S-01
 size: S
 
-Not in the prototype yet. Students start with a password the gym gave them.
+Students start with a password the gym gave them. Designed: "Primeiro acesso" and "Mudar minha senha".
 
-- [ ] Design where it lives and whether the first login asks for it
+- [x] Designed
+- [ ] The first login offers it, and "Agora não" skips it
+- [ ] In Ajustes, asks for the current password, checked by the server
+- [ ] New password in one visible field, at least 6 letters or numbers
 - [ ] Change password and stay logged in
 
 ## S-04 · Menu and moving between screens
@@ -60,11 +62,12 @@ size: M
 
 ## S-07 · Student without a plan
 status: todo
-labels: needs design
 needs: S-05
 size: S
 
+- [x] Designed
 - [ ] Friendly message with a button to talk to the teacher, on Hoje and Meus treinos
+- [ ] Frequência hides the plan bar
 
 ## S-08 · Meus treinos
 status: todo
@@ -82,7 +85,7 @@ needs: S-08
 size: S
 
 - [ ] Animation, sets, reps or time, rest, technique and tip
-- [ ] "Seus pesos": history and "Você subiu 5 kg desde 01/12"
+- [ ] "Seus pesos": simple line chart of the last 6 weights, and "Você subiu 5 kg desde 01/12"
 - [ ] Hidden for exercises without weight
 
 ## S-10 · Exercise screen
@@ -174,6 +177,8 @@ needs: S-17, F-18
 size: L
 
 - [ ] Front and back figure coloured by sets: 1–2, 3–4, 5–6, 7+
+- [ ] The figure is a man or a woman: the sex the teacher registered, unless the student changed it in Ajustes (S-21)
+- [ ] The small waving figure matches
 - [ ] Calm or sweaty face, the day's highlight, and sets per muscle
 - [ ] Muscles light up in order; confetti plays once, smaller if partial
 - [ ] "Voltar ao início" always in view
@@ -195,16 +200,19 @@ size: M
 - [ ] Calendar with trained days and today marked
 - [ ] Month arrows, with the number of workouts per month
 
-## S-21 · Dark theme and large text
+## S-21 · Ajustes: letter size, colours, figure, password
 status: todo
-labels: needs design
 needs: F-04
 size: S
 
-Both looks are designed, but no screen has the switch yet.
+Opened by the "Ajustes" button at the top of Hoje.
 
-- [ ] Design where the student changes them
-- [ ] Remembered on the phone; dark can follow the phone's setting
+- [x] Designed
+- [ ] Letter size: Normal, Grande
+- [ ] Colours: Claro, Escuro, Igual ao celular
+- [ ] "Corpo do desenho": Homem or Mulher, starting from the registered sex and saved to the account
+- [ ] Changes show at once on the same screen
+- [ ] Letter size and colours remembered on the phone
 
 ## S-22 · Talk to the teacher
 status: todo
@@ -215,10 +223,10 @@ size: S
 
 ## S-23 · Log out
 status: todo
-needs: S-20
+needs: S-21
 size: S
 
-- [ ] "Sair da conta" needs a second tap
+- [ ] "Sair da conta" is in Ajustes and needs a second tap
 - [ ] Clears the student's data from the phone; warns if something wasn't sent yet
 
 ## S-24 · Works without internet

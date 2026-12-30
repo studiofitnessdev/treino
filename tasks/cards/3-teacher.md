@@ -22,25 +22,27 @@ size: M
 
 ## T-03 · Add a student
 status: todo
-labels: needs design
 needs: T-02, F-08, F-16
 size: M
 
-The prototype says the front desk does this, but there is no screen for it.
+Designed: "Novo aluno" and "Aluno cadastrado".
 
-- [ ] Design the form: name, birth date, goal, health note, WhatsApp
+- [x] Designed
+- [ ] Form: name, sex (required), birth date, goal, health note, WhatsApp
 - [ ] Suggests a username and creates a first password
-- [ ] Button to send the login by WhatsApp
+- [ ] The password shows once, with buttons to send by WhatsApp and to copy
+- [ ] The health note is saved only if the student authorised it
+- [ ] Leaving halfway keeps what was typed
 
 ## T-04 · Edit a student
 status: todo
-labels: needs design
 needs: T-03
 size: M
 
-- [ ] Change goal, health note and other details
+- [x] Designed, as the "Dados" part of the student
+- [ ] Change sex, goal, health note and other details
 - [ ] Reset the password
-- [ ] Deactivate and reactivate, keeping the history
+- [ ] Deactivate and reactivate, keeping the history; "Desativados" filter in the list
 
 ## T-05 · Open a student's plan
 status: todo
@@ -129,13 +131,14 @@ size: M
 
 ## T-14 · Plan goal
 status: todo
-labels: needs design
 needs: T-05, F-16
 size: S
 
-Students see "18 de 60 treinos", but the panel has nowhere to set the 60.
+Students see "18 de 60 treinos", so the teacher sets the 60 in the plan. Starts at 60.
 
-- [ ] Design and add the field, following the answer in F-16
+- [x] Designed, as "Meta da ficha"
+- [ ] Changes in steps of 5, with undo
+- [ ] Confirm with the owner that the teacher sets it (F-16)
 
 ## T-15 · Start an empty plan
 status: todo
@@ -179,42 +182,42 @@ All templates in the prototype are made up.
 
 ## T-19 · Follow a student's progress
 status: todo
-labels: needs design
 needs: T-05, S-17
 size: L
 
-The student app tells students "Seu professor vai ver isso", but the panel has no screen for it.
+The student app tells students "Seu professor vai ver isso". Designed: "Progresso".
 
-- [ ] Design the screen
-- [ ] Attendance and last workout
-- [ ] Weight history per exercise
+- [x] Designed
+- [ ] Last workout, this month, plan goal and workouts per week
+- [ ] Weight per exercise, with the change and a simple line chart
 - [ ] "Como foi o treino?" answers
 
 ## T-20 · Manage the exercise catalog
 status: todo
-labels: needs design
 needs: T-10
 size: M
 
+- [x] Designed
 - [ ] Add and rename an exercise, with muscle group and picture
 - [ ] Mark whether it uses weight
 - [ ] Hide one from the catalog without breaking plans that use it
+- [ ] Filter for exercises without an animation
 
 ## T-21 · Owner manages teachers
 status: todo
-labels: needs design
 needs: T-01, F-08
 size: M
 
+- [x] Designed, in "Academia"
 - [ ] Add, deactivate and reset the password of a teacher
 - [ ] Only the owner sees this
 
-## T-22 · Gym settings
+## T-22 · Gym settings and my account
 status: todo
-labels: needs design
 needs: T-21
 size: S
 
+- [x] Designed: "Academia" and "Minha conta"
 - [ ] Owner changes the WhatsApp numbers the student app uses
 - [ ] Teachers change their own password
 
