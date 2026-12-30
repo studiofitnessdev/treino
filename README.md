@@ -134,6 +134,7 @@ Taken by Claude overnight. The owner can change any of them.
 | `app/src/comum/` | Shared: server connection and workout math |
 | `supabase/migrations/` | The database: tables, access rules, functions, catalog |
 | `supabase/first-owner.sql` | Creates the owner's login, once |
+| `scripts/convert_reps.mjs` | Turns the old reps text into data and lists, in `private/`, what a teacher must decide. Imports nothing |
 | [`tasks/`](tasks/README.md) | Task board for building the app: `node tasks/board.mjs` |
 | [`docs/migration-gaps.md`](docs/migration-gaps.md) | What the export carries over, what it doesn't (observações, load history, attendance…), and data quirks |
 | [`docs/proposal/stack.md`](docs/proposal/stack.md) | Proposed stack: Supabase (like `fitnessreports`) + PWA, RLS-first; open decisions marked ⚖️ |

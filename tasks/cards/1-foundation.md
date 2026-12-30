@@ -180,17 +180,19 @@ size: S
 - [ ] The rest, or a clear placeholder
 
 ## F-14 · Convert the old reps text
-status: todo
+status: doing
 labels: data, decision
 needs: F-06
 size: M
 
 74 different ways of writing reps become structured data. The rules are in `docs/migration-gaps.md`.
 
-- [ ] Ranges, "MAX" and seconds converted automatically
+- [x] Ranges, "MAX" and seconds converted automatically
 - [ ] Teacher decides the odd ones: `15/12/10`, `3.3.3`, `P-L`, `Dead Stop`, `15+10 ISO`
 - [ ] Missing rest (5 lines) and missing sets (2 lines) listed for a teacher
-- [ ] Tests with real values from the export
+- [x] Tests with real values from the export
+
+`node scripts/convert_reps.mjs`: 3,610 of 3,734 lines convert alone. The other 124 are 44 questions in `private/reps-review.md`, on the gym's computer, for a teacher.
 
 ## F-15 · Import the current plans
 status: todo
