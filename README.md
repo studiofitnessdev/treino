@@ -80,15 +80,14 @@ Where this differs from an older entry, this one wins.
 
 ## Decisions (2026-12-29): the screens that were missing
 - **Student: "Ajustes"** at the top of Hoje has letter size, colours, password and "Sair da conta", which left Frequência.
-- **Student: own password.** The first login offers to create one, and "Agora não" skips it. Changing it later, in Ajustes, asks for the current password.
+- **Student: own password.** The first login offers to create one, and "Agora não" skips it. A yellow banner stays on Hoje until the gym's password is changed. Changing it later, in Ajustes, asks for the current password.
 - **Student: the finish figure** is a man or a woman. It follows the sex the teacher marks when adding the student, and the student can change it in Ajustes.
 - **Student without a plan** sees "Seu treino está quase pronto" and a button to talk to the teacher.
 - **Teacher: a student has three parts:** Ficha, Progresso and Dados. Any teacher can add a student.
 - **Teacher: a new password shows once**, with a button to send it by WhatsApp.
-- **Teacher: "Meta da ficha"** is the 60 in "18 de 60 treinos", set per plan.
+- **No workout goal.** "18 de 60 treinos" is gone from both apps, to start simple.
 - **Teacher: "Exercícios"** edits the catalog. Hiding an exercise keeps it in the plans that use it.
 - **Owner only: "Academia"** has the teachers and the WhatsApp numbers of the student app.
-- These are design choices. The owner still has to confirm who adds students and who sets the goal (card F-16).
 
 > **This repo is public.** Student data stays only on the gym's computer, in `private/`, which git ignores. Never commit student names, workouts, logins or secret keys, not even in an example or a screenshot.
 

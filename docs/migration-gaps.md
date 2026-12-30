@@ -11,7 +11,7 @@ These either need a second export from the old system, or they start empty in th
 |---|---|---|
 | **Observações** per exercise per student (e.g. machine settings) | Execução sheet | Trainers will want these back. They're the most valuable missing piece. |
 | **Load history** (kg per exercise over time) | Evolução de Carga | Stored only in each phone's browser, so it can't be exported from the server. Students start from zero unless they type it in. |
-| **Plan goal** (the `60` in 17/60) and **sessions done** (`17`) | Início, Frequência | |
+| **Plan goal** (the `60` in 17/60) and **sessions done** (`17`) | Início, Frequência | The new app has no plan goal, so the `60` isn't needed. |
 | **Attendance / finished-workout dates** | Frequência calendar | |
 | **Current day** (Treino Atual) | Treino | Can default to A. |
 | **Calorie / macro targets** and any food logs | Início, Nutri | |

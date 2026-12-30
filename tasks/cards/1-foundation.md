@@ -195,10 +195,10 @@ status: todo
 labels: decision, owner
 size: S
 
-- [ ] Where does the "60" in "18 de 60 treinos" come from, and who sets it?
+- [x] Where does the "60" in "18 de 60 treinos" come from? Dropped: no workout goal for now
 - [ ] What happens in the app when a student's membership ends?
 - [ ] Which WhatsApp number answers students, and which one resets passwords?
-- [ ] Who creates new students: front desk, teachers or both?
+- [x] Who creates new students? Any teacher
 
 ## F-17 · Privacy
 status: todo

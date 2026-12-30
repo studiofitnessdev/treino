@@ -27,6 +27,9 @@ Students start with a password the gym gave them. Designed: "Primeiro acesso" an
 
 - [x] Designed
 - [ ] The first login offers it, and "Agora não" skips it
+- [ ] Yellow banner on Hoje, with "Criar minha senha", until the gym's password is changed
+- [ ] The banner comes back when a teacher creates a new password
+- [ ] The server allows a new password without the current one only while the gym's password is in use
 - [ ] In Ajustes, asks for the current password, checked by the server
 - [ ] New password in one visible field, at least 6 letters or numbers
 - [ ] Change password and stay logged in
@@ -67,7 +70,6 @@ size: S
 
 - [x] Designed
 - [ ] Friendly message with a button to talk to the teacher, on Hoje and Meus treinos
-- [ ] Frequência hides the plan bar
 
 ## S-08 · Meus treinos
 status: todo
@@ -196,7 +198,6 @@ status: todo
 needs: S-17, F-16
 size: M
 
-- [ ] "18 de 60 treinos do seu plano" with a bar
 - [ ] Calendar with trained days and today marked
 - [ ] Month arrows, with the number of workouts per month
 

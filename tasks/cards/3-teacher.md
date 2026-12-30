@@ -129,17 +129,6 @@ size: M
 - [ ] The old plan is kept as history
 - [ ] Warns if another teacher changed the same plan meanwhile
 
-## T-14 · Plan goal
-status: todo
-needs: T-05, F-16
-size: S
-
-Students see "18 de 60 treinos", so the teacher sets the 60 in the plan. Starts at 60.
-
-- [x] Designed, as "Meta da ficha"
-- [ ] Changes in steps of 5, with undo
-- [ ] Confirm with the owner that the teacher sets it (F-16)
-
 ## T-15 · Start an empty plan
 status: todo
 needs: T-13, T-16
@@ -188,7 +177,7 @@ size: L
 The student app tells students "Seu professor vai ver isso". Designed: "Progresso".
 
 - [x] Designed
-- [ ] Last workout, this month, plan goal and workouts per week
+- [ ] Last workout, this month and workouts per week
 - [ ] Weight per exercise, with the change and a simple line chart
 - [ ] "Como foi o treino?" answers
 
