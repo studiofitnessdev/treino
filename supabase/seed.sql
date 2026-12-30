@@ -1,0 +1,1 @@
+-- Local test data is created by supabase/tests, with invented people only.
