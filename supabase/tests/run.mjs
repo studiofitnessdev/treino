@@ -35,7 +35,7 @@ await mk('set_student_active', P.teacher, { p_id: S3.id, p_active: false }); awa
 // ---------- what each person may read. Every table must be listed here, or the test fails.
 const own = (id) => (rows) => rows.every((r) => (r.student_id ?? r.id) === id);
 const READ = { //                 student       other   teacher owner  | out, paused and exTeacher always 0 (except paused's own profile)
-  profiles: { student: 1, other: 1, teacher: 4, owner: 6, paused: 1, exTeacher: 1 },
+  profiles: { student: 1, other: 1, teacher: 4, owner: 6, paused: 1 },
   student_details: { teacher: 3, owner: 3 }, gym_settings: { teacher: 1, owner: 1 },
   exercises: { student: 'some', other: 'some', teacher: 'some', owner: 'some' },
   workout_plans: { student: 1, other: 1, teacher: 4, owner: 4 }, workout_days: { student: 2, other: 2, teacher: 8, owner: 8 }, workout_items: { student: 3, other: 3, teacher: 12, owner: 12 },
@@ -96,6 +96,22 @@ await t('first password can be replaced without typing it, once', async () => {
 });
 await t('teacher always types the current password, 8 or more', async () => { const pw = (c, x) => rpc('change_my_password', P.teacher, { p_current: c, p_new: x }).then((r) => r.json); assert.equal(await pw(null, 'girassol99'), 'errada'); assert.equal(await pw(T1.password, 'abc1234'), 'curta'); });
 await t('a reset ends old sessions and brings the banner back', async () => { const l = await login('aluna.dois', S2.password); const r = await rpc('reset_password', P.teacher, { p_id: S2.id }); assert(r.ok); assert(!(await call('/auth/v1/token?grant_type=refresh_token', { method: 'POST', body: { refresh_token: l.json.refresh_token } })).ok); assert(!(await login('aluna.dois', S2.password)).ok); P.other = await tok('aluna.dois', r.json.password); assert.equal((await app(P.other)).me.temp_password, true); });
+await t('a reset locks out the old phone at once', async () => {
+  const s = await mk('create_student', P.teacher, { d: person('Celular Antigo', 'celular.antigo') }), old = await tok('celular.antigo', s.password);
+  await mk('send_plan', P.teacher, { p_student: s.id, p_days: D(), p_seen: null }); assert((await app(old)).plan);
+  const n = (await rpc('reset_password', P.teacher, { p_id: s.id })).json;
+  assert.notEqual((await rpc('change_my_password', old, { p_current: null, p_new: 'tomei-conta' })).json, 'ok', 'old phone took the account over');
+  assert.equal((await rpc('my_app', old)).json.me, null); assert.equal((await call('/rest/v1/workout_plans?select=*', { token: old })).json.length, 0);
+  assert((await login('celular.antigo', n.password)).ok); sql(`delete from auth.users where id='${s.id}'`);
+});
+await t('a password change closes the other devices at once', async () => {
+  const x = await mk('create_teacher', P.owner, { p_name: 'Duas Telas', p_username: 'duas.telas' }), a = await tok('duas.telas', x.password), b = await tok('duas.telas', x.password);
+  assert((await call('/rest/v1/student_details?select=*', { token: b })).json.length > 0);
+  assert.equal((await rpc('change_my_password', a, { p_current: x.password, p_new: 'violeta-22' })).json, 'ok');
+  assert.equal((await call('/rest/v1/student_details?select=*', { token: b })).json.length, 0, 'other device still reads health notes'); denied(await rpc('create_student', b, body.create_student), 'old device');
+  assert((await call('/rest/v1/student_details?select=*', { token: a })).json.length > 0, 'this device goes on'); sql(`delete from auth.users where id='${x.id}'`);
+});
+await t('logging out ends the login on the server too', async () => { const x = await tok('aluna.um', 'violeta22'); assert((await call('/auth/v1/logout?scope=local', { token: x, method: 'POST' })).ok); assert.equal((await rpc('my_app', x)).json.me, null); });
 await t('first passwords vary', () => { const p = sql(`select app.first_password() from generate_series(1,300)`).split('\n'); assert(new Set(p).size > 298); assert(p.every((x) => /^[a-z]+\d{4}$/.test(x) && x.length >= 8)); });
 
 // ---------- people

@@ -1,14 +1,19 @@
--- Who can read what. An account alone gives nothing: every rule also checks that the person is still active,
--- because a login token keeps working for up to an hour after someone is deactivated.
+-- Who can read what. An account alone gives nothing: every rule also checks that the person is still active and that
+-- this very login still exists, because a login token by itself keeps working for up to an hour after it is ended.
+
+-- False as soon as the person logs out, gets a new password from the gym, or changes it on another device.
+create function app.live_session() returns boolean language sql stable security definer set search_path = '' as $$
+  select exists (select 1 from auth.sessions s where s.user_id = (select auth.uid()) and s.id::text = (select auth.jwt() ->> 'session_id'))
+$$;
 
 create function app.is_staff() returns boolean language sql stable security definer set search_path = '' as $$
-  select exists (select 1 from public.profiles where id = (select auth.uid()) and active and role in ('owner', 'teacher'))
+  select exists (select 1 from public.profiles where id = (select auth.uid()) and active and app.live_session() and role in ('owner', 'teacher'))
 $$;
 create function app.is_owner() returns boolean language sql stable security definer set search_path = '' as $$
-  select exists (select 1 from public.profiles where id = (select auth.uid()) and active and role = 'owner')
+  select exists (select 1 from public.profiles where id = (select auth.uid()) and active and app.live_session() and role = 'owner')
 $$;
 create function app.is_active_student() returns boolean language sql stable security definer set search_path = '' as $$
-  select exists (select 1 from public.profiles where id = (select auth.uid()) and active and role = 'student')
+  select exists (select 1 from public.profiles where id = (select auth.uid()) and active and app.live_session() and role = 'student')
 $$;
 -- The current plan, and older ones the student trained with (needed to show past workouts).
 create function app.owns_plan(p_plan bigint) returns boolean language sql stable security definer set search_path = '' as $$
@@ -23,7 +28,7 @@ $$;
 create function app.local_day(p timestamptz) returns date language sql immutable set search_path = '' as $$
   select (p at time zone 'America/Sao_Paulo')::date
 $$;
-grant execute on function app.is_staff(), app.is_owner(), app.is_active_student(), app.owns_plan(bigint), app.owns_day(bigint),
+grant execute on function app.live_session(), app.is_staff(), app.is_owner(), app.is_active_student(), app.owns_plan(bigint), app.owns_day(bigint),
   app.today(), app.local_day(timestamptz) to authenticated;
 
 alter table public.profiles         enable row level security;
@@ -47,7 +52,7 @@ grant insert (id, name, muscle_group, has_media, uses_weight, active), update (n
 grant select, insert, update, delete on public.plan_drafts to authenticated;
 
 -- An inactive student still reads this one row: it is how the app knows to show "Seu acesso está pausado".
-create policy own_profile on public.profiles for select to authenticated using (id = (select auth.uid()));
+create policy own_profile on public.profiles for select to authenticated using (id = (select auth.uid()) and (select app.live_session()));
 create policy staff_read_students on public.profiles for select to authenticated using (role = 'student' and (select app.is_staff()));
 create policy owner_reads_team on public.profiles for select to authenticated using ((select app.is_owner()));
 

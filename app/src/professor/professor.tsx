@@ -82,7 +82,8 @@ export class App extends Component<object, S> {
     this.setState({ busy: true });
     try { await f(); this.setState({ warn: '' }); } catch (e) {
       if (!(e instanceof ApiError)) throw e;
-      if (e.kind === 'saiu') { await api.logout(); this.setState({ screen: 'login', d: null, loginErr: 'Entre de novo para continuar.' }); }
+      const gone = e.kind === 'saiu' || (e.kind === 'negado' && !(await api.rpc<{ me: Me | null }>('my_app').catch(() => null))?.me?.active);
+      if (gone) { await api.logout(); this.setState({ screen: 'login', d: null, loginErr: 'Entre de novo para continuar.' }); }
       else this.say(known[e.message] ?? known[e.code] ?? (e.kind === 'offline' ? 'Sem internet. Nada foi mudado; tente de novo.' : e.kind === 'negado' ? 'Seu acesso não permite isso.' : 'Não deu certo. Confira os dados e tente de novo.'));
     } finally { this.setState({ busy: false }); }
   }

@@ -257,6 +257,7 @@ export const Hoje = ({ v }: { v: V }) => (
               </div>
             </>
           )}
+          {v.unsent > 0 && <p role="status" style="margin: 0; font-size: calc(17px * var(--s)); color: var(--muted)">{v.unsent === 1 ? 'Falta enviar 1 treino. Vai sozinho quando houver internet.' : `Faltam enviar ${v.unsent} treinos. Vão sozinhos quando houver internet.`}</p>}
           {v.noPlan && (
             <>
               <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 18px">

@@ -61,7 +61,7 @@ export function makeApi(prefix: string) {
     } catch {
       /* not JSON: a proxy or an outage */
     }
-    const kind = r.status === 401 ? 'saiu' : r.status === 409 && e.code !== '23505' ? 'conflito' : e.code === '42501' ? 'negado' : r.status >= 500 ? 'offline' : 'erro';
+    const kind = r.status === 401 ? 'saiu' : r.status === 409 && e.code !== '23505' ? 'conflito' : e.code === '42501' ? 'negado' : r.status >= 500 || r.status === 429 || r.status === 408 ? 'offline' : 'erro';
     throw new ApiError(kind, e.message ?? 'erro', e.code);
   }
 

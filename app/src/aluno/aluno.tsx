@@ -107,8 +107,11 @@ export class App extends Component<object, State> {
   }
   async load() {
     try {
-      await this.flush();
-      const fresh = await api.rpc<Data>('my_app');
+      // State set a moment ago isn't readable yet, so ask the phone who this is.
+      const who = this.state.data?.me.id ?? read<Data | null>(K.data, null)?.me.id;
+      if (who) await this.flush(who);
+      let fresh = await api.rpc<Data>('my_app');
+      if (fresh.me?.active && fresh.me.id !== who && this.waiting(fresh.me.id).length) { await this.flush(fresh.me.id); fresh = await api.rpc<Data>('my_app'); }
       if (!fresh.me) throw new ApiError('saiu', 'Entre de novo');
       if (fresh.me.role !== 'student') { await api.logout(); forget(); this.setState({ screen: 'login', data: null, loginErr: 'Esta conta é de professor. Entre pelo painel dos professores.' }); return; }
       if (!fresh.me.active) { forget(); clearInterval(this.timer); this.setState({ screen: 'pausado', data: fresh, prog: {}, cur: null, wa: fresh.whatsapp }); return; }
@@ -144,17 +147,19 @@ export class App extends Component<object, State> {
     for (const it of day.items) if (it.uses_weight && p.sets[it.id] && this.kgOf(it, p) > 0) kg[it.exercise_id] = this.kgOf(it, p);
     const o: Out = { user: this.state.data!.me.id, tries: 0, label: day.label, plan: this.state.data!.plan!.id, body: { p_id: p.id, p_day: day.id, p_started: p.started, p_finished: finished, p_sets: p.sets, p_weights: kg, p_feel: feel } };
     write(K.out, { ...read<Record<string, Out>>(K.out, {}), [p.id]: o });
-    void this.flush();
+    void this.flush(o.user);
     return o;
   }
-  flush(): Promise<void> { return (this.sending ??= this.sendAll().finally(() => { this.sending = null; })); }
-  private async sendAll() {
-    const me = this.state.data?.me.id;
-    for (let guard = 0; guard < 50; guard++) {
-      const all = read<Record<string, Out>>(K.out, {}), next = Object.values(all).find((o) => o.user === me && o.tries < 5);
-      this.setState({ unsent: Object.values(all).filter((o) => o.user === me).length });
+  waiting(user: string) { return Object.values(read<Record<string, Out>>(K.out, {})).filter((o) => o.user === user); }
+  flush(user: string): Promise<void> { return (this.sending ??= this.sendAll(user).finally(() => { this.sending = null; this.setState({ unsent: this.waiting(user).length }); })); }
+  /** Each workout gets one try per round. Only data the server calls invalid is ever given up on, after 5 rounds. */
+  private async sendAll(user: string) {
+    const tried = new Set<string>();
+    for (;;) {
+      const next = this.waiting(user).find((o) => o.tries < 5 && !tried.has(JSON.stringify(o.body)));
       if (!next) return;
       const sent = JSON.stringify(next.body);
+      tried.add(sent);
       try {
         await api.rpc('save_session', next.body);
         if (next.body.p_finished) this.setState((s) => (s.data && !s.data.sessions.some((x) => x.id === next.body.p_id) ? { data: { ...s.data, sessions: [...s.data.sessions, { id: next.body.p_id, day: gymDay(next.body.p_started), day_id: next.body.p_day, label: next.label, plan_id: next.plan }] } } : null));
@@ -162,7 +167,8 @@ export class App extends Component<object, State> {
         if (JSON.stringify(now[next.body.p_id]?.body) === sent) delete now[next.body.p_id]; // unless another set was marked meanwhile
         write(K.out, now);
       } catch (e) {
-        if (e instanceof ApiError && (e.kind === 'offline' || e.kind === 'saiu')) return; // stays here, goes next time
+        if (!(e instanceof ApiError) || e.kind === 'offline' || e.kind === 'saiu') return; // stays here, goes next time
+        if (e.kind === 'negado') continue; // access paused: it waits until the gym opens it again
         const now = read<Record<string, Out>>(K.out, {});
         if (now[next.body.p_id]) now[next.body.p_id].tries++;
         write(K.out, now);
@@ -261,7 +267,7 @@ export class App extends Component<object, State> {
     await this.load();
     this.setState({ busy: false, user: '', pass: '', showPass: false });
   };
-  async leave() { await this.flush(); clearInterval(this.timer); await api.logout(); forget(); this.setState({ screen: 'login', data: null, prog: {}, cur: null, last: null, user: '', pass: '', askOut: false, loginErr: '' }); }
+  async leave() { if (this.state.data) await this.flush(this.state.data.me.id); clearInterval(this.timer); await api.logout(); forget(); this.setState({ screen: 'login', data: null, prog: {}, cur: null, last: null, user: '', pass: '', askOut: false, loginErr: '' }); }
   savePw = async (e: Event) => {
     e.preventDefault();
     const s = this.state;
@@ -396,7 +402,7 @@ export class App extends Component<object, State> {
       confetti: Array.from({ length: full ? 16 : 9 }, (_, i) => ({ x: Math.round(((i * 37 + 11) % 100) * 0.92 + 2), w: 8 + (i % 3) * 2, h: i % 2 ? 14 : 8, r: i % 4 === 0 ? '50%' : '2px', c: colors[i % colors.length], d: (i * 53) % 380, t: 1100 + ((i * 97) % 500) })),
       headline: top ? `Hoje ${art[top][0]} ${verbs[level(perM[top])][art[top][1]]}!${level(perM[top]) === 4 ? ' 🔥' : ''}` : 'Mais um treino feito. Muito bem!', worked: byMost.map((k, i) => ({ label: mLabel[k], sets: series(perM[k]), color: heat(perM[k]), delay: 500 + i * 80 })),
       bodyAria: byMost.length ? 'Músculos trabalhados: ' + byMost.map((k) => `${mLabel[k]}, ${series(perM[k])}`).join('; ') : 'Nenhum músculo marcado',
-      feels: ['Leve', 'Bom', 'Pesado'].map((f) => ({ label: f, pick: () => { this.setState({ feel: f }); const o = s.last?.out; if (o) { write(K.out, { ...read<Record<string, Out>>(K.out, {}), [o.body.p_id]: { ...o, body: { ...o.body, p_feel: f } } }); void this.flush().then(() => this.flush()); } }, ...pill(s.feel === f) })), hasFeel: !!s.feel,
+      feels: ['Leve', 'Bom', 'Pesado'].map((f) => ({ label: f, pick: () => { this.setState({ feel: f }); const o = s.last?.out; if (o) { write(K.out, { ...read<Record<string, Out>>(K.out, {}), [o.body.p_id]: { ...o, body: { ...o.body, p_feel: f } } }); void this.flush(o.user); } }, ...pill(s.feel === f) })), hasFeel: !!s.feel,
 
       confirmEnd: s.confirmEnd, sheetCls: s.sheetOut ? 's-out' : 'e-fade', stop: (ev: Event) => ev.stopPropagation(), askEnd: () => { if (this.twice()) return; clearTimeout(this.sheet); this.setState({ confirmEnd: true, sheetOut: false }); },
       cancelEnd: () => { this.setState({ sheetOut: true }); clearTimeout(this.sheet); this.sheet = window.setTimeout(() => this.setState({ confirmEnd: false, sheetOut: false }), this.calm() ? 0 : 190); },

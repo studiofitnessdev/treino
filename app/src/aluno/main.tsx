@@ -6,3 +6,4 @@ import '../comum/tela.css';
 import { App } from './aluno';
 
 render(<App />, document.getElementById('app')!);
+if (import.meta.env.PROD) navigator.serviceWorker?.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {}); // without it the app just needs signal to open

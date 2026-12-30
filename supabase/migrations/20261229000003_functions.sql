@@ -143,7 +143,7 @@ end $$;
 create function public.change_my_password(p_current text, p_new text) returns text language plpgsql security definer set search_path = '' as $$
 declare me public.profiles; weak text; ok boolean;
 begin
-  select * into me from public.profiles where id = auth.uid() and active;
+  select * into me from public.profiles where id = auth.uid() and active and app.live_session();
   if me.id is null then perform app.deny(); end if;
   perform pg_advisory_xact_lock(hashtextextended(me.id::text, 7)); -- guesses can't race each other
   -- Only a student still on the gym's password may skip the current one.
@@ -317,7 +317,7 @@ end $$;
 
 revoke execute on all functions in schema public from public, anon, authenticated;
 revoke execute on all functions in schema app from public, anon, authenticated;
-grant execute on function app.is_staff(), app.is_owner(), app.is_active_student(), app.owns_plan(bigint), app.owns_day(bigint), app.today(), app.local_day(timestamptz) to authenticated;
+grant execute on function app.live_session(), app.is_staff(), app.is_owner(), app.is_active_student(), app.owns_plan(bigint), app.owns_day(bigint), app.today(), app.local_day(timestamptz) to authenticated;
 grant execute on function app.guard_login() to supabase_auth_admin;
 grant execute on function public.gym_contact() to anon, authenticated;
 grant execute on function public.create_student(jsonb), public.update_student(uuid, jsonb), public.set_student_active(uuid, boolean), public.create_teacher(text, text),
