@@ -21,7 +21,7 @@ export async function open(port) {
 export async function person(browser, { width = 390, height = 844, touch = true } = {}) {
   const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: touch, isMobile: touch, locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', deviceScaleFactor: touch ? 2 : 1 });
   const page = await ctx.newPage(), problems = [];
-  page.setDefaultTimeout(3500);
+  page.setDefaultTimeout(process.env.CI ? 12000 : 3500);
   page.on('pageerror', (e) => problems.push(String(e)));
   page.on('console', (m) => { if (m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|status of (40[01]|409 \((ficha|modelo)_mudou\))/.test(m.text())) problems.push(m.text()); });
   return { ctx, page, problems };
@@ -30,6 +30,6 @@ export function steps() {
   let n = 0; const fails = [];
   return {
     t: async (name, fn, page) => { if (page && fails.length >= 2) return; try { await fn(); n++; } catch (e) { fails.push(`${name}: ${String(e.message).split('\n').slice(0, 4).join(' ').slice(0, 400)}`); if (page && process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/falha-${fails.length}.png` }).catch(() => {}); } },
-    end: () => { console.log(fails.length ? `FAILED ${fails.length}\n- ${fails.join('\n- ')}` : 'all passed', `(${n} passed${fails.length ? ', stopped early: later steps need the earlier ones' : ''})`); process.exitCode = fails.length ? 1 : 0; },
+    end: () => { if (process.env.GITHUB_ACTIONS) for (const f of fails) console.log(`::error::${f.replace(/\x1b\[\d+m/g, '')}`); console.log(fails.length ? `FAILED ${fails.length}\n- ${fails.join('\n- ')}` : 'all passed', `(${n} passed${fails.length ? ', stopped early: later steps need the earlier ones' : ''})`); process.exitCode = fails.length ? 1 : 0; },
   };
 }
