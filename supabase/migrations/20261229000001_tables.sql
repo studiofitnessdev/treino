@@ -93,7 +93,7 @@ create table public.workout_items (
   seconds     int check (seconds between 5 and 7200),
   rest_s      int not null default 60 check (rest_s between 0 and 900),
   technique   text not null default 'Normal'
-              check (technique in ('Normal', 'Drop Set', 'Rest-Pause', 'Cluster Set', 'Cadência Controlada')),
+              check (technique in ('Normal', 'Drop set', 'Rest-pause', 'Cluster set', 'Cadência controlada')),
   tip         text check (length(tip) between 1 and 300),
   unique (day_id, position),
   check ((kind = 'reps') = (reps_min is not null and reps_max is not null)),

@@ -1,0 +1,348 @@
+body {
+  margin: 0;
+}
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+input {
+  font-family: inherit;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+a {
+  color: inherit;
+}
+.sf {
+  --s: 1;
+  --bg: #f4f2ef;
+  --card: #ffffff;
+  --text: #161616;
+  --muted: #4d4d4d;
+  --line: #dcd8d2;
+  --red: #c8221f;
+  --redtext: #b51f1c;
+  --redsoft: #fbe7e6;
+  --tip: #fff1cc;
+  --tiptext: #3f3200;
+  --ok: #1e7a3b;
+  --mz: #d8d1c7;
+  --sil: #eeeae4;
+  --hair: #6b4a35;
+}
+.sf.escuro {
+  --bg: #0f0f10;
+  --card: #1c1c1e;
+  --text: #f5f5f5;
+  --muted: #bdbdbd;
+  --line: #38383b;
+  --red: #d42a24;
+  --redtext: #ff6e66;
+  --redsoft: #3a1716;
+  --tip: #3a3114;
+  --tiptext: #ffe9a8;
+  --ok: #2e8b4e;
+  --mz: #45454a;
+  --sil: #2c2c2f;
+  --hair: #9a7658;
+}
+.sf.grande {
+  --s: 1.15;
+}
+.sf .sil {
+  fill: var(--sil);
+}
+.sf .mus {
+  stroke: var(--card);
+  stroke-width: 1;
+  transition: fill 0.5s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.sf .mus.on {
+  animation: mpop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+}
+@keyframes mpop {
+  0% {
+    fill: var(--mz);
+    transform: scale(0.55);
+  }
+  55% {
+    transform: scale(1.18);
+  }
+}
+.sf .hair {
+  fill: var(--hair);
+}
+.sf .eye {
+  fill: var(--text);
+}
+.sf .eyel {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+.sf .cheek {
+  fill: #f4a59a;
+  opacity: 0.7;
+}
+.sf .mouth {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+.sf .mouthf {
+  fill: var(--text);
+}
+.sf .sweat {
+  fill: #4a9fe0;
+}
+.sf .msil {
+  fill: var(--sil);
+  stroke: var(--mz);
+  stroke-width: 1.5;
+}
+.sf .hop {
+  animation: hop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+}
+@keyframes hop {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.92);
+  }
+}
+.sf .drip {
+  animation: drip 0.5s ease-out backwards;
+}
+@keyframes drip {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+}
+.sf .bubble {
+  animation: bub 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+  transform-origin: 30% 100%;
+}
+@keyframes bub {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+.sf .conf {
+  position: absolute;
+  top: -16px;
+  opacity: 0;
+  animation: conf 1.4s cubic-bezier(0.3, 0.6, 0.6, 1) backwards;
+}
+@keyframes conf {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(300px) rotate(420deg);
+  }
+}
+.sf .wave {
+  transform-box: view-box;
+  transform-origin: 52px 56px;
+  animation: wave 1.3s 0.35s ease-in-out backwards;
+}
+@keyframes wave {
+  25% {
+    transform: rotate(-16deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
+}
+.sf .ring-bg {
+  stroke: var(--line);
+}
+.sf .ring-fg {
+  stroke: var(--red);
+}
+.sf .chev {
+  stroke: var(--muted);
+}
+.sf button,
+.sf a {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  transition:
+    transform 0.1s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.sf button:active,
+.sf a:active {
+  transform: scale(0.96);
+}
+.sf .scroll {
+  overscroll-behavior: contain;
+}
+.sf .bar {
+  transform-origin: left center;
+  transition: width 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: grow 0.9s 0.15s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.sf .seg {
+  transition: background-color 0.45s ease;
+}
+.sf .ring-fg {
+  transition: stroke-dashoffset 1s linear;
+}
+.e-fwd {
+  animation: inR 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.e-fwd2 {
+  animation: inR2 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.e-back {
+  animation: inL 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.e-up {
+  animation: inUp 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.e-fade {
+  animation: inF 0.2s ease;
+}
+.s-out {
+  animation: sOut 0.2s ease forwards;
+}
+.s-out .e-up {
+  animation: shOut 0.2s ease-in forwards;
+}
+@keyframes sOut {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes shOut {
+  to {
+    transform: translateY(60px);
+  }
+}
+.pi {
+  animation: piA 0.24s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.pi2 {
+  animation: piB 0.24s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.bumpA {
+  display: inline-block;
+  animation: bA 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.bumpB {
+  display: inline-block;
+  animation: bB 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.popc {
+  animation: popc 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+}
+.pop {
+  animation: popd 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.draw {
+  stroke-dasharray: 24;
+  animation: draw 0.45s 0.25s ease-out backwards;
+}
+@keyframes inR {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+}
+@keyframes inR2 {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+}
+@keyframes inL {
+  from {
+    opacity: 0;
+    transform: translateX(-32px);
+  }
+}
+@keyframes inUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+@keyframes inF {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+@keyframes piA {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@keyframes piB {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@keyframes bA {
+  45% {
+    transform: scale(1.16);
+  }
+}
+@keyframes bB {
+  45% {
+    transform: scale(1.16);
+  }
+}
+@keyframes popc {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+@keyframes popd {
+  45% {
+    transform: scale(1.18);
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 24;
+  }
+}
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sf,
+  .sf * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

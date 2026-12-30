@@ -8,12 +8,14 @@
     "types": "tsc --noEmit",
     "test": "vitest run",
     "test:db": "node supabase/tests/run.mjs",
+    "test:telas": "node app/tests/aluno.mjs",
+    "db": "supabase start -x studio,imgproxy,logflare,vector,supavisor,realtime,storage-api,postgres-meta,mailpit,edge-runtime",
     "check": "node scripts/check-private.mjs all",
     "prepare": "git config core.hooksPath .githooks || true",
     "board": "node tasks/board.mjs"
   },
   "dependencies": {
-    "@supabase/supabase-js": "2.121.0",
+    "@supabase/auth-js": "2.121.0",
     "preact": "11.3.0"
   },
   "devDependencies": {

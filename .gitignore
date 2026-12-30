@@ -13,3 +13,4 @@ private/
 *workouts_export*
 workouts.json
 *.bundle
+dist-test-*/
