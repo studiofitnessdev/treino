@@ -46,6 +46,9 @@ interface State {
 }
 export type V = ReturnType<App['vals']>;
 
+/** In the order they sit on the page: a list of modules comes out in alphabetical order. */
+const SCREENS = [T.Entrar, T.AcessoPausado, T.Hoje, T.Exercicio, T.TrocarExercicio, T.Descanso, T.Concluido, T.MeusTreinos, T.DetalheDoExercicio, T.Frequencia, T.Ajustes, T.MinhaSenha, T.MenuInferior, T.TerminarAgora];
+
 export class App extends Component<object, State> {
   state: State = {
     screen: 'carregando', data: null, prog: {}, cur: null, tab: 0, detailIdx: 0, user: '', pass: '', loginErr: '', busy: false, showPass: false, forgot: false, stay: true, wa: null,
@@ -420,7 +423,7 @@ export class App extends Component<object, State> {
             <button onClick={v.retry} style="min-height: 60px; padding: 0 28px; border-radius: 16px; border: none; background: var(--red); color: #fff; font-size: calc(22px * var(--s)); font-weight: 700">Tentar de novo</button>
           </div>
         )}
-        {Object.values(T).map((Tela, i) => <Tela key={i} v={v} />)}
+        {SCREENS.map((Tela, i) => <Tela key={i} v={v} />)}
       </div>
     );
   }

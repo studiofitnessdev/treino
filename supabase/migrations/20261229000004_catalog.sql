@@ -804,3 +804,8 @@ insert into public.exercises (id, name, muscle_group, has_media, uses_weight) va
 ('PANTLEG30GZ', 'Panturrilha Leg Press 30°', 'Panturilha', false, true),
 ('NAVYSEALBUR', 'Navy Seal Burpee', 'Corpo Inteiro', false, false)
 on conflict (id) do nothing;
+
+with p as (insert into public.workout_plans (template_name, template_note, is_default) values ('Treino Básico', 'Exemplo: troque pelo treino da academia', true) returning id),
+     d as (insert into public.workout_days (plan_id, position, label, name) select id, 0, 'A', 'Corpo todo' from p returning id)
+insert into public.workout_items (day_id, position, exercise_id, sets, kind, reps_min, reps_max, rest_s)
+select d.id, x.position, x.exercise_id, 3, 'reps', x.reps, x.reps, 60 from d, (values (0, 'QJZ47ZVZG0', 12), (1, '7XH46J2KS9', 12), (2, 'QR6VT54989', 12), (3, 'X7JVUBASNV', 12), (4, 'CQIZLDC7U3', 12), (5, 'X5ZOEHLAR1', 15)) as x (position, exercise_id, reps);

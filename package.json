@@ -8,7 +8,7 @@
     "types": "tsc --noEmit",
     "test": "vitest run",
     "test:db": "node supabase/tests/run.mjs",
-    "test:telas": "node app/tests/aluno.mjs",
+    "test:telas": "node app/tests/aluno.mjs && node app/tests/professor.mjs",
     "db": "supabase start -x studio,imgproxy,logflare,vector,supavisor,realtime,storage-api,postgres-meta,mailpit,edge-runtime",
     "check": "node scripts/check-private.mjs all",
     "prepare": "git config core.hooksPath .githooks || true",

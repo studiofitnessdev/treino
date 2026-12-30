@@ -1,0 +1,7 @@
+.pf { width: 100%; min-height: 100vh; background: var(--bg); color: var(--text); font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; font-size: 16px; line-height: 1.45; }
+.pf .aviso { background: #ffd84d; color: #2b2200; font-weight: 700; padding: 12px 24px; text-align: center; }
+.pf.porta { display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; }
+.pf .caixa { width: 100%; max-width: 420px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 18px; }
+.pf .caixa label { display: flex; flex-direction: column; gap: 6px; }
+.pf .caixa .ficar { flex-direction: row; align-items: center; gap: 10px; min-height: 44px; }
+.pf .caixa .ficar input { width: 24px; height: 24px; flex: none; }

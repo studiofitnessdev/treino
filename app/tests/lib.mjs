@@ -23,7 +23,7 @@ export async function person(browser, { width = 390, height = 844, touch = true 
   const page = await ctx.newPage(), problems = [];
   page.setDefaultTimeout(3500);
   page.on('pageerror', (e) => problems.push(String(e)));
-  page.on('console', (m) => { if (m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|status of 40[01]/.test(m.text())) problems.push(m.text()); });
+  page.on('console', (m) => { if (m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|status of (40[01]|409 \((ficha|modelo)_mudou\))/.test(m.text())) problems.push(m.text()); });
   return { ctx, page, problems };
 }
 export function steps() {

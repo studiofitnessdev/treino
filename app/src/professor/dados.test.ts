@@ -1,0 +1,12 @@
+import { expect, it, vi } from 'vitest';
+vi.stubEnv('VITE_SUPABASE_URL', 'http://127.0.0.1:1');
+vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => {}, removeItem: () => {} });
+const { ageOf, dateMask, freeUser, phoneMask, totals, userFor, same } = await import('./dados');
+const i = (ex: string, x = {}) => ({ uid: 1, ex, sets: 3, kind: 'reps' as const, min: 10, max: 12, secs: 30, rest: 60, tech: 'Normal', tip: '', ...x });
+const ex = (id: string) => ({ id, n: id, g: id === 'c' ? 'Cardio' : 'Peito', load: true, hidden: false, media: false, key: '' });
+it('totals per group and per day', () => { const t = totals({ days: [{ L: 'A', name: '', items: [i('a'), i('c')] }, { L: 'B', name: '', items: [i('b', { min: 12 }), i('a', { kind: 'falha' })] }] }, ex); expect(t.G.Peito).toEqual({ lo: 66, hi: 72, sets: 6, by: { A: { lo: 30, hi: 36 }, B: { lo: 36, hi: 36 } } }); expect(t.left).toHaveLength(2); });
+it('age, on and around the birthday', () => expect([ageOf('29/12/1960', '2026-12-29'), ageOf('30/12/1960', '2026-12-29'), ageOf('31/02/1960', '2026-12-29'), ageOf('1/1/60', '2026-12-29'), ageOf('01/01/2099', '2026-12-29')]).toEqual([66, 65, null, null, null]));
+it('masks', () => expect([phoneMask('+5511900000000'), phoneMask('1130000000'), phoneMask('11'), dateMask('14031961'), dateMask('1403')]).toEqual(['(11) 90000-0000', '(11) 3000-0000', '11', '14/03/1961', '14/03']));
+it('usernames', () => { expect([userFor('Lúcia de Fátima Conceição'), userFor('Zé'), userFor('')]).toEqual(['lucia.conceicao', '', '']); expect(freeUser('Ana Lima', (u) => u === 'ana.lima')).toBe('ana.lima2'); });
+it('comparing plans ignores screen-only numbers', () => expect(same({ days: [{ L: 'A', name: '', items: [i('a')] }] }, { days: [{ L: 'A', name: '', items: [i('a', { uid: 9 })] }] })).toBe(true));
+it('and the order of the fields', () => { const a = i('a'); expect(same({ days: [{ L: 'A', name: '', items: [a] }] }, { days: [{ items: [Object.fromEntries(Object.entries(a).reverse()) as typeof a], name: '', L: 'A' }] })).toBe(true); expect(same({ days: [{ L: 'A', name: '', items: [a] }] }, { days: [{ L: 'A', name: '', items: [i('a', { sets: 4 })] }] })).toBe(false); });
