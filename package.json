@@ -1,0 +1,29 @@
+{
+  "name": "treino",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite app",
+    "build": "tsc --noEmit && vite build app",
+    "types": "tsc --noEmit",
+    "test": "vitest run",
+    "test:db": "node supabase/tests/run.mjs",
+    "check": "node scripts/check-private.mjs all",
+    "prepare": "git config core.hooksPath .githooks || true",
+    "board": "node tasks/board.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.121.0",
+    "preact": "11.3.0"
+  },
+  "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "6.0.0",
+    "@preact/preset-vite": "2.10.6",
+    "@types/node": "26.6.12",
+    "playwright-core": "1.66.1",
+    "supabase": "3.8.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+# Checks every commit being pushed, so something added and later removed is still caught.
+zero=0000000000000000000000000000000000000000
+while read -r _ local _ remote; do
+  [ "$local" = "$zero" ] && continue
+  if [ "$remote" = "$zero" ]; then range="$local"; else range="$local ^$remote"; fi
+  node "$(git rev-parse --show-toplevel)/scripts/check-private.mjs" range "$range" || exit 1
+done
