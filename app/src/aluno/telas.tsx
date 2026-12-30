@@ -402,7 +402,7 @@ export const Exercicio = ({ v }: { v: V }) => (
     {v.isEx && (
       <>
         <div class={v.enter} style="flex: 1; min-height: 0; display: flex; flex-direction: column">
-          <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 8px; gap: 12px">
+          <div class="topo" style="display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 8px; gap: 12px">
             <button
               onClick={v.goHome}
               style="min-height: 48px; padding: 0 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: var(--text); font-size: calc(18px * var(--s)); font-weight: 700; display: flex; align-items: center; gap: 6px"
@@ -435,7 +435,7 @@ export const Exercicio = ({ v }: { v: V }) => (
           </div>
           <div ref={v.exRef} class="scroll" style="flex: 1; overflow-x: hidden; overflow-y: auto">
             <div class={v.exAnim} style="padding: 4px 20px 16px; display: flex; flex-direction: column; gap: 12px">
-              <div style="background: #fff; border-radius: 20px; border: 1px solid var(--line); height: 200px; flex: none; display: flex; align-items: center; justify-content: center; overflow: hidden">
+              <div style="background: #fff; border-radius: 20px; border: 1px solid var(--line); height: min(200px, 28dvh); flex: none; display: flex; align-items: center; justify-content: center; overflow: hidden">
                 {v.ex.hasImg && (
                   <>
                     <img src={v.ex.img} onError={v.imgFail} alt={`Animação mostrando como fazer ${v.ex.name}`} style="height: 100%; width: 100%; object-fit: contain" />
@@ -447,8 +447,8 @@ export const Exercicio = ({ v }: { v: V }) => (
                   </>
                 )}
               </div>
-              <div style="display: flex; align-items: flex-start; gap: 10px">
-                <h1 style="flex: 1; min-width: 0; margin: 0; font-size: calc(28px * var(--s)); line-height: 1.15">{v.ex.name}</h1>
+              <div class="titulo" style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px">
+                <h1 style="flex: 1 1 0; min-width: min-content; max-width: 100%; margin: 0; font-size: calc(28px * var(--s)); line-height: 1.15">{v.ex.name}</h1>
                 {v.canSwap && (
                   <>
                     <button

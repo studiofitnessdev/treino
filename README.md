@@ -2,10 +2,28 @@
 
 The gym's student app is being rebuilt, together with a new panel for teachers.
 
-**Phase 1 (now):** student side. **Phase 2:** admin/trainer panel.
+**Now (2026-12-30):** both apps work on a local database with invented people. Nothing is online yet. What's missing is on the [board](tasks/README.md).
+
+## Run it here
+Needs Node 24+ and Docker.
+
+```sh
+npm install --ignore-scripts && npm run prepare   # also turns on the check that refuses private data
+npm run db                                        # local database, prints its address and keys
+cp .env.example .env.local                        # paste the address and the PUBLISHABLE key
+npm run dev                                       # students: localhost:5173/treino/   teachers: /treino/professor/
+```
+
+| Test | What it does |
+|---|---|
+| `npm test` | Rep totals, dates, ages, usernames |
+| `npm run test:db` | Tries to break the access rules as seven kinds of person. **Erases the local data** |
+| `npm run test:telas` | Walks both apps in a browser. **Erases the local data** |
+| `npm run test:live` | Looks at the real project from outside, changing nothing |
+| `npm run check` | Looks for private data and keys in everything ever committed |
 
 ## Decisions (2026-12-21)
-- **Not developing yet.** Current step is UI/UX. Prototype canvas: <https://claude.ai/artifact/M8nQzLAyM3RBKMRY4tM34T> (private to the owner).
+- **Prototype canvas:** <https://claude.ai/artifact/M8nQzLAyM3RBKMRY4tM34T> (private to the owner).
 - **The Nutri tab is dropped.** The app has three tabs: Hoje, Meus treinos, Frequência.
 - **Many students are older people.** Big type, big buttons, one step at a time, plain words.
 - **Backend: Supabase, in a NEW project** separate from `fitnessreports`, to keep that project's free quota low.
@@ -90,19 +108,38 @@ Where this differs from an older entry, this one wins.
 - **When a membership ends,** a teacher deactivates the student by hand. The login is then blocked with a kind message and a WhatsApp button. Nothing is deleted.
 - **Owner only: "Academia"** has the teachers and the gym's WhatsApp number, the same one for questions and passwords.
 
+## Decisions (2026-12-30): building it
+Taken by Claude overnight. The owner can change any of them.
+- **No secret key exists anywhere.** Accounts and passwords are handled by checked functions inside the database. Even a leaked copy of the app gives nothing.
+- **Closed by default.** Students can't write to any table. They change data only through functions that check who is asking.
+- **Access ends at once.** Deactivating someone, or giving them a new password, also stops phones that are still logged in.
+- **Passwords.** Students: 6 or more. Teachers: 8 or more, and they must replace the first one before using the panel. Easy ones like `123456` are refused. Five wrong guesses at the current password mean a 15-minute wait.
+- **The owner's password** can't be reset in the app, only in Supabase (`supabase/recover-owner.sql`).
+- **The panel logs out** after one hour without use, and when the browser closes, unless "Continuar conectado" is ticked: the reception computer is shared.
+- **Two teachers on the same plan:** the second one is warned before replacing the first one's.
+- **A plan is "old" after 3 months.** To be confirmed by the gym.
+- **A new plan sent during a workout** appears when that workout ends.
+- **Exercise pictures** are added in this repo, not in the panel, for now.
+- **Publishing is by hand** ("Run workflow" on GitHub), and only if every test passes.
+
 > **This repo is public.** Student data stays only on the gym's computer, in `private/`, which git ignores. Never commit student names, workouts, logins or secret keys, not even in an example or a screenshot.
 
 ## What's here
 
 | Path | What |
 |---|---|
+| `app/src/aluno/` | Student app. `aluno.tsx` is what it does, `telas.tsx` is how it looks |
+| `app/src/professor/` | Teacher panel, same split, with the data in `dados.ts` |
+| `app/src/comum/` | Shared: server connection and workout math |
+| `supabase/migrations/` | The database: tables, access rules, functions, catalog |
+| `supabase/first-owner.sql` | Creates the owner's login, once |
 | [`tasks/`](tasks/README.md) | Task board for building the app: `node tasks/board.mjs` |
 | [`docs/migration-gaps.md`](docs/migration-gaps.md) | What the export carries over, what it doesn't (observações, load history, attendance…), and data quirks |
 | [`docs/proposal/stack.md`](docs/proposal/stack.md) | Proposed stack: Supabase (like `fitnessreports`) + PWA, RLS-first; open decisions marked ⚖️ |
-| [`docs/proposal/schema.sql`](docs/proposal/schema.sql) | Draft Postgres schema with RLS policies (not run yet) |
+| [`docs/proposal/schema.sql`](docs/proposal/schema.sql) | First draft of the database. Replaced by `supabase/migrations/` |
 | [`data/`](data/README.md) | Exercise catalog, ready to import |
 | `private/` | Student workouts, raw exports and notes on the old app. Only on the gym's computer, not in git |
-| `media/exercises/` | 776 exercise animations (webp/gif, ~346 MB), named `<exercise id>.<ext>` |
+| `media/exercises/`, `media/thumbs/` | 776 exercise animations (webp, 330 MB) and a small still picture of each (3 MB), named by exercise id |
 | [`scripts/build_data.py`](scripts/build_data.py) | Rebuilds `data/`, `media/` and `private/workouts.json` from the raw exports |
 
 ## Numbers

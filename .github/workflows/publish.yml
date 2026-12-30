@@ -1,0 +1,37 @@
+# Puts the app online. Runs ONLY when someone presses "Run workflow" on GitHub, and only if every test passes.
+# Before the first time (cards F-05 and L-01):
+#   Settings → Pages → Source: GitHub Actions
+#   Settings → Secrets and variables → Actions → Variables: VITE_SUPABASE_URL and VITE_SUPABASE_KEY (the publishable key, never the secret one)
+# To go back to an older version: run it again choosing that version's tag or branch.
+name: publish
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  check:
+    uses: ./.github/workflows/check.yml
+  publish:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: read, pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 24 }
+      - run: npm ci --ignore-scripts
+      - name: Check the real project from outside, then build
+        env: { VITE_SUPABASE_URL: '${{ vars.VITE_SUPABASE_URL }}', VITE_SUPABASE_KEY: '${{ vars.VITE_SUPABASE_KEY }}' }
+        run: |
+          npm run test:live
+          npm run build
+          mkdir dist/media && cp -r media/exercises media/thumbs dist/media/
+          if grep -rEq 'sb_secret_|service_role' dist --include='*.js' --include='*.html'; then echo 'A secret key is in the files. Stopped.'; exit 1; fi
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with: { path: dist }
+      - id: pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

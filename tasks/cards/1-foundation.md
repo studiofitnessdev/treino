@@ -18,36 +18,38 @@ size: S
 Free GitHub Pages needs a public repo, so this repo has no student data. That stays in `private/`, only on the gym's computer.
 
 - [x] Student data taken out of the files and the history
-- [ ] Empty public repo `treino` created on `studiofitnessdev`
-- [ ] First push, using the `github-studiofitnessdev` SSH host
-- [ ] A pre-commit check refuses `private/`, workout exports, `.env` files and secret keys
+- [x] Empty public repo `treino` created on `studiofitnessdev`
+- [x] First push, using the `github-studiofitnessdev` SSH host
+- [x] A pre-commit check refuses `private/`, workout exports, `.env` files and secret keys
 - [ ] Private backup of `private/` somewhere besides this computer
 
 ## F-03 · Set up the project
-status: todo
+status: done
 labels: decision
 needs: F-02
 size: M
 
 Recommended in `docs/proposal/stack.md`: Vite + TypeScript, built by a GitHub Action. Fitness reports is plain HTML/JS with no build, which is the simpler alternative.
 
-- [ ] Confirm Vite + TypeScript or plain JS
-- [ ] Two apps (student, teacher) that share code but load separately
-- [ ] Works under the repo path, not only at the site root
-- [ ] Tests and type check run on every push
+- [x] Confirm Vite + TypeScript or plain JS
+- [x] Two apps (student, teacher) that share code but load separately
+- [x] Works under the repo path, not only at the site root
+- [x] Tests and type check run on every push
+
+Vite + TypeScript + Preact, chosen on 2026-12-29. Checks run on GitHub on every push.
 
 ## F-04 · Shared look and motion
-status: todo
+status: review
 needs: F-03
 size: M
 
 Bring the prototypes' visual rules into code once, for both apps.
 
-- [ ] Colours, light and dark, normal and large text
-- [ ] Atkinson Hyperlegible served from our own site
+- [x] Colours, light and dark, normal and large text
+- [x] Atkinson Hyperlegible served from our own site
 - [ ] Buttons: main 60 px, secondary 52 px, header 48 px; labels never wrap; student text at least 17 px
 - [ ] Transitions of 0.3 s at most, and none with "Reduzir movimento" on
-- [ ] Shared parts: confirm sheet, toast with undo, loading, error and "sem internet" states
+- [x] Shared parts: confirm sheet, toast with undo, loading, error and "sem internet" states
 
 ## F-05 · Create the new Supabase project
 status: todo
@@ -62,74 +64,82 @@ Separate from fitness reports. The free plan allows 2 active projects, and fitne
 - [ ] Only the publishable key goes in the app
 
 ## F-06 · Finish the database schema
-status: todo
+status: done
 needs: F-05
 size: L
 
 Start from `docs/proposal/schema.sql`. The draft is behind the prototypes.
 
-- [ ] Structured reps: kind (reps, falha, tempo), min, max, seconds. The draft still has free text
-- [ ] Student details: sex, birth date, goal, health note, WhatsApp
-- [ ] "Como foi o treino?" (Leve, Bom, Pesado) on the session
-- [ ] Teacher drafts that haven't been sent
-- [ ] Templates, including the default one
-- [ ] Weight history keeps working when a plan is replaced
-- [ ] Gym settings: one WhatsApp number
-- [ ] Remove the dropped nutrition table
-- [ ] Changes kept as numbered migrations
+- [x] Structured reps: kind (reps, falha, tempo), min, max, seconds. The draft still has free text
+- [x] Student details: sex, birth date, goal, health note, WhatsApp
+- [x] "Como foi o treino?" (Leve, Bom, Pesado) on the session
+- [x] Teacher drafts that haven't been sent
+- [x] Templates, including the default one
+- [x] Weight history keeps working when a plan is replaced
+- [x] Gym settings: one WhatsApp number
+- [x] Remove the dropped nutrition table
+- [x] Changes kept as numbered migrations
+
+In `supabase/migrations/`. `docs/proposal/schema.sql` is only the old draft.
 
 ## F-07 · Access rules, tested by role
-status: todo
+status: done
 labels: security
 needs: F-06
 size: L
 
 The most important card: students' data depends on it. Rules live in the database, not on the screen.
 
-- [ ] A student reads only their own plan, weights and sessions
-- [ ] A student can't change a plan, a role or another student's data
-- [ ] Teachers and owner read and write plans; having an account is not enough to be staff
-- [ ] Drafts and templates are invisible to students
-- [ ] Without login, nothing is readable
-- [ ] Automated tests for each rule, as student, other student, teacher, owner and logged out
+- [x] A student reads only their own plan, weights and sessions
+- [x] A student can't change a plan, a role or another student's data
+- [x] Teachers and owner read and write plans; having an account is not enough to be staff
+- [x] Drafts and templates are invisible to students
+- [x] Without login, nothing is readable
+- [x] Automated tests for each rule, as student, other student, teacher, owner and logged out
+
+`npm run test:db` tries every table and function as seven kinds of person, on a local database. L-04 repeats it on the real project.
 
 ## F-08 · Create, reset and disable accounts
-status: todo
+status: done
 labels: security
 needs: F-07
 size: M
 
-Creating logins needs a secret key, which can't be in the app. Use a Supabase Edge Function that first checks the caller is staff.
+Accounts are made by checked functions inside the database, so no secret key exists anywhere. The first owner is made once with `supabase/first-owner.sql`; a forgotten owner password with `supabase/recover-owner.sql`.
 
-- [ ] Create a student with a username and first password
-- [ ] Reset a password
-- [ ] Disable an account and end its open sessions
-- [ ] Only the owner can create or disable teachers
+- [x] Create a student with a username and first password
+- [x] Reset a password
+- [x] Disable an account and end its open sessions
+- [x] Only the owner can create or disable teachers
 
 ## F-09 · Login shared by both apps
-status: todo
+status: review
 needs: F-07
 size: M
 
 Username and password, turned into an internal e-mail that never receives mail, like fitness reports.
 
 - [ ] Limit on repeated attempts, with a clear message
-- [ ] Same error for wrong user and wrong password
-- [ ] Session stays open; a refused session goes back to login
-- [ ] A student who opens the teacher app is sent to the student app
+- [x] Same error for wrong user and wrong password
+- [x] Session stays open; a refused session goes back to login
+- [x] A student who opens the teacher app is sent to the student app
+
+The limit is the one Supabase brings. Still to be tried on the real project.
 
 ## F-10 · Import the exercise catalog
-status: todo
+status: doing
 labels: data
 needs: F-06
 size: M
 
 803 exercises in 15 groups, from `data/catalog.json`.
 
-- [ ] Import script that can run again safely
+- [x] Import script that can run again safely
 - [ ] Teacher decides the 3 unknown names in `data/exercise-aliases.json`
 - [ ] Merge near-duplicates listed in `docs/migration-gaps.md`
-- [ ] Mark exercises that don't use weight, so the app hides "Peso"
+- [x] Mark exercises that don't use weight, so the app hides "Peso"
+
+"Usa peso" was a first guess by group and name: 626 of 803. Teachers correct it in Exercícios.
 
 ## F-11 · Confirm we may use the exercise animations
 status: done
@@ -140,7 +150,7 @@ size: S
 - [x] They can be public files
 
 ## F-12 · Shrink and publish the animations
-status: todo
+status: doing
 labels: data
 needs: F-03
 size: M
@@ -148,10 +158,10 @@ size: M
 776 files, 346 MB, already in this repo. GitHub Pages allows sites up to 1 GB and about 100 GB of traffic a month, so they can be published with the app.
 
 - [ ] Smaller animation for the exercise screen
-- [ ] Small still picture for lists, so the teacher's catalog doesn't load hundreds of animations
-- [ ] Files named by exercise id
-- [ ] Saved on the phone after the first time
-- [ ] The media address is one setting, so it can move to Cloudflare (L-08)
+- [x] Small still picture for lists, so the teacher's catalog doesn't load hundreds of animations
+- [x] Files named by exercise id
+- [x] Saved on the phone after the first time
+- [x] The media address is one setting, so it can move to Cloudflare (L-08)
 
 ## F-13 · Fill in the missing animations
 status: todo
@@ -213,15 +223,17 @@ Health notes such as "dor no joelho" are sensitive data under the LGPD.
 - [ ] Way to export and delete one student's data
 - [ ] No personal data in logs or in the public repo
 
+The database can already export or erase one student (`export_student`, `erase_student`, owner only). There is no screen for it yet.
+
 ## F-18 · Shared workout math
-status: todo
+status: done
 needs: F-03
 size: M
 
 One tested piece of code used by both apps.
 
-- [ ] Reps per muscle group: sets × reps, ranges stay ranges, nothing rounded
-- [ ] Not counted: until failure, timed, cardio, stretching and whole body
-- [ ] Catalog groups matched to the finish figure's muscles
-- [ ] Which workout comes next: A → B → C → D → A
-- [ ] Days and months follow the gym's time zone
+- [x] Reps per muscle group: sets × reps, ranges stay ranges, nothing rounded
+- [x] Not counted: until failure, timed, cardio, stretching and whole body
+- [x] Catalog groups matched to the finish figure's muscles
+- [x] Which workout comes next: A → B → C → D → A
+- [x] Days and months follow the gym's time zone

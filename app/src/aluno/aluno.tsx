@@ -57,7 +57,7 @@ export class App extends Component<object, State> {
   };
   private timer = 0; private hold = 0; private holdRepeat = 0; private held = false; private sheet = 0; private end = 0; private tapAt = 0;
   private scr: Screen | null = null; private exSeen = 0; private dir = 'fade'; private exA = ''; private exEl: HTMLElement | null = null;
-  private sending: Promise<void> | null = null; private lock: { release(): Promise<void> } | null = null;
+  private sending: Promise<void> | null = null; private warm = ''; private lock: { release(): Promise<void> } | null = null;
 
   componentDidMount() {
     addEventListener('online', this.wake); document.addEventListener('visibilitychange', this.wake); addEventListener('popstate', this.back);
@@ -75,6 +75,10 @@ export class App extends Component<object, State> {
       const root = (x: Screen) => ['carregando', 'semrede', 'login', 'pausado', 'home'].includes(x);
       if (!root(s.screen) && root(old.screen)) history.pushState({ app: 1 }, '');
       void this.keepAwake(s.screen === 'exercise' || s.screen === 'rest');
+    }
+    if (s.cur !== null && (s.screen === 'exercise' || s.screen === 'rest')) { // the next animation is ready before it is needed
+      const day = this.day(), p = s.prog[day.id], n = p && this.nextAfter(day, p), it = n === null || n === undefined ? null : day.items[n];
+      if (it?.media && it.exercise_id !== this.warm) { this.warm = it.exercise_id; new Image().src = animation(it.exercise_id); }
     }
   }
 
@@ -365,7 +369,7 @@ export class App extends Component<object, State> {
       passLabel: s.showPass ? 'Ocultar' : 'Mostrar', togglePass: () => this.setState({ showPass: !s.showPass }),
       stay: s.stay, stayBg: s.stay ? 'var(--red)' : 'var(--card)', stayBorder: s.stay ? 'var(--red)' : 'var(--muted)', toggleStay: () => this.setState({ stay: !s.stay }),
       forgot: s.forgot, toggleForgot: () => this.setState({ forgot: !s.forgot }), submitLogin: this.submitLogin,
-      logoutLabel: s.askOut ? 'Toque de novo para sair' : 'Sair da conta', logout: () => { if (s.askOut) void this.leave(); else this.setState({ askOut: true }); },
+      logoutLabel: s.askOut ? (s.unsent ? 'Falta enviar um treino. Sair mesmo assim?' : 'Toque de novo para sair') : 'Sair da conta', logout: () => { if (s.askOut) void this.leave(); else this.setState({ askOut: true }); },
 
       goSet: go('ajustes'), goPw: go('senha'), pwBack: go('ajustes'), saved: s.saved,
       sizes: ([['normal', 'Normal', 20], ['grande', 'Grande', 25]] as const).map(([k, label, px]) => ({ label, px, pick: () => this.setLook({ size: k }), ...choice(s.look.size === k) })),

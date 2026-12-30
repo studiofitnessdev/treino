@@ -36,3 +36,5 @@ python3 -I scripts/build_data.py --media ~/Desktop/SF/StudioFitness_exercise_med
 # data only (keeps media/exercises as is):
 python3 -I scripts/build_data.py
 ```
+
+Six animations came as GIF and were converted to webp by hand on 2026-12-29. If `scripts/build_data.py` ever runs again, convert them again (`gif2webp`), then run `scripts/build_thumbs.sh` and `scripts/build_seed.mjs`.

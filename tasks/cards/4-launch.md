@@ -2,16 +2,18 @@
 Putting it online on GitHub Pages, on the same account as fitness reports. Everything here is free and needs no domain.
 
 ## L-01 · Publish on GitHub Pages
-status: todo
+status: doing
 needs: F-01, F-03
 size: M
 
 Same account as fitness reports, different path. Can be done early with an empty page.
 
-- [ ] GitHub Action tests, builds and publishes on every push to `main`
+- [ ] GitHub Action tests on every push, and publishes when someone presses "Run workflow"
 - [ ] Both addresses open, including after a refresh
-- [ ] Failed tests stop the publish
+- [x] Failed tests stop the publish
 - [ ] Steps to go back to the previous version written down and tried
+
+`publish.yml` is ready and has never run. It needs F-05 and the two settings written at its top.
 
 ## L-02 · Stop fitness reports from deleting our saved files
 status: todo
@@ -35,6 +37,8 @@ size: M
 - [ ] Student and teacher apps install as separate apps
 - [ ] Kill switch written down
 
+The app already opens without signal, tested on a computer.
+
 ## L-04 · Security check before launch
 status: todo
 labels: security
@@ -43,9 +47,11 @@ size: M
 
 - [ ] All F-07 tests pass on the real project
 - [ ] No secret key in the published files or the repo history
+- [ ] `npm run test:live` finds nothing open. It is a harmless look from outside; `test:db` erases data and only runs locally
+- [ ] Decide: keep the address shared with fitness reports, or use another one. A script bug there could read a login here
 - [ ] Try to read data with the public key and no login
 - [ ] Try as a student to read others and to become staff
-- [ ] Browser security policy limits scripts to our own; a hole in one app could reach the other, since they share an address
+- [x] Browser security policy limits scripts to our own; a hole in one app could reach the other, since they share an address
 
 ## L-05 · Automatic backups
 status: todo
