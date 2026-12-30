@@ -120,6 +120,7 @@ Taken by Claude overnight. The owner can change any of them.
 - **A plan is "old" after 3 months.** To be confirmed by the gym.
 - **A new plan sent during a workout** appears when that workout ends.
 - **Exercise pictures** are added in this repo, not in the panel, for now.
+- **Leaving with something unsent** warns first, in both apps. In the panel, what a teacher changed while the internet was down is saved when it returns.
 - **Publishing is by hand** ("Run workflow" on GitHub), and only if every test passes.
 
 > **This repo is public.** Student data stays only on the gym's computer, in `private/`, which git ignores. Never commit student names, workouts, logins or secret keys, not even in an example or a screenshot.

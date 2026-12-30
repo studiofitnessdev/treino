@@ -42,7 +42,7 @@ interface State {
   user: string; pass: string; loginErr: string; busy: boolean; showPass: boolean; forgot: boolean; stay: boolean; wa: string | null;
   restLeft: number; restTotal: number; afterRest: 'set' | 'next'; nextIdx: number;
   last: { out: Out; day: Day } | null; feel: string | null; confirmEnd: boolean; sheetOut: boolean;
-  monthBack: number; askOut: boolean; first: boolean; pw: string; pwErr: string; cp: string; cpErr: string; saved: boolean; look: Look; kgTick: number; tabTick: number; unsent: number;
+  monthBack: number; askOut: boolean; first: boolean; pw: string; pwErr: string; cp: string; cpErr: string; saved: boolean; look: Look; kgTick: number; tabTick: number; unsent: number; refused: number;
 }
 export type V = ReturnType<App['vals']>;
 
@@ -53,7 +53,7 @@ export class App extends Component<object, State> {
   state: State = {
     screen: 'carregando', data: null, prog: {}, cur: null, tab: 0, detailIdx: 0, user: '', pass: '', loginErr: '', busy: false, showPass: false, forgot: false, stay: true, wa: null,
     restLeft: 0, restTotal: 1, afterRest: 'set', nextIdx: 0, last: null, feel: null, confirmEnd: false, sheetOut: false, monthBack: 0, askOut: false,
-    first: false, pw: '', pwErr: '', cp: '', cpErr: '', saved: false, look: read<Look>(K.look, { theme: 'claro', size: 'normal' }), kgTick: 0, tabTick: 0, unsent: 0,
+    first: false, pw: '', pwErr: '', cp: '', cpErr: '', saved: false, look: read<Look>(K.look, { theme: 'claro', size: 'normal' }), kgTick: 0, tabTick: 0, unsent: 0, refused: 0,
   };
   private timer = 0; private hold = 0; private holdRepeat = 0; private held = false; private sheet = 0; private end = 0; private tapAt = 0;
   private scr: Screen | null = null; private exSeen = 0; private dir = 'fade'; private exA = ''; private exEl: HTMLElement | null = null;
@@ -151,11 +151,14 @@ export class App extends Component<object, State> {
     for (const it of day.items) if (it.uses_weight && p.sets[it.id] && this.kgOf(it, p) > 0) kg[it.exercise_id] = this.kgOf(it, p);
     const o: Out = { user: this.state.data!.me.id, tries: 0, label: day.label, plan: this.state.data!.plan!.id, body: { p_id: p.id, p_day: day.id, p_started: p.started, p_finished: finished, p_sets: p.sets, p_weights: kg, p_feel: feel } };
     write(K.out, { ...read<Record<string, Out>>(K.out, {}), [p.id]: o });
+    if (!navigator.onLine) this.countWaiting(o.user);
     void this.flush(o.user);
     return o;
   }
   waiting(user: string) { return Object.values(read<Record<string, Out>>(K.out, {})).filter((o) => o.user === user); }
-  flush(user: string): Promise<void> { return (this.sending ??= this.sendAll(user).finally(() => { this.sending = null; this.setState({ unsent: this.waiting(user).length }); })); }
+  flush(user: string): Promise<void> { return (this.sending ??= this.sendAll(user).finally(() => { this.sending = null; this.countWaiting(user); })); }
+  /** Counted from the phone's own list, never from how a send attempt is going: one can take half a minute to give up. */
+  countWaiting(user: string) { const w = this.waiting(user), refused = w.filter((o) => o.tries >= 5).length; this.setState({ unsent: w.length - refused, refused }); }
   /** Each workout gets one try per round. Only data the server calls invalid is ever given up on, after 5 rounds. */
   private async sendAll(user: string) {
     const tried = new Set<string>();
@@ -271,7 +274,7 @@ export class App extends Component<object, State> {
     await this.load();
     this.setState({ busy: false, user: '', pass: '', showPass: false });
   };
-  async leave() { if (this.state.data) await this.flush(this.state.data.me.id); clearInterval(this.timer); await api.logout(); forget(); this.setState({ screen: 'login', data: null, prog: {}, cur: null, last: null, user: '', pass: '', askOut: false, loginErr: '' }); }
+  async leave() { if (this.state.data) await Promise.race([this.flush(this.state.data.me.id), new Promise((ok) => setTimeout(ok, 5000))]); clearInterval(this.timer); await api.logout(); forget(); this.setState({ screen: 'login', data: null, prog: {}, cur: null, last: null, user: '', pass: '', askOut: false, loginErr: '' }); }
   savePw = async (e: Event) => {
     e.preventDefault();
     const s = this.state;
@@ -361,7 +364,7 @@ export class App extends Component<object, State> {
       isLoading: s.screen === 'carregando', isNoNet: s.screen === 'semrede', retry: () => { this.setState({ screen: 'carregando' }); void this.load(); },
       isOff: s.screen === 'pausado', offBack: () => void this.leave(), isLogin: s.screen === 'login', isHome: s.screen === 'home', isEx: s.screen === 'exercise', isRest: s.screen === 'rest', isDone: s.screen === 'done', isSwap: s.screen === 'swap',
       isPlans: s.screen === 'plans', isDetail: s.screen === 'detail', isCal: s.screen === 'calendar', isSet: s.screen === 'ajustes', isPw: s.screen === 'senha', showNav: ['home', 'plans', 'detail', 'calendar'].includes(s.screen),
-      noPlan: !days.length, hasPlan: days.length > 0, who: (data?.me.name ?? '').split(' ')[0], unsent: s.unsent,
+      noPlan: !days.length, hasPlan: days.length > 0, who: (data?.me.name ?? '').split(' ')[0], unsent: s.unsent, refused: s.refused,
       wa: { senha: whatsapp(s.wa, 'Oi! Esqueci minha senha do app de treino.'), voltar: whatsapp(s.wa, 'Oi! Quero voltar a treinar.'), treino: whatsapp(s.wa, 'Oi! Queria falar sobre o meu treino.') },
 
       user: s.user, pass: s.pass, loginErr: s.loginErr, busy: s.busy, setUser: (ev: Event) => this.setState({ user: (ev.target as HTMLInputElement).value, loginErr: '' }), setPass: (ev: Event) => this.setState({ pass: (ev.target as HTMLInputElement).value, loginErr: '' }),
@@ -369,7 +372,7 @@ export class App extends Component<object, State> {
       passLabel: s.showPass ? 'Ocultar' : 'Mostrar', togglePass: () => this.setState({ showPass: !s.showPass }),
       stay: s.stay, stayBg: s.stay ? 'var(--red)' : 'var(--card)', stayBorder: s.stay ? 'var(--red)' : 'var(--muted)', toggleStay: () => this.setState({ stay: !s.stay }),
       forgot: s.forgot, toggleForgot: () => this.setState({ forgot: !s.forgot }), submitLogin: this.submitLogin,
-      logoutLabel: s.askOut ? (s.unsent ? 'Falta enviar um treino. Sair mesmo assim?' : 'Toque de novo para sair') : 'Sair da conta', logout: () => { if (s.askOut) void this.leave(); else this.setState({ askOut: true }); },
+      logoutLabel: s.askOut ? (s.unsent + s.refused ? 'Falta enviar um treino. Sair mesmo assim?' : 'Toque de novo para sair') : 'Sair da conta', logout: () => { if (s.askOut) void this.leave(); else { if (data) this.countWaiting(data.me.id); this.setState({ askOut: true }); } },
 
       goSet: go('ajustes'), goPw: go('senha'), pwBack: go('ajustes'), saved: s.saved,
       sizes: ([['normal', 'Normal', 20], ['grande', 'Grande', 25]] as const).map(([k, label, px]) => ({ label, px, pick: () => this.setLook({ size: k }), ...choice(s.look.size === k) })),

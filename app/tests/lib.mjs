@@ -20,6 +20,7 @@ export async function open(port) {
 /** Every script error, blocked resource or refused connection fails the test. */
 export async function person(browser, { width = 390, height = 844, touch = true } = {}) {
   const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: touch, isMobile: touch, locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', deviceScaleFactor: touch ? 2 : 1 });
+  await ctx.addInitScript(() => { delete AbortSignal.timeout; }); // as on an iPhone that stopped at iOS 15
   const page = await ctx.newPage(), problems = [];
   page.setDefaultTimeout(process.env.CI ? 12000 : 3500);
   page.on('pageerror', (e) => problems.push(String(e)));

@@ -17,7 +17,8 @@ self.addEventListener('fetch', (e) => {
 /** The newest version when there is signal; the kept one after 4 seconds without an answer. */
 async function page() {
   const kept = await (await caches.open(APP)).match(BASE);
-  try { const r = await fetch(BASE, { signal: AbortSignal.timeout(4000) }); return r.ok || !kept ? r : kept; } catch { return kept ?? Response.error(); }
+  const stop = new AbortController(), clock = setTimeout(() => stop.abort(), 4000);
+  try { const r = await fetch(BASE, { signal: stop.signal }); return r.ok || !kept ? r : kept; } catch { return kept ?? Response.error(); } finally { clearTimeout(clock); }
 }
 async function picture(request, path) {
   const box = await caches.open(PICS), hit = await box.match(path);

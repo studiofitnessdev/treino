@@ -3,7 +3,7 @@ import { Component } from 'preact';
 import { ApiError, plain, whatsapp } from '../comum/api';
 import { count, dm, gymDay, MONTHS, timeShort, type Kind } from '../comum/treino';
 import { ageOf, ALL_GROUPS, api, clone, dateMask, freeUser, GROUPS, groupName, loadData, loadExercises, moving, nameError, newUid, phoneMask, same, small, spread, toDb, totals,
-  type Data, type Dia, type Ex, type It, type Me, type Model, type Person, type Plan } from './dados';
+  type Data, type Dia, type Draft, type Ex, type It, type Me, type Model, type Person, type Plan } from './dados';
 import * as T from './telas';
 
 type Screen = 'carregando' | 'semrede' | 'login' | 'alunos' | 'modelos' | 'ficha' | 'novo' | 'progresso' | 'dados' | 'exercicios' | 'exercicio' | 'academia' | 'conta';
@@ -41,6 +41,8 @@ export class App extends Component<object, S> {
 
   componentDidMount() {
     for (const e of ['pointerdown', 'keydown'] as const) addEventListener(e, () => { this.seen = Date.now(); }, { passive: true });
+    addEventListener('online', () => { if (this.state.d) this.sendDrafts(); });
+    addEventListener('beforeunload', (e) => { if (this.unsaved.size) e.preventDefault(); });
     // The reception computer is shared: after an hour without use the panel closes itself. Drafts are already saved.
     setInterval(() => { if (this.state.d && Date.now() - this.seen > IDLE) void this.leaveAccount('Saímos por segurança, depois de 1 hora sem uso.'); }, 30000);
     if (api.hasLogin()) void this.start(); else this.setState({ screen: 'login' });
@@ -71,6 +73,8 @@ export class App extends Component<object, S> {
   };
   async leaveAccount(why = '') {
     this.keepDraft(); await this.sending;
+    if (this.unsaved.size && !why && !this.sure) { this.sure = true; this.say('Sem internet: há uma ficha que ainda não foi guardada. Toque em "Sair" de novo para sair e perder o que mudou.'); return; }
+    this.sure = false; this.unsaved.clear();
     await api.logout();
     location.hash = '';
     this.setState({ screen: 'login', d: null, ex: {}, prog: null, cred: null, fd: {}, user: '', pass: '', loginErr: why, plan: EMPTY(), hist: [], sid: null, mid: null, q: '', msg: '', toast: '', deleted: null });
@@ -82,6 +86,7 @@ export class App extends Component<object, S> {
     this.setState({ busy: true });
     try { await f(); this.setState({ warn: '' }); } catch (e) {
       if (!(e instanceof ApiError)) throw e;
+      this.draftSoon(); // what wasn't sent stays kept as a draft
       const gone = e.kind === 'saiu' || (e.kind === 'negado' && !(await api.rpc<{ me: Me | null }>('my_app').catch(() => null))?.me?.active);
       if (gone) { await api.logout(); this.setState({ screen: 'login', d: null, loginErr: 'Entre de novo para continuar.' }); }
       else this.say(known[e.message] ?? known[e.code] ?? (e.kind === 'offline' ? 'Sem internet. Nada foi mudado; tente de novo.' : e.kind === 'negado' ? 'Seu acesso não permite isso.' : 'Não deu certo. Confira os dados e tente de novo.'));
@@ -125,10 +130,23 @@ export class App extends Component<object, S> {
     const k = this.key(s), dirty = this.isDirty(s), body = { plan: s.plan, mname: s.mname, mdesc: s.mdesc }, had = !!s.d.drafts[k];
     if (!dirty && !had) return;
     this.setState((x) => { if (!x.d) return null; const drafts = { ...x.d.drafts }; if (dirty) drafts[k] = clone(body); else delete drafts[k]; return { d: { ...x.d, drafts } }; });
-    this.sending = this.sending.then(() => (dirty
-      ? api.send('POST', 'plan_drafts?on_conflict=teacher_id,target', { target: k, body, updated_at: new Date().toISOString() }, 'resolution=merge-duplicates,return=minimal')
-      : api.send('DELETE', `plan_drafts?target=eq.${encodeURIComponent(k)}`))).then(() => { if (this.state.warn) this.setState({ warn: '' }); }, () => this.setState({ warn: 'Sem internet: o que falta enviar ainda não foi guardado. Não feche esta página.' }));
+    this.unsaved.set(k, dirty ? body : null);
+    this.sendDrafts();
   }
+  private unsaved = new Map<string, Draft | null>(); private sure = false;
+  /** Sends whatever isn't on the server yet. Runs again when the internet comes back, whatever screen is open. */
+  sendDrafts = () => {
+    this.sending = this.sending.then(async () => {
+      try {
+        for (const [k, body] of [...this.unsaved]) {
+          if (body) await api.send('POST', 'plan_drafts?on_conflict=teacher_id,target', { target: k, body, updated_at: new Date().toISOString() }, 'resolution=merge-duplicates,return=minimal');
+          else await api.send('DELETE', `plan_drafts?target=eq.${encodeURIComponent(k)}`);
+          if (this.unsaved.get(k) === body) this.unsaved.delete(k);
+        }
+        if (this.state.warn && !this.unsaved.size) this.setState({ warn: '' });
+      } catch { this.setState({ warn: 'Sem internet: o que falta enviar ainda não foi guardado. Não feche esta página.' }); }
+    });
+  };
   leave(screen: Screen) {
     if (this.state.d?.me.temp_password) return;
     this.keepDraft();
@@ -165,7 +183,7 @@ export class App extends Component<object, S> {
     const s = this.withTip(this.state), d = s.d!, k = this.key(s);
     const hole = s.plan.days.find((x) => !x.items.length);
     if (hole) { this.setState({ plan: s.plan, hist: s.hist, tipUid: null, toast: `O Treino ${hole.L} está vazio. Adicione exercícios ou apague este treino.`, toastUndo: false }); this.fade(); return; }
-    clearTimeout(this.draftT);
+    clearTimeout(this.draftT); this.unsaved.delete(k);
     // Whatever is changed while this is travelling stays on the screen, as not sent yet.
     this.setState({ plan: s.plan, hist: s.hist, tipUid: null, tipText: '' });
     if (s.mode === 'aluno') {
@@ -177,7 +195,7 @@ export class App extends Component<object, S> {
           throw e;
         }
         await this.reload();
-        this.setState({ picking: false, toastUndo: false, toast: `Ficha enviada. ${stu.name.split(' ')[0]} vê na próxima vez que abrir o app.` }); this.fade();
+        this.setState({ msg: '', picking: false, toastUndo: false, toast: `Ficha enviada. ${stu.name.split(' ')[0]} vê na próxima vez que abrir o app.` }); this.fade();
       });
       return;
     }
@@ -192,7 +210,7 @@ export class App extends Component<object, S> {
       }
       if (s.d!.drafts[k]) await api.send('DELETE', `plan_drafts?target=eq.${encodeURIComponent(k)}`);
       await this.reload();
-      this.setState({ mid: r.id, picking: false, toastUndo: false, mname: s.mname.trim(), mdesc: s.mdesc.trim(), nameErr: '', toast: m?.isDefault ? 'Treino Básico salvo.' : 'Modelo salvo.' }); this.fade();
+      this.setState({ msg: '', mid: r.id, picking: false, toastUndo: false, mname: s.mname.trim(), mdesc: s.mdesc.trim(), nameErr: '', toast: m?.isDefault ? 'Treino Básico salvo.' : 'Modelo salvo.' }); this.fade();
     }, { 23505: 'Já existe um modelo com esse nome. Escolha outro.' });
   };
   newModel(name: string, desc: string, days: Dia[], after: (id: number) => void) {
@@ -398,7 +416,7 @@ export class App extends Component<object, S> {
 
   render() {
     const s = this.state, field = 'height: 52px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); padding: 0 16px; font-size: 18px; width: 100%; box-sizing: border-box', big = 'height: 52px; padding: 0 22px; border-radius: 12px; border: none; background: var(--red); color: #FFFFFF; font-weight: 700; font-size: 18px';
-    if (s.d) { const v = this.vals(); return <div class="pf">{v.mustChange && <div role="alert" class="aviso">Antes de começar, crie a sua senha. Só você vai saber qual é.</div>}{SCREENS.map((Tela, i) => <Tela key={i} v={v} />)}</div>; }
+    if (s.d) { const v = this.vals(); return <div class="pf">{v.warn && <div role="alert" class="aviso">{v.warn}</div>}{v.mustChange && <div role="alert" class="aviso">Antes de começar, crie a sua senha. Só você vai saber qual é.</div>}{SCREENS.map((Tela, i) => <Tela key={i} v={v} />)}</div>; }
     return (
       <div class="pf porta">
         {s.screen === 'carregando' && <p role="status">Abrindo o painel…</p>}

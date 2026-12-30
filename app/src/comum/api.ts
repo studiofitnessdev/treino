@@ -39,15 +39,18 @@ export function makeApi(prefix: string) {
   async function call<T>(path: string, init: { method?: string; body?: unknown; headers?: Record<string, string>; open?: boolean } = {}, again = true): Promise<T> {
     const bearer = init.open ? KEY : await token();
     let r: Response;
+    const stop = new AbortController(), clock = setTimeout(() => stop.abort(), 20000); // not AbortSignal.timeout: iPhones stuck on iOS 15 don't have it
     try {
       r = await fetch(`${URL_}/rest/v1/${path}`, {
         method: init.method ?? 'GET',
         headers: { apikey: KEY, ...(init.open ? {} : { authorization: `Bearer ${bearer}` }), 'content-type': 'application/json', ...init.headers },
         body: init.body === undefined ? undefined : JSON.stringify(init.body),
-        signal: AbortSignal.timeout(20000),
+        signal: stop.signal,
       });
     } catch {
       throw new ApiError('offline', 'Sem internet');
+    } finally {
+      clearTimeout(clock);
     }
     if (r.status === 401 && again && !init.open) {
       await token(true);

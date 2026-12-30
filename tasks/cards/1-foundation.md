@@ -56,12 +56,17 @@ status: todo
 labels: owner
 size: S
 
-Separate from fitness reports. The free plan allows 2 active projects, and fitness reports uses one.
+Separate from fitness reports. The free plan allows 2 active projects, and fitness reports uses one. Do these in order. Publishing comes last, in L-01.
 
 - [ ] Check that a free project slot is available
-- [ ] Region São Paulo; database password stored safely
-- [ ] Public sign-up turned off
-- [ ] Only the publishable key goes in the app
+- [ ] Create it in São Paulo; keep the database password somewhere safe, never in this repo
+- [ ] Authentication → Sign In / Providers: turn off "Allow new users to sign up". Leave anonymous sign-ins off
+- [ ] Put the database in: `npx supabase login`, `npx supabase link --project-ref <id>`, `npx supabase db push`
+- [ ] SQL Editor: run `supabase/first-owner.sql` and note the username and first password it shows
+- [ ] Put the address and the **publishable** key in `.env.local`. The secret key is never needed
+- [ ] `npm run test:live` finds nothing open
+- [ ] `npm run dev`, enter the panel as the owner and create a new password
+- [ ] Academia: set the gym's WhatsApp. Until then "Esqueci minha senha" has no number to open
 
 ## F-06 · Finish the database schema
 status: done

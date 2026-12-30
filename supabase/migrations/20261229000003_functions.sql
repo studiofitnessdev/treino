@@ -247,7 +247,9 @@ declare old public.workout_sessions; merged jsonb; total int; me uuid := auth.ui
 begin
   if not app.is_active_student() or not app.owns_day(p_day) then perform app.deny(); end if;
   perform pg_advisory_xact_lock(hashtextextended(me::text, 11));
-  if p_id is null or p_started is null or p_started > now() + interval '10 minutes' or p_started < now() - interval '45 days' then raise exception 'data_invalida' using errcode = '22023'; end if;
+  -- a phone whose clock runs ahead still counts, as now
+  if p_started > now() and p_started < now() + interval '1 day' then p_started := now(); end if;
+  if p_id is null or p_started is null or p_started > now() or p_started < now() - interval '45 days' then raise exception 'data_invalida' using errcode = '22023'; end if;
   if p_finished is not null and (p_finished < p_started or p_finished > now() + interval '10 minutes') then p_finished := greatest(p_started, now()); end if;
   select * into old from public.workout_sessions where id = p_id;
   if old.id is not null and (old.student_id <> me or old.day_id <> p_day) then perform app.deny(); end if;

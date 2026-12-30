@@ -257,6 +257,7 @@ export const Hoje = ({ v }: { v: V }) => (
               </div>
             </>
           )}
+          {v.refused > 0 && <p role="status" style="margin: 0; font-size: calc(17px * var(--s)); color: var(--redtext)">Um treino não pôde ser guardado. Confira a data e a hora do celular e avise a recepção.</p>}
           {v.unsent > 0 && <p role="status" style="margin: 0; font-size: calc(17px * var(--s)); color: var(--muted)">{v.unsent === 1 ? 'Falta enviar 1 treino. Vai sozinho quando houver internet.' : `Faltam enviar ${v.unsent} treinos. Vão sozinhos quando houver internet.`}</p>}
           {v.noPlan && (
             <>

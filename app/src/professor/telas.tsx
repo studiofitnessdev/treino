@@ -138,7 +138,6 @@ export const Alunos = ({ v }: { v: V }) => (
               </>
             )}
           </div>
-          {v.warn && <p role="alert" style="margin: 0; color: var(--redtext); font-weight: 700">{v.warn}</p>}
         </main>
       </>
     )}
